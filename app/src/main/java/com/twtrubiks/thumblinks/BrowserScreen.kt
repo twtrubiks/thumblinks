@@ -24,8 +24,12 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.InputTransformation
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.TextFieldState
+import androidx.compose.foundation.text.input.clearText
+import androidx.compose.foundation.text.input.selectAll
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -42,13 +46,14 @@ import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -77,7 +82,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.ImeAction
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -265,48 +269,71 @@ private fun UrlBar(tab: BrowserTab, autoFocus: Boolean, modifier: Modifier) {
     val focus = LocalFocusManager.current
     val requester = remember { FocusRequester() }
     var focused by remember { mutableStateOf(false) }
-    var text by remember { mutableStateOf(TextFieldValue(tab.url)) }
+    val state = remember { TextFieldState(tab.url, TextRange.Zero) }
+    val scroll = rememberScrollState()
     // 點網址列時整個選起來，貼上就是換掉（不然會貼進原本的網址中間）。點下去的那一下還會把游標移到點的位置，那一次不理
     var keepSelectAll by remember { mutableStateOf(false) }
-    LaunchedEffect(tab.url, focused) { if (!focused) text = TextFieldValue(tab.url) }
+    // 貼上多行的文字（有些螢幕鍵盤的 Enter 也是送換行）：當作按了「前往」。
+    // InputTransformation 裡只記下來，開網頁、收鍵盤等這一次輸入處理完再做
+    var submitted by remember { mutableStateOf<String?>(null) }
+    // 使用者的每一次變動（打字、貼上、點一下移動游標）都會經過這裡；程式自己改的（state.edit）不會
+    val transformation = remember {
+        InputTransformation {
+            val now = asCharSequence().toString()
+            if (now.hasNewline()) {
+                submitted = now.oneLine()
+                revertAllChanges()
+            } else if (keepSelectAll && now == originalText.toString()) {
+                revertAllChanges()
+            }
+            keepSelectAll = false
+        }
+    }
+    LaunchedEffect(tab.url, focused) {
+        if (!focused) {
+            // 沒在打字時一行，從網址的開頭顯示
+            state.edit {
+                replace(0, length, tab.url)
+                placeCursorBeforeCharAt(0)
+            }
+            scroll.scrollTo(0)
+        }
+    }
     LaunchedEffect(Unit) { if (autoFocus) requester.requestFocus() }
 
     fun go(input: String) {
         BrowserInput.resolve(input)?.let(tab::load)
         focus.clearFocus()
     }
+    LaunchedEffect(submitted) {
+        submitted?.let {
+            submitted = null
+            go(it)
+        }
+    }
 
     BasicTextField(
-        value = text,
-        onValueChange = {
-            if (it.text.hasNewline()) {
-                // 貼上多行的文字（有些螢幕鍵盤的 Enter 也是送換行）：當作按了「前往」
-                go(it.text.oneLine())
-            } else if (!(keepSelectAll && it.text == text.text)) {
-                text = it
-            }
-            keepSelectAll = false
-        },
+        state = state,
         modifier = modifier
-            .onEnter { go(text.text) }
+            .onEnter { go(state.text.toString()) }
             .focusRequester(requester)
             .onFocusChanged {
                 if (it.isFocused && !focused) {
-                    text = text.copy(selection = TextRange(0, text.text.length))
-                    keepSelectAll = text.text.isNotEmpty()
+                    state.edit { selectAll() }
+                    keepSelectAll = state.text.isNotEmpty()
                 }
                 focused = it.isFocused
             }
             .testTag("url_bar"),
-        // 打字時長網址換行顯示（貼上之後整串看得到，不用左右拖）；沒在打字時一行。
-        // 一直都不是 singleLine：singleLine 中途切換的話 TextField 的捲動方向對不上，會閃退
-        singleLine = false,
-        maxLines = if (focused) 4 else 1,
+        inputTransformation = transformation,
         textStyle = MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onSurface),
-        cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, imeAction = ImeAction.Go, autoCorrectEnabled = false),
-        keyboardActions = KeyboardActions(onGo = { go(text.text) }),
-        decorationBox = { inner ->
+        onKeyboardAction = { go(state.text.toString()) },
+        // 打字時長網址換行顯示（貼上之後整串看得到，不用左右拖）；沒在打字時一行。
+        // 一直都不是 SingleLine：中途在 SingleLine 與 MultiLine 之間切換的話捲動方向對不上，會閃退
+        lineLimits = TextFieldLineLimits.MultiLine(maxHeightInLines = if (focused) 4 else 1),
+        cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
+        decorator = { inner ->
             Row(
                 Modifier
                     .background(MaterialTheme.colorScheme.surfaceVariant, RoundedCornerShape(50))
@@ -314,18 +341,19 @@ private fun UrlBar(tab: BrowserTab, autoFocus: Boolean, modifier: Modifier) {
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Box(Modifier.weight(1f).padding(vertical = 12.dp)) {
-                    if (text.text.isEmpty()) {
+                    if (state.text.isEmpty()) {
                         Text("搜尋或輸入網址", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     inner()
                 }
-                if (focused && text.text.isNotEmpty()) {
-                    IconButton(onClick = { text = TextFieldValue() }, modifier = Modifier.size(36.dp)) {
+                if (focused && state.text.isNotEmpty()) {
+                    IconButton(onClick = { state.clearText() }, modifier = Modifier.size(36.dp)) {
                         Icon(painterResource(R.drawable.ic_close), contentDescription = "清除", Modifier.size(18.dp))
                     }
                 }
             }
         },
+        scrollState = scroll,
     )
 }
 
@@ -439,12 +467,11 @@ private fun ContextMenuDialog(
     val src = element.srcUri
     fun item(label: String, action: () -> Unit): @Composable () -> Unit = {
         ListItem(
-            headlineContent = { Text(label) },
-            modifier = Modifier.clickable {
+            onClick = {
                 onDismiss()
                 action()
             },
-        )
+        ) { Text(label) }
     }
     val items = buildList {
         if (link != null) {
@@ -580,7 +607,11 @@ private fun ChoiceDialog(pending: PendingPrompt, p: ChoicePrompt) {
 private fun UblockPopup(session: org.mozilla.geckoview.GeckoSession, onDismiss: () -> Unit) {
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+        // 只有打開（整個展開）與關掉，沒有半開
+        sheetState = rememberBottomSheetState(
+            initialValue = SheetValue.Hidden,
+            enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded),
+        ),
         sheetGesturesEnabled = false,
     ) {
         // BottomSheet 是另一個視窗，App 根部開的 testTagsAsResourceId 管不到這裡；包著 GeckoView 的 AndroidView 上的 testTag 也讀不到

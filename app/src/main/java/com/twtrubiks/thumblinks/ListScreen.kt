@@ -8,7 +8,6 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContract
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -290,9 +289,7 @@ fun ListScreen(
                     }
                     for (format in ExportFormat.entries) {
                         ListItem(
-                            headlineContent = { Text(format.label) },
-                            supportingContent = { Text(Export.fileName(links, format, LocalDate.now())) },
-                            modifier = Modifier.clickable {
+                            onClick = {
                                 choosingFormat = false
                                 pendingFormat = format
                                 createFile.launch(
@@ -302,7 +299,8 @@ fun ListScreen(
                                     ),
                                 )
                             },
-                        )
+                            supportingContent = { Text(Export.fileName(links, format, LocalDate.now())) },
+                        ) { Text(format.label) }
                     }
                 }
             },
