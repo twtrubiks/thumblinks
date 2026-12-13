@@ -4,7 +4,8 @@
 看畫面這一步交給 GitHub Actions 的模擬器錄影（`.github/workflows/record.yml`）。
 
 **已經有其他 Android 專案用的雲端環境，可以直接沿用**：`scripts/cloud-setup.sh` 裝的 SDK
-（`platform-tools`、`platforms;android-37.0`、`build-tools;36.0.0`）和網路設定都一樣，開 session 時選那個環境、再選這個 repo 就好。
+（`platform-tools`、`platforms;android-37.2`、`build-tools;36.0.0`）和網路設定都一樣，開 session 時選那個環境、再選這個 repo 就好。
+那個環境裝的 platform 版本不一樣也能 build（AGP 會自己補下載），只是每個新 session 第一次 build 會慢一點。
 沒有的話，照下面三個步驟設定一次。
 
 ## 1. 連 GitHub
