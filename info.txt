@@ -1,0 +1,5 @@
+branch: main
+commit: a4a19034472432ccaa647c4b3db93264c60c5367
+api level: 28
+run: https://github.com/twtrubiks/thumblinks/actions/runs/49066441081
+job status: success

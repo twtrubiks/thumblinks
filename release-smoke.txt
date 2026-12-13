@@ -1,0 +1,9 @@
+Starting: Intent { cmp=com.twtrubiks.thumblinks/.MainActivity }
+Status: ok
+Activity: com.twtrubiks.thumblinks/.MainActivity
+ThisTime: 1110
+TotalTime: 1110
+WaitTime: 1162
+Complete
+04:36:04 用內建瀏覽器打開 https://github.com/git/git
+04:36:14 瀏覽器等完了 browsed=1

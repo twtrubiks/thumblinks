@@ -1,0 +1,9 @@
+04:32:44 安裝 debug 版與測試 APK
+04:32:52 DeviceTest
+04:32:54 DemoRecordingTest（錄影）
+04:34:55 收回錄影
+04:34:56 SystemUiTest
+04:35:33 release 冒煙測試
+04:36:18 BrowserTest
+04:37:27 UblockUpdateTest
+04:38:00 瀏覽器的測試結束，收回截圖
