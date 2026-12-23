@@ -34,12 +34,14 @@ import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -69,7 +71,7 @@ import java.time.OffsetDateTime
  * 清單上面是搜尋框（找標題、網址）。
  * 右上角是深色模式、排序、只看愛心、空白的瀏覽器，「更多」裡是匯入、匯出；右下角新增。
  * [links] 是 [LinkStore.all] 的順序（新的在上），null 表示還在讀；畫面上照使用者選的排序。
- * 匯入完呼叫 [onImported] 重讀清單。
+ * 匯入完呼叫 [onImported] 重讀清單。[onSyncSettings] 打開同步設定（「更多」裡）。
  */
 @Composable
 fun ListScreen(
@@ -81,6 +83,7 @@ fun ListScreen(
     onDelete: (Link) -> Unit,
     onBrowse: () -> Unit,
     onImported: () -> Unit,
+    onSyncSettings: () -> Unit,
 ) {
     val context = LocalContext.current
     val container = context.container
@@ -103,8 +106,13 @@ fun ListScreen(
     // 回到清單時先畫的是舊的那份，新的讀進來時 LazyColumn 會跟著原本的第一筆走，新加的那筆可能被擠到畫面外、
     // 看起來像沒加進來：多了新的一筆（links 的第一筆換了、原本的還在）就捲到它
     var newest by rememberSaveable { mutableStateOf<String?>(null) }
+    // 同步來的不算「剛加的」：不捲動、不清掉搜尋，使用者可能正在看別的
+    val syncChanges = container.sync.changes
+    var seenSyncChanges by rememberSaveable { mutableIntStateOf(syncChanges) }
     LaunchedEffect(links) {
         if (links == null) return@LaunchedEffect
+        val fromSync = seenSyncChanges != syncChanges
+        seenSyncChanges = syncChanges
         if (links.isEmpty()) {
             // 清單刪光了，搜尋框跟著不見：搜尋的字一起清掉，不然返回鍵清的是看不到的字，之後加了新的一筆又冒出來
             query = ""
@@ -113,7 +121,7 @@ fun ListScreen(
         val previous = newest
         val added = links.first().id
         newest = added
-        if (previous != null && previous != added && links.any { it.id == previous }) {
+        if (!fromSync && previous != null && previous != added && links.any { it.id == previous }) {
             // 新的那筆被搜尋篩掉了（例如搜尋到一半，從別的 App 分享一個網址進來）：清掉搜尋，才看得到它
             if (!matchesSearch(links.first(), searchTerms(query))) query = ""
             val index = visibleLinks(links, order, favoritesOnly, query).indexOfFirst { it.id == added }
@@ -126,15 +134,16 @@ fun ListScreen(
         pendingFormat = null
         if (uri == null || format == null) return@rememberLauncherForActivityResult
         scope.launch {
+            var missing = emptyList<Link>()
             val message = try {
-                withContext(Dispatchers.IO) { export(context, uri, format) }
-                "匯出好了"
+                missing = withContext(Dispatchers.IO) { export(context, uri, format) }
+                exportMessage(missing)
             } catch (e: IOException) {
                 "匯出失敗：${e.message ?: e.javaClass.simpleName}"
             } catch (e: SecurityException) {
                 "匯出失敗：沒有寫入那個位置的權限"
             }
-            snackbar.showSnackbar(message)
+            snackbar.showSnackbar(message, duration = if (missing.isEmpty()) SnackbarDuration.Short else SnackbarDuration.Long)
         }
     }
 
@@ -210,6 +219,16 @@ fun ListScreen(
                     DropdownMenuItem(text = { Text("匯出") }, enabled = !links.isNullOrEmpty(), onClick = {
                         more = false
                         choosingFormat = true
+                    })
+                    if (container.sync.config != null) {
+                        DropdownMenuItem(text = { Text("立即同步") }, onClick = {
+                            more = false
+                            scope.launch { snackbar.showSnackbar(container.sync.sync().message) }
+                        })
+                    }
+                    DropdownMenuItem(text = { Text("同步設定") }, onClick = {
+                        more = false
+                        onSyncSettings()
                     })
                 }
             }
@@ -418,11 +437,18 @@ private fun importMessage(result: ImportResult) = buildList {
     if (result.broken > 0) add("${result.broken} 筆讀不出來")
 }.joinToString("，")
 
-/** 匯出當下的清單（不是畫面上那份，避免中間又有變動），照畫面上的排序，寫進使用者選的位置。 */
-private fun export(context: Context, uri: Uri, format: ExportFormat) {
+/** 匯出完的結果。[missing] 是圖不在手機上的那幾筆（[Export.write]）。 */
+private fun exportMessage(missing: List<Link>): String {
+    val first = missing.firstOrNull() ?: return "匯出好了"
+    val which = "「${first.title ?: first.url}」" + if (missing.size > 1) "等 ${missing.size} 筆" else ""
+    return "匯出好了，但${which}的縮圖還沒同步到這支手機，檔案裡沒有圖（匯入時會跳過）"
+}
+
+/** 匯出當下的清單（不是畫面上那份，避免中間又有變動），照畫面上的排序，寫進使用者選的位置。回傳圖不在手機上的那幾筆。 */
+private fun export(context: Context, uri: Uri, format: ExportFormat): List<Link> {
     val container = context.container
     val links = sortLinks(container.links.all(), container.sort.value)
-    context.contentResolver.openOutputStream(uri, "wt")?.use { out ->
+    return context.contentResolver.openOutputStream(uri, "wt")?.use { out ->
         Export.write(links, format, OffsetDateTime.now(), container.thumbsDir, out)
     } ?: throw IOException("打不開 $uri")
 }

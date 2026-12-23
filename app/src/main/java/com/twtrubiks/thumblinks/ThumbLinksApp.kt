@@ -25,12 +25,16 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.UUID
 
-/** 畫面。首頁是清單，新增、編輯、內建瀏覽器從它往裡走。[key] 用來分開每一頁的 rememberSaveable（瀏覽器的分頁也用它）。 */
+/** 畫面。首頁是清單，新增、編輯、內建瀏覽器、同步設定從它往裡走。[key] 用來分開每一頁的 rememberSaveable（瀏覽器的分頁也用它）。 */
 private sealed interface Route {
     val key: String
 
     data object Home : Route {
         override val key = "home"
+    }
+
+    data object Sync : Route {
+        override val key = "sync"
     }
 
     /**
@@ -58,6 +62,7 @@ private val StackSaver = listSaver<List<Route>, String>(
         stack.map {
             when (it) {
                 Route.Home -> "home"
+                Route.Sync -> "sync"
                 is Route.Add -> "${if (it.isUrl) "addurl" else "add"}|${it.nonce}|${it.shared ?: ""}"
                 is Route.Edit -> "edit|${it.nonce}|${it.id}"
                 is Route.Browser -> "browser|${it.nonce}|${it.url ?: ""}"
@@ -70,6 +75,7 @@ private val StackSaver = listSaver<List<Route>, String>(
             when (parts[0]) {
                 "add", "addurl" -> Route.Add(parts[1], parts[2].ifEmpty { null }, isUrl = parts[0] == "addurl")
                 "edit" -> Route.Edit(parts[1], parts[2])
+                "sync" -> Route.Sync
                 "browser" -> Route.Browser(parts[1], parts[2].ifEmpty { null })
                 else -> Route.Home
             }
@@ -87,10 +93,10 @@ fun ThumbLinksApp(sharedText: String? = null, onSharedTextTaken: () -> Unit = {}
     val container = LocalContext.current.container
     var stack by rememberSaveable(stateSaver = StackSaver) { mutableStateOf(listOf<Route>(Route.Home)) }
     val holder = rememberSaveableStateHolder()
-    // 每換一頁（新增完、編輯完回來）與匯入完重讀一次清單；讀的時候畫面上留著舊的，不會閃一下空白
+    // 每換一頁（新增完、編輯完回來）、匯入完、同步拿到變更時重讀一次清單；讀的時候畫面上留著舊的，不會閃一下空白
     var links by remember { mutableStateOf<List<Link>?>(null) }
     var imports by remember { mutableIntStateOf(0) }
-    LaunchedEffect(stack, imports) {
+    LaunchedEffect(stack, imports, container.sync.changes) {
         links = withContext(Dispatchers.IO) { container.links.all() }
     }
     val scope = rememberCoroutineScope()
@@ -157,7 +163,9 @@ fun ThumbLinksApp(sharedText: String? = null, onSharedTextTaken: () -> Unit = {}
                             onDelete = ::delete,
                             onBrowse = { browse(null) },
                             onImported = { imports++ },
+                            onSyncSettings = { push(Route.Sync) },
                         )
+                        Route.Sync -> SyncScreen(onBack = { close(route) })
                         is Route.Add -> AddScreen(
                             initialText = route.shared,
                             initialIsUrl = route.isUrl,

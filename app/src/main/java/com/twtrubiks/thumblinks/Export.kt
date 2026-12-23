@@ -5,6 +5,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.io.File
+import java.io.FileNotFoundException
 import java.io.OutputStream
 import java.time.LocalDate
 import java.time.OffsetDateTime
@@ -88,29 +89,37 @@ object Export {
     }
 
     /**
-     * 寫進 [out]（不會關掉它）。上傳的圖從 [thumbsDir] 讀；檔案不見了丟 [java.io.FileNotFoundException]，
-     * 不匯出一份引用了不存在的圖的 zip。
+     * 寫進 [out]（不會關掉它）。上傳的圖從 [thumbsDir] 讀。
+     * 回傳圖不在手機上的那幾筆（同步來的，圖可能還沒拿到）：文字檔裡照樣有，只是 zip 裡沒有那張圖。
+     * 少一張圖不能讓整份清單都匯不出來，但要告訴使用者是哪幾筆。
      */
-    fun write(links: List<Link>, format: ExportFormat, exportedAt: OffsetDateTime, thumbsDir: File, out: OutputStream) {
+    fun write(links: List<Link>, format: ExportFormat, exportedAt: OffsetDateTime, thumbsDir: File, out: OutputStream): List<Link> {
         val text = text(links, format, exportedAt).toByteArray(Charsets.UTF_8)
         if (!needsZip(links)) {
             out.write(text)
             out.flush()
-            return
+            return emptyList()
         }
         val zip = ZipOutputStream(out)
         zip.putNextEntry(ZipEntry("links.${format.extension}"))
         zip.write(text)
         zip.closeEntry()
+        val missing = mutableListOf<Link>()
         for (link in links) {
             val uploaded = link.thumbnail as? Thumbnail.Uploaded ?: continue
-            val bytes = File(thumbsDir, uploaded.fileName).readBytes()
+            val bytes = try {
+                File(thumbsDir, uploaded.fileName).readBytes()
+            } catch (e: FileNotFoundException) {
+                missing += link
+                continue
+            }
             zip.putNextEntry(ZipEntry(imagePath(link)))
             zip.write(bytes)
             zip.closeEntry()
         }
         zip.finish()
         zip.flush()
+        return missing
     }
 }
 

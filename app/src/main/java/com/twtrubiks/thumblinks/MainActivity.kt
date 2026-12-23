@@ -22,6 +22,12 @@ class MainActivity : ComponentActivity() {
         setContent { ThumbLinksApp(sharedText) { sharedText = null } }
     }
 
+    /** 打開 App、從別的 App 切回來：拿電腦上改的東西（沒設定同步就什麼都不做）。 */
+    override fun onStart() {
+        super.onStart()
+        container.sync.start()
+    }
+
     /** App 已經開著時分享進來（launchMode 是 singleTask，不會再開一個 MainActivity）。 */
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)

@@ -98,6 +98,35 @@ class DeviceTest {
         assertEquals("改過的標題", reopened.title)
     }
 
+    /** 同步用到的 SQL（UNION ALL、INSERT OR REPLACE、用字串綁的數字比對）在 Android 9 的 SQLite 上也要對。 */
+    @Test
+    fun syncOnAndroidSqlite() {
+        val store = LinkStore(sql, thumbs)
+        val mine = store.add("https://a.example/", "手機", Thumbnail.Remote("https://a.example/og.jpg"))
+        val gone = store.add("https://b.example/", null, Thumbnail.Remote("https://b.example/og.jpg"))
+        store.delete(gone.id)
+        val sent = store.pendingSync()
+        assertEquals(listOf("https://a.example/" to false, "https://b.example/" to true), sent.map { it.url to it.deleted })
+
+        val web = SyncLink(
+            url = "https://c.example/",
+            title = "電腦",
+            thumbnailUrl = "https://c.example/og.jpg",
+            createdAt = "2020-01-01T00:00:00+08:00",
+            updatedAt = 1,
+        )
+        assertTrue(store.applySync(sent, SyncReply(serverId = "s", rev = 3, changes = sent + web)))
+        assertEquals(listOf(mine.url, web.url), store.all().map { it.url })
+        assertEquals(emptyList<SyncLink>(), store.pendingSync())
+        assertEquals(SyncState("s", 3), LinkStore(sql, thumbs).syncState())
+
+        store.setFavorite(mine.id, true)
+        assertEquals(listOf(mine.url), store.pendingSync().map { it.url })
+        store.resetSync()
+        assertEquals(2, store.pendingSync().size)
+        assertEquals(SyncState(null, 0), store.syncState())
+    }
+
     /** 直拍的照片：像素是橫的、方向記在 EXIF。存下來的要轉正、長邊縮到 1024px 以內、是 JPEG。 */
     @Test
     fun portraitPhotoIsTurnedUprightAndScaledDown() {

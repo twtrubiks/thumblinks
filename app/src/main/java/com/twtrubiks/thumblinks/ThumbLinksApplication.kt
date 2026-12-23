@@ -28,11 +28,13 @@ class ThumbLinksApplication : Application(), SingletonImageLoader.Factory {
 
 val Context.container: AppContainer get() = (applicationContext as ThumbLinksApplication).container
 
-/** 整個 App 共用的東西：連結清單、上傳縮圖的資料夾、網路、內建瀏覽器。 */
+/** 整個 App 共用的東西：連結清單、上傳縮圖的資料夾、網路、同步、內建瀏覽器。 */
 class AppContainer(private val context: Context) {
     val thumbsDir = File(context.filesDir, "thumbs")
 
-    val links: LinkStore by lazy { LinkStore(AndroidSql(context), thumbsDir) }
+    val links: LinkStore by lazy {
+        LinkStore(AndroidSql(context), thumbsDir).also { it.onLocalChange = { sync.schedule() } }
+    }
 
     /**
      * 整個 App 一個 [OkHttpClient]。有些圖床擋 `okhttp/…` 這種 User-Agent，
@@ -57,6 +59,15 @@ class AppContainer(private val context: Context) {
     }
 
     val fetcher: MetaFetcher by lazy { MetaFetcher(http) }
+
+    /**
+     * 跟 server 同步。網址與 token 存在自己的 `sync` 檔，不放 `settings`：那個會進系統備份（backup_rules.xml），
+     * token 不該跟著上雲端，換手機後重填一次就好。
+     */
+    val sync: SyncManager by lazy {
+        val client by lazy { SyncClient(http, links, thumbsDir) }
+        SyncManager(context.getSharedPreferences("sync", Context.MODE_PRIVATE)) { config, onChanged -> client.sync(config, onChanged) }
+    }
 
     private val settings by lazy { context.getSharedPreferences("settings", Context.MODE_PRIVATE) }
 

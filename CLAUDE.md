@@ -1,6 +1,6 @@
 # ThumbLinks
 
-收集網址的 Android App：貼上網址 → 抓縮圖（必填）與標題（選填）→ 整份清單一次匯出成 Markdown 或 JSON（也能再匯入回來）。
+收集網址的 Android App：貼上網址 → 抓縮圖（必填）與標題（選填）→ 整份清單一次匯出成 Markdown 或 JSON（也能再匯入回來），也能跟自己架的 server 雙向同步。
 內建一個會擋廣告的瀏覽器（GeckoView ＋ uBlock Origin），看到喜歡的網頁直接「加到清單」。
 Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發。
 雲端 VM 沒有模擬器，模擬器操作與錄影交給 GitHub Actions（`.github/workflows/record.yml`）。
@@ -11,23 +11,25 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 
 - 規則（純 Kotlin、JVM 測試）：`WebUrls`（取網址、網域）、`PageMeta`（解析 meta、Big5）、`MetaFetcher`（OkHttp）、
   `Export`（Markdown／JSON／zip）、`Import`（讀回匯出的檔案）、`LinkStore`（新增、查重複、改、刪、愛心）、
-  `sortLinks`／`visibleLinks`（排序、只看愛心、搜尋）
+  `sortLinks`／`visibleLinks`（排序、只看愛心、搜尋）、`SyncClient`（跟 server 同步）
 - 畫面：清單（`ListScreen`，含搜尋、匯入、匯出）、新增（`AddScreen`）、編輯（`EditScreen`）、縮圖預覽與兩個補救（`Thumbnails.kt` 的
   `ThumbnailEditor`／`ThumbDraft`）、上傳的圖（`ThumbPrep`）、分享進來（`MainActivity`，`singleTask` ＋ `onNewIntent`）
+- 同步：`SyncClient`（來回傳什麼）、`SyncManager`（什麼時候同步、狀態）、`SyncScreen`（設定）。
+  server 是另一個專案 `thumblinks-server`。`SyncTest` 測規則與傳輸，`SyncUiTest` 在模擬器上測畫面（假 server）
 - 內建瀏覽器：`BrowserScreen`、`BrowserTab`（一個 GeckoSession 與它的 delegate）、
   `Ublock`（從 AMO 安裝、更新、badge、popup）、`BrowserInput`（網址列的規則，JVM 測試）。還沒做：多分頁
-- 模擬器上的測試：`DeviceTest`、`DemoRecordingTest`（錄影）、`SystemUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試（見 `docs/testing.md`）。假網站在 `FakeSite`
+- 模擬器上的測試：`DeviceTest`、`DemoRecordingTest`（錄影）、`SystemUiTest`、`SyncUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試（見 `docs/testing.md`）。假網站在 `FakeSite`
 
 改東西之前先跑「在 VM 內驗證」，改完看 CI 的錄影。
 
 
 ## 規格
 
-每個功能該怎麼運作寫在 `docs/spec.md`（加入連結、清單、匯出、匯入、內建瀏覽器）。**改功能之前先讀對應的段落**，改了行為要一起更新。
+每個功能該怎麼運作寫在 `docs/spec.md`（加入連結、清單、匯出、匯入、同步、內建瀏覽器）。**改功能之前先讀對應的段落**，改了行為要一起更新。
 
 ### 先不做（要做之前先問使用者）
 
-雲端同步、帳號、分類／標籤、手動拖曳排順序、網址正規化、匯出時把網路上的縮圖也下載進 zip、匯入時用檔案裡的覆蓋清單上的。
+帳號、背景定時同步、推播、分類／標籤、手動拖曳排順序、網址正規化、匯出時把網路上的縮圖也下載進 zip、匯入時用檔案裡的覆蓋清單上的。
 瀏覽器的多分頁、歷史紀錄、無痕、下載、上傳。
 
 ### 之後可能會做
@@ -36,14 +38,17 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 
 ## 程式的分層
 
-- 規則都在純 Kotlin、有 JVM 測試：`LinkStore`、`WebUrls`、`PageMeta`、`MetaFetcher`、`Export`、`Import`、`BrowserInput`（含錯誤頁）。
+- 規則都在純 Kotlin、有 JVM 測試：`LinkStore`、`WebUrls`、`PageMeta`、`MetaFetcher`、`Export`、`Import`、`SyncClient`、`BrowserInput`（含錯誤頁）。
+  `WebUrls`、`PageMeta`、`MetaFetcher` 的規則在 server 有一份 Python 的（`fetcher.py`），改了要兩邊一起改。
   `MetaFetcher` 的測試用 `mockwebserver3`（轉址、`image/*`、逾時、超過 1 MB、Big5）
 - `LinkStore` 透過 `Sql` 介面存取資料庫：手機上是 `AndroidSql`（`databases/thumblinks.db`），
   JVM 測試是 `JdbcSql`（sqlite-jdbc 的記憶體資料庫，SQL 跑在真的 SQLite 上）。
   **Android 9 的 SQLite 是 3.22**：不要用 UPSERT、window function、`VACUUM INTO`、`RETURNING` 這些新語法，
   JVM 測試擋不下來，要靠 `DeviceTest` 在模擬器上跑
 - 資料表 `links`：主鍵是 UUID（也拿來當上傳圖的檔名與 zip 裡的檔名）、`url` UNIQUE、
-  `thumbnail_url` 與 `thumbnail_file` 二選一（CHECK 擋在資料庫層）。排序用 `rowid`（加入的順序）。
+  `thumbnail_url` 與 `thumbnail_file` 二選一（CHECK 擋在資料庫層）。排序用 `created_at`，同一秒的用 `rowid`。
+  同步用的：`links.updated_at`（UTC 毫秒）、`links.dirty`（還沒送）、`deleted_links`（刪掉、還沒送的網址）、`sync_state`（`server_id`、`rev`）。
+  **改清單一律走 `LinkStore` 的方法**，直接下 SQL 改 `links` 的話不會同步出去。
   `favorite`（0／1）是後來加的：`LinkStore` 的 init 用 `PRAGMA table_info` 看有沒有，沒有就 `ALTER TABLE ADD COLUMN`（新裝的也走這條路）。
   改 schema 時用 `ALTER TABLE ... ADD COLUMN` 或在 `LinkStore` 的 init 裡判斷，手機上已經有的資料不能丟
 - 要碰 Android 的放在薄薄一層：`AndroidSql`、`ThumbPrep`（DeviceTest 測）、畫面 `*Screen.kt`、
@@ -79,6 +84,7 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 - `MainActivity` 的 `configChanges` 包含轉螢幕：不重建 Activity，GeckoView 不用重接畫面（Compose 自己會重排）
 - OkHttp、jsoup、Coil、kotlinx.serialization、GeckoView 都自帶 R8 規則，`app/proguard-rules.pro` 目前是空的
 - `android:allowBackup="true"`：清單只是公開網頁的連結，交給系統備份，換手機、重裝時接得回來。
+  同步的 token 在 SharedPreferences `sync`，故意不備份。
   只備份資料庫、SharedPreferences 的 `settings`、上傳的縮圖（`res/xml/backup_rules.xml` 給 Android 11 以前、
   `data_extraction_rules.xml` 給 Android 12 以後，兩份要一樣）。內建瀏覽器的資料（GeckoView 的設定檔在 `files/mozilla/`，
   有 uBO 的過濾清單、cookie）不備份：自動備份每個 App 只有 25 MB，超過就整份不備份，清單也跟著沒了。
@@ -147,7 +153,7 @@ CI 錄影前也會跑 `testDebugUnitTest`，沒過就不會錄影（失敗原因
 
 ## 測試與錄影
 
-模擬器上的測試（`DeviceTest`、`DemoRecordingTest`、`SystemUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試）怎麼寫、
+模擬器上的測試（`DeviceTest`、`DemoRecordingTest`、`SystemUiTest`、`SyncUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試）怎麼寫、
 CI 的錄影怎麼觸發與怎麼看結果（`media` branch）、變異測試怎麼跑，都在 `docs/testing.md`。**改測試或 `record.sh` 之前、看 CI 結果之前先讀**。
 
 ## 環境設定

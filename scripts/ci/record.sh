@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # 在模擬器上先跑 DeviceTest（Android 9 的 SQLite、Bitmap 縮圖轉正，不錄影），再一邊錄影一邊跑 DemoRecordingTest，
-# 錄完清掉 App 資料跑 SystemUiTest（系統的照片挑選器、存檔與開檔的檔案畫面、匯出再匯入，不錄影），再覆蓋安裝 release 版做冒煙測試
+# 錄完清掉 App 資料跑 SystemUiTest（系統的照片挑選器、存檔與開檔的檔案畫面、匯出再匯入，不錄影）、SyncUiTest（跟假 server 同步，不錄影），
+# 再覆蓋安裝 release 版做冒煙測試
 # （真的抓一次 https 網頁的縮圖、用內建瀏覽器打開它），最後換回 debug 版跑 BrowserTest（uBO 從 AMO 安裝、擋廣告、自己更新；新視窗、錯誤頁）。
 # APK 按 CPU 拆開（GeckoView），模擬器裝 x86_64 那一份。
 # 輸出到 $1（預設 out/）：device-test.txt、demo.raw.mp4、instrument.txt、logcat.txt、system-ui-test.txt、
-# logcat-system-ui.txt、browser-test.txt、ublock-update-test.txt、logcat-browser.txt、screenshots/，以及 release 版冒煙測試的 release-smoke.txt、logcat-release.txt、screenshots/release-*.png
+# logcat-system-ui.txt、sync-ui-test.txt、logcat-sync.txt、browser-test.txt、ublock-update-test.txt、logcat-browser.txt、screenshots/，以及 release 版冒煙測試的 release-smoke.txt、logcat-release.txt、screenshots/release-*.png
 # 由 .github/workflows/record.yml 在 android-emulator-runner 裡呼叫，工作目錄是 repo 根目錄。
 set -uo pipefail
 
@@ -13,6 +14,7 @@ APP_ID=com.twtrubiks.thumblinks
 TEST_CLASS=$APP_ID.DemoRecordingTest
 DEVICE_TEST_CLASS=$APP_ID.DeviceTest
 SYSTEM_UI_TEST_CLASS=$APP_ID.SystemUiTest
+SYNC_UI_TEST_CLASS=$APP_ID.SyncUiTest
 BROWSER_TEST_CLASS=$APP_ID.BrowserTest
 mkdir -p "$OUT"
 
@@ -97,6 +99,16 @@ adb shell am force-stop "$APP_ID" || true
 adb pull "/sdcard/Android/data/$APP_ID/files/screenshots" "$OUT/" || true
 adb logcat -d > "$OUT/logcat-system-ui.txt" || true
 
+# 同步的畫面，跟測試裡的假 server 同步：不錄影
+step "SyncUiTest"
+adb shell pm clear "$APP_ID" || true
+adb logcat -c || true
+timeout 300 adb shell am instrument -w -e class "$SYNC_UI_TEST_CLASS" \
+  "$APP_ID.test/androidx.test.runner.AndroidJUnitRunner" | tee "$OUT/sync-ui-test.txt"
+adb shell am force-stop "$APP_ID" || true
+adb pull "/sdcard/Android/data/$APP_ID/files/screenshots" "$OUT/" || true
+adb logcat -d > "$OUT/logcat-sync.txt" || true
+
 # 給 release 版冒煙測試用：沒有 UiAutomator 測試 APK 可用，靠 uiautomator dump 找元件
 # 剛跑完 UiAutomator 測試時，前一個 UiAutomation 連線可能還沒放掉，dump 會回 null root node：隔兩秒再試
 ui_dump() {
@@ -145,6 +157,10 @@ if ! grep -q '^OK (' "$OUT/instrument.txt"; then
 fi
 if ! grep -q '^OK (' "$OUT/system-ui-test.txt"; then
   echo "SystemUiTest 沒有通過，詳見 $OUT/system-ui-test.txt、$OUT/logcat-system-ui.txt 與 screenshots/system-*.png"
+  status=1
+fi
+if ! grep -q '^OK (' "$OUT/sync-ui-test.txt"; then
+  echo "SyncUiTest 沒有通過，詳見 $OUT/sync-ui-test.txt、$OUT/logcat-sync.txt 與 screenshots/sync-*.png"
   status=1
 fi
 

@@ -2,13 +2,11 @@ package com.twtrubiks.thumblinks
 
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertThrows
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
-import java.io.FileNotFoundException
 import java.time.LocalDate
 import java.time.OffsetDateTime
 import java.util.zip.ZipInputStream
@@ -128,7 +126,7 @@ class ExportTest {
 
         for (format in ExportFormat.entries) {
             val out = ByteArrayOutputStream()
-            Export.write(listOf(article, uploaded), format, exportedAt, thumbs, out)
+            assertEquals(emptyList<Link>(), Export.write(listOf(article, uploaded), format, exportedAt, thumbs, out))
             val entries = unzip(out.toByteArray())
 
             assertEquals(listOf("links.${format.extension}", "images/${uploaded.id}.jpg"), entries.keys.toList())
@@ -139,10 +137,21 @@ class ExportTest {
         }
     }
 
+    /** 有一筆的圖不在手機上（同步來的，還沒拿到）：其他的照樣匯出，那一筆的字也在，並且說是哪一筆。 */
     @Test
-    fun missingUploadedFileFailsInsteadOfWritingABrokenZip() {
-        assertThrows(FileNotFoundException::class.java) {
-            Export.write(listOf(uploaded), ExportFormat.JSON, exportedAt, tmp.root, ByteArrayOutputStream())
+    fun missingUploadedFileDoesNotBlockTheRest() {
+        val thumbs = tmp.newFolder("thumbs")
+        val here = uploaded.copy(id = "1b6c1c1e-4f1a-4b1e-9a0e-3f0f2d7c9a11", url = "https://example.net/", thumbnail = Thumbnail.Uploaded("here.jpg"))
+        thumbs.resolve("here.jpg").writeText("jpeg")
+        val links = listOf(uploaded, article, here)
+
+        for (format in ExportFormat.entries) {
+            val out = ByteArrayOutputStream()
+            assertEquals(listOf(uploaded), Export.write(links, format, exportedAt, thumbs, out))
+            val entries = unzip(out.toByteArray())
+            assertEquals(listOf("links.${format.extension}", "images/${here.id}.jpg"), entries.keys.toList())
+            val text = entries.getValue("links.${format.extension}").toString(Charsets.UTF_8)
+            assertEquals(if (format == ExportFormat.MARKDOWN) Export.markdown(links) else Export.json(links, exportedAt), text)
         }
     }
 

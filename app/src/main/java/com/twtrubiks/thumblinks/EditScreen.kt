@@ -47,8 +47,9 @@ import kotlinx.coroutines.withContext
 @Composable
 fun EditScreen(id: String, onBack: () -> Unit, onOpenBrowser: (String) -> Unit) {
     val container = LocalContext.current.container
-    // 資料庫在 IO 讀。外層的 null 是還沒讀到；讀到的是 null 表示那一筆不在了（例如已經刪掉），回上一頁
-    val loaded by produceState<Lookup?>(null, id) {
+    // 資料庫在 IO 讀。外層的 null 是還沒讀到；讀到的是 null 表示那一筆不在了（例如已經刪掉），回上一頁。
+    // 同步拿到變更時重讀：電腦上剛改過這一筆的話換成新的（EditLink 的 stamp），不然存檔會蓋回舊的
+    val loaded by produceState<Lookup?>(null, id, container.sync.changes) {
         value = Lookup(withContext(Dispatchers.IO) { container.links.find(id) })
     }
     val link = loaded?.link
@@ -74,18 +75,19 @@ private fun EditLink(link: Link, onBack: () -> Unit, onOpenBrowser: (String) -> 
     var refetching by remember { mutableStateOf(false) }
     var confirmDelete by rememberSaveable { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
-    // 愛心按了就存（跟清單上的一樣），不用等「儲存」；存標題、縮圖也不會動到它
-    var favorite by rememberSaveable { mutableStateOf(link.favorite) }
+    // 愛心按了就存（跟清單上的一樣），不用等「儲存」；存標題、縮圖也不會動到它。
+    // 重讀到不一樣的（例如電腦上按的）就跟著換
+    var favorite by remember(link.favorite) { mutableStateOf(link.favorite) }
 
     // 這一頁被蓋住的時候，那一筆在另一頁改過了（編輯 → 用瀏覽器開 → 已在清單 → 再開一頁編輯）：
-    // 回來時 rememberSaveable 留著的是舊的標題與縮圖，照著存會蓋掉新的、還會刪掉新上傳的圖。改成照新的重來
-    val stamp = "${link.title}\n${link.thumbnail}\n${link.favorite}"
+    // 回來時 rememberSaveable 留著的是舊的標題與縮圖，照著存會蓋掉新的、還會刪掉新上傳的圖。改成照新的重來。
+    // 愛心不算在裡面：在這一頁按了愛心，之後同步重讀到的就跟打開時不一樣，打到一半的標題不能因此被清掉
+    val stamp = "${link.title}\n${link.thumbnail}"
     var seen by rememberSaveable { mutableStateOf(stamp) }
     LaunchedEffect(stamp) {
         if (seen != stamp) {
             title = link.title.orEmpty()
             draft.set(link.thumbnail, container.thumbsDir)
-            favorite = link.favorite
             seen = stamp
         }
     }
