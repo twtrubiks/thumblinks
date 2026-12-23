@@ -1,6 +1,6 @@
 # ThumbLinks
 
-收集網址的 Android App：貼上網址 → 抓縮圖（必填）與標題（選填）→ 整份清單一次匯出成 Markdown 或 JSON（也能再匯入回來），也能跟自己架的 server 雙向同步。
+收集網址的 Android App：貼上網址 → 抓縮圖（必填）與標題（選填）→ 整份清單一次匯出成 Markdown 或 JSON（也能再匯入回來），也能跟自己架的 server（`server/`）雙向同步。
 內建一個會擋廣告的瀏覽器（GeckoView ＋ uBlock Origin），看到喜歡的網頁直接「加到清單」。
 Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發。
 雲端 VM 沒有模擬器，模擬器操作與錄影交給 GitHub Actions（`.github/workflows/record.yml`）。
@@ -15,7 +15,8 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 - 畫面：清單（`ListScreen`，含搜尋、匯入、匯出）、新增（`AddScreen`）、編輯（`EditScreen`）、縮圖預覽與兩個補救（`Thumbnails.kt` 的
   `ThumbnailEditor`／`ThumbDraft`）、上傳的圖（`ThumbPrep`）、分享進來（`MainActivity`，`singleTask` ＋ `onNewIntent`）
 - 同步：`SyncClient`（來回傳什麼）、`SyncManager`（什麼時候同步、狀態）、`SyncScreen`（設定）。
-  server 是另一個專案 `thumblinks-server`。`SyncTest` 測規則與傳輸，`SyncUiTest` 在模擬器上測畫面（假 server）
+  `SyncTest` 測規則與傳輸，`SyncUiTest` 在模擬器上測畫面（假 server）
+- server（`server/`，Python 3.13、FastAPI、SQLite、Docker）：網頁編輯清單、同步 API、匯入匯出、每日備份與還原。說明在 `server/README.md`
 - 內建瀏覽器：`BrowserScreen`、`BrowserTab`（一個 GeckoSession 與它的 delegate）、
   `Ublock`（從 AMO 安裝、更新、badge、popup）、`BrowserInput`（網址列的規則，JVM 測試）。還沒做：多分頁
 - 模擬器上的測試：`DeviceTest`、`DemoRecordingTest`（錄影）、`SystemUiTest`、`SyncUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試（見 `docs/testing.md`）。假網站在 `FakeSite`
@@ -26,6 +27,7 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 ## 規格
 
 每個功能該怎麼運作寫在 `docs/spec.md`（加入連結、清單、匯出、匯入、同步、內建瀏覽器）。**改功能之前先讀對應的段落**，改了行為要一起更新。
+手機與 server 的架構圖、誰發起連線、怎麼認證在 `docs/architecture.md`，**改了連線或認證要一起更新**。
 
 ### 先不做（要做之前先問使用者）
 
@@ -39,7 +41,9 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 ## 程式的分層
 
 - 規則都在純 Kotlin、有 JVM 測試：`LinkStore`、`WebUrls`、`PageMeta`、`MetaFetcher`、`Export`、`Import`、`SyncClient`、`BrowserInput`（含錯誤頁）。
-  `WebUrls`、`PageMeta`、`MetaFetcher` 的規則在 server 有一份 Python 的（`fetcher.py`），改了要兩邊一起改。
+  **App 與 server 各有一份的規則，改了要在同一個 commit 兩邊一起改**：
+  `WebUrls`、`PageMeta`、`MetaFetcher` ↔ `server/fetcher.py`；`Export`、`Import` 的 JSON／zip ↔ `server/app.py`、`server/importer.py`；
+  `SyncClient`、`LinkStore` 的同步 ↔ `server/store.py`（格式在 `server/README.md` 的「同步協定」）。
   `MetaFetcher` 的測試用 `mockwebserver3`（轉址、`image/*`、逾時、超過 1 MB、Big5）
 - `LinkStore` 透過 `Sql` 介面存取資料庫：手機上是 `AndroidSql`（`databases/thumblinks.db`），
   JVM 測試是 `JdbcSql`（sqlite-jdbc 的記憶體資料庫，SQL 跑在真的 SQLite 上）。
@@ -68,7 +72,9 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 - Gradle 專案根目錄就是 repo 根目錄，`./gradlew` 在這裡跑
 - applicationId / namespace：`com.twtrubiks.thumblinks`（`scripts/ci/record.sh` 依賴這個值，改了要一起改）。
   不要改：applicationId 一變，手機會當成另一個 App，原本的清單就接不回來
-- 單一 module `app`，主畫面 `MainActivity`
+- 單一 module `app`，主畫面 `MainActivity`。`server/` 不是 Gradle 的 module，指令都在那個資料夾裡跑
+- 這個 repo 是公開的：server 的 token（`server/.env`，已經 gitignore）、使用者主機的 IP 與網域不要寫進來。
+  `server/docker-compose.yml` 的 `name: thumblinks-server` 不要改：資料的 volume 用它命名，改了就接不到原本的資料
 - **minSdk 28（Android 9）**，compileSdk 37.2（GeckoView 要求，`compileSdk { version = release(37) { minorApiLevel = 2 } }`；
   缺 `platforms;android-37.2` 時 AGP 會自動下載），targetSdk 36，Java / Kotlin target 17
   （`java.time` 在 API 26 就內建，不需要 core library desugaring；新增 API 29+ 的 API 前先跑 `./gradlew lintDebug` 看 NewApi）
@@ -142,6 +148,12 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
 `assembleRelease` 會跑 R8，可以先抓到缺 class 之類的錯誤；執行時才會出現的問題要看 CI 的 release 冒煙測試。
 和 Android 無關的邏輯（取網址、解析 meta、匯出格式）寫成純 Kotlin，放在 JVM 單元測試裡測，幾秒就有結果。
 CI 錄影前也會跑 `testDebugUnitTest`，沒過就不會錄影（失敗原因在 `gradle-build.txt`）。
+
+改到 `server/` 時跑 server 的測試（要有 Docker；沒有的話看 CI 的 `.github/workflows/server.yml`）：
+
+```bash
+docker build --target test server
+```
 
 ## 分支與 PR
 

@@ -1,0 +1,26 @@
+# 固定專案名稱：不然會用資料夾的名字，搬了位置就會接到另一個空的 volume，看起來像資料不見了
+name: thumblinks-server
+
+services:
+  thumblinks:
+    build: .
+    container_name: thumblinks
+    restart: unless-stopped
+    ports:
+      # Docker 開的 port 會繞過 ufw，所以預設只綁本機
+      - "${THUMBLINKS_BIND:-127.0.0.1}:8790:8790"
+    volumes:
+      - thumblinks-data:/data # thumblinks.db 與 thumbs/
+    environment:
+      - TZ=Asia/Taipei
+      - THUMBLINKS_TOKEN=${THUMBLINKS_TOKEN:?請在 .env 設定 THUMBLINKS_TOKEN}
+      - THUMBLINKS_SECURE_COOKIE=${THUMBLINKS_SECURE_COOKIE:-0}
+    mem_limit: 256m # 同一台還有別的服務，出問題時不要拖累它們
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+volumes:
+  thumblinks-data:

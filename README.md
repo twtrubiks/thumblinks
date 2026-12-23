@@ -3,6 +3,9 @@
 收集網址的 Android App。貼上網址後，App 會去抓那個網頁的縮圖和標題；整份清單可以匯出成 Markdown 或 JSON，
 也可以把匯出的檔案匯入回來。
 
+- 內建一個會擋廣告的瀏覽器（Firefox 的引擎 ＋ uBlock Origin），看到喜歡的網頁直接「加到清單」
+- 清單存在手機上，不用帳號、不用連線就能用。想在電腦上看、改清單，可以跟[自己架的 server](server/README.md) 雙向同步
+
 匯出的 Markdown 一筆一行：
 
 ```markdown
@@ -28,7 +31,9 @@
   每一筆可以按愛心，右上角可以只看愛心；深色模式可選跟系統、淺色、深色
 - **匯出**：一次匯出整份清單，Markdown 或 JSON。有從手機上傳的縮圖時，會打包成 zip（`links.md` 或 `links.json` ＋ `images/`）
 - **匯入**：讀回這個 App 匯出的檔案。網址已經在清單裡的跳過；JSON 會帶回加入的時間和愛心，Markdown 只有網址、標題、縮圖
-- **同步**（選用）：跟自己架的 server 雙向同步，用電腦的瀏覽器也能改清單。在「更多」→「同步設定」填網址與 token；沒設定就不會連線
+- **同步**（選用）：跟自己架的 server（[`server/`](server/README.md)）雙向同步，用電腦的瀏覽器也能改清單。在「更多」→「同步設定」填網址與 token；沒設定就不會連線。
+  清單本來就存在手機上，不架 server 也能用；要架的話需要一台能跑 Docker 的主機。
+  打開 App、改了清單之後會自動同步，同一筆兩邊都改過時留比較晚改的
 - **內建瀏覽器**：用 GeckoView（Firefox 的引擎），內建 uBlock Origin。uBlock Origin 不在 APK 裡，
   第一次打開瀏覽器時從 Mozilla 附加元件網站下載安裝，之後一天最多檢查一次更新。
   只有一個分頁，不能下載或上傳檔案，沒有歷史紀錄
@@ -46,8 +51,13 @@
 Kotlin + Jetpack Compose，在 [claude.ai/code](https://claude.ai/code) 雲端 session 開發。
 不碰 Android 的規則（取網址、解析網頁、匯出、匯入、資料庫）寫成純 Kotlin，用 JVM 單元測試；
 畫面、系統的檔案畫面、內建瀏覽器的測試在 GitHub Actions 的 Android 9 模擬器上跑，主要流程會錄成影片（[`record.yml`](.github/workflows/record.yml)）。
+同步用的 server 是 Python（FastAPI ＋ SQLite），測試在 [`server.yml`](.github/workflows/server.yml) 跑。
+
+自己 build 的 APK 簽章跟上面下載的正式版不一樣，不能直接蓋過去安裝：要先匯出清單、移除正式版、裝好再匯入。
 
 - 規格：[`docs/spec.md`](docs/spec.md)
+- 同步用的 server（Python、Docker）：[`server/README.md`](server/README.md)
+- 手機與 server 的架構圖、誰發起連線、怎麼認證：[`docs/architecture.md`](docs/architecture.md)
 - 架構、約定：[`CLAUDE.md`](CLAUDE.md)
 - 測試與錄影：[`docs/testing.md`](docs/testing.md)
 - 雲端環境設定：[`docs/cloud-setup.md`](docs/cloud-setup.md)

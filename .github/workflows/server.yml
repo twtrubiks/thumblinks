@@ -1,0 +1,31 @@
+name: Server tests
+
+# server/ 的測試（Python，在 Docker 裡跑）。跟 App 的 CI 分開：只改 App 不會跑這個，只改 server 不會開模擬器。
+on:
+  push:
+    branches-ignore: [media]
+    paths:
+      - server/**
+      - .github/workflows/server.yml
+  workflow_dispatch:
+
+concurrency:
+  group: server-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Test
+        run: docker build --progress=plain --target test server
+
+      # 部署用的 image 不含測試，另外確認 build 得起來
+      - name: Build
+        run: docker build server

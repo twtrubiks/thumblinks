@@ -72,7 +72,7 @@ classpath 用 init script 印出 `testDebugUnitTest` 的 `classpath.files`，把
 
 `app/src/androidTest/java/com/twtrubiks/thumblinks/SyncUiTest.kt`，不錄影。`record.sh` 在 SystemUiTest 之後先 `pm clear` 再跑，
 輸出在 `sync-ui-test.txt`、`logcat-sync.txt`，截圖是 `sync-*.png`。規則與傳輸在 JVM 測試（`SyncTest`），這裡只放要有畫面才測得到的。
-server 是測試裡的 `FakeSyncServer`（照 `docs/spec.md` 寫的），**不是真的 thumblinks-server**：協定改了要兩邊一起改，這裡測不出來。
+server 是測試裡的 `FakeSyncServer`（照 `docs/spec.md` 寫的），**不是真的 server（`server/`）**：協定改了要兩邊一起改，這裡測不出來。
 - 設定畫面（網址不對、token 不對、同步好了）、改了清單自己送出去、切到桌面再回來（`onStart`）拿到電腦上改的與刪的、立即同步、停止同步
 - 圖傳不上去（413）時，電腦上改的還是要出現在清單與正開著的編輯頁
 - 編輯頁按了愛心、標題打到一半，同步拿到別筆的變更，打的字要留著

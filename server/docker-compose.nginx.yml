@@ -1,0 +1,11 @@
+# 前面有 Docker 裡的 nginx 時用：加入它的網路，nginx 就能用 http://thumblinks:8790 連過來。設定看 README
+services:
+  thumblinks:
+    environment:
+      # 連線的另一頭都是 nginx，擋猜 token 要看 nginx 帶的來源 IP（nginx 要設 proxy_set_header X-Real-IP $remote_addr）
+      - THUMBLINKS_IP_HEADER=X-Real-IP
+
+networks:
+  default:
+    name: ${THUMBLINKS_NETWORK:?請在 .env 設定 THUMBLINKS_NETWORK}
+    external: true
