@@ -1,0 +1,1377 @@
+--------- beginning of main
+12-23 02:47:44.348  4532  4532 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:47:44.392  4532  4532 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:47:44.398  4532  4532 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:47:44.408  4532  4532 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+--------- beginning of system
+12-23 02:47:44.409  1914  2371 I ActivityManager: Force stopping com.twtrubiks.thumblinks appid=10067 user=0: start instr
+12-23 02:47:44.414  4542  4542 I biks.thumblink: Late-enabling -Xcheck:jni
+12-23 02:47:44.420  1914  1932 I ActivityManager: Start proc 4542:com.twtrubiks.thumblinks/u0a67 for added application com.twtrubiks.thumblinks
+12-23 02:47:44.424  4542  4542 W biks.thumblink: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:47:44.455  4542  4542 W ActivityThread: Package uses different ABI(s) than its instrumentation: package[com.twtrubiks.thumblinks]: x86_64, null instrumentation[com.twtrubiks.thumblinks.test]: null, null
+12-23 02:47:44.457  4542  4542 W biks.thumblink: ClassLoaderContext classpath size mismatch for position 0. expected=0, found=4 (PCL[] | PCL[/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk*2343119371:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes2.dex*3972734505:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes3.dex*2231261632:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex*3031862720])
+12-23 02:47:44.461  4542  4542 W biks.thumblink: Found duplicate classes, falling back to extracting from APK : /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk
+12-23 02:47:44.461  4542  4542 W biks.thumblink: NOTE: This wastes RAM and hurts startup performance.
+12-23 02:47:44.461  4542  4542 W biks.thumblink: Found duplicated class when checking oat files: 'Landroid/accessibilityservice/AccessibilityService$TakeScreenshotCallback;' in /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes4.dex and /data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex
+12-23 02:47:44.461  4542  4542 W biks.thumblink: 
+12-23 02:47:44.538  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b48ecc1)
+12-23 02:47:44.538  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b48ecc1)
+12-23 02:47:45.160  4542  4542 W biks.thumblink: ClassLoaderContext size mismatch. expected=1, actual=2 (PCL[] | PCL[];PCL[/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk*2343119371:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes2.dex*3972734505:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes3.dex*2231261632:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex*3031862720:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk*1416430697:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes2.dex*3574815728:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes3.dex*3738656732:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes4.dex*3031862720:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes5.dex*1657577391:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes6.dex*922312702:/data/app/com.twtrubiks.th
+12-23 02:47:45.161  4542  4542 W biks.thumblink: Found duplicate classes, falling back to extracting from APK : /data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk
+12-23 02:47:45.161  4542  4542 W biks.thumblink: NOTE: This wastes RAM and hurts startup performance.
+12-23 02:47:45.161  4542  4542 W biks.thumblink: Found duplicated class when checking oat files: 'Landroid/accessibilityservice/AccessibilityService$TakeScreenshotCallback;' in /data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex and /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes4.dex
+12-23 02:47:45.161  4542  4542 W biks.thumblink: 
+12-23 02:47:45.170  4542  4542 W biks.thumblink: ClassLoaderContext size mismatch. expected=1, actual=2 (PCL[] | PCL[/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk*2343119371:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes2.dex*3972734505:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes3.dex*2231261632:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex*3031862720];PCL[/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk*2343119371:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes2.dex*3972734505:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes3.dex*2231261632:/data/app/com.twtrubiks.thumblinks.test-0ssNW3-qXgDTy8M_HULY2Q==/base.apk!classes4.dex*3031862720:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk*1416430697:/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk!classes2.dex*3574815728:/data/app/com.twtru
+12-23 02:47:45.170  4542  4542 W biks.thumblink: Found duplicate classes, falling back to extracting from APK : /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk
+12-23 02:47:45.170  4542  4542 W biks.thumblink: NOTE: This wastes RAM and hurts startup performance.
+12-23 02:47:45.170  4542  4542 W biks.thumblink: Found duplicated class when checking oat files: 'L_COROUTINE/ArtificialStackFrames;' in /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk and /data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/base.apk
+12-23 02:47:45.170  4542  4542 W biks.thumblink: 
+12-23 02:47:45.525  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@475cc66)
+12-23 02:47:45.525  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@475cc66)
+12-23 02:47:45.619  4542  4542 W biks.thumblink: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Landroid/app/Activity;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (light greylist, linking)
+12-23 02:47:45.619  4542  4542 W biks.thumblink: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Ljava/lang/String;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (light greylist, linking)
+12-23 02:47:45.620  4542  4542 I AndroidJUnitRunner: newApplication com.twtrubiks.thumblinks.ThumbLinksApplication
+12-23 02:47:45.624  4542  4542 W biks.thumblink: Accessing hidden field Landroid/os/Trace;->TRACE_TAG_APP:J (light greylist, reflection)
+12-23 02:47:45.624  4542  4542 W biks.thumblink: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (light greylist, reflection)
+12-23 02:47:45.629  4542  4542 W biks.thumblink: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (light greylist, reflection)
+12-23 02:47:45.629  4542  4542 W biks.thumblink: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (light greylist, reflection)
+12-23 02:47:45.629  4542  4542 W biks.thumblink: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (light greylist, reflection)
+12-23 02:47:45.629  4542  4542 W biks.thumblink: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (light greylist, reflection)
+12-23 02:47:45.656  4542  4542 I AndroidJUnitRunner: onCreate Bundle[mParcelledData.dataSize=100]
+12-23 02:47:45.657  4542  4542 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+12-23 02:47:45.660  4542  4542 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+12-23 02:47:45.660  4542  4558 D AndroidJUnitRunner: onStart is called.
+12-23 02:47:45.669  4542  4558 I TestRunner: run started: 3 tests
+12-23 02:47:45.669  4542  4558 I TestRunner: started: typedTitleSurvivesSync(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:47:45.673  4542  4558 I UiDevice: Creating a new instance, old instance exists: false
+12-23 02:47:45.676  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:47:45.677  4542  4558 D UiDevice: Setting accessibility service flags: 65618
+12-23 02:47:45.793  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:47:45.797  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:45.840  4542  4558 D UiDevice: Node not found with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:47:45.841  1914  3405 I ActivityManager: START u0 {flg=0x10008000 cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:47:45.851  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:45.851  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:45.855  4542  4542 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@fe59eda
+12-23 02:47:45.957  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:45.964  1914  1931 W Looper  : Slow dispatch took 110ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=31
+12-23 02:47:45.980  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: PRE_ON_CREATE
+12-23 02:47:46.026  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.063  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: CREATED
+12-23 02:47:46.065  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: STARTED
+12-23 02:47:46.065  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: RESUMED
+12-23 02:47:46.066  4542  4542 D OpenGLRenderer: Skia GL Pipeline
+12-23 02:47:46.071  1868  1942 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:47:46.088  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:46.115  4542  4569 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+12-23 02:47:46.126  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.127  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:46.348  4542  4542 W biks.thumblink: Accessing hidden field Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets; (light greylist, reflection)
+12-23 02:47:46.349  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (light greylist, reflection)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (light greylist, reflection)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (light greylist, reflection)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/graphics/Insets;->left:I (light greylist, linking)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/graphics/Insets;->top:I (light greylist, linking)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/graphics/Insets;->right:I (light greylist, linking)
+12-23 02:47:46.350  4542  4542 W biks.thumblink: Accessing hidden field Landroid/graphics/Insets;->bottom:I (light greylist, linking)
+12-23 02:47:46.525  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:46.528  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@25a427f)
+12-23 02:47:46.528  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@25a427f)
+12-23 02:47:46.553  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.638  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:46.639  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:47:46.656  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.656  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:46.660  4542  4558 W UiDevice: Active window root not found.
+12-23 02:47:46.786  4542  4558 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Quickstep, id=38, type=TYPE_APPLICATION, layer=0, bounds=Rect(0, 0 - 1440, 3120), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-23 02:47:46.790  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.863  4542  4542 W biks.thumblink: Accessing hidden method Landroid/text/SpannableStringInternal;->length()I (light greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->create(Ljava/lang/String;Landroid/view/View;)Landroid/view/RenderNode; (light greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setClipToBounds(Z)Z (light greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setClipToOutline(Z)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setClipToOutline(Z)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLeftTopRightBottom(IIII)Z (light greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getMatrix(Landroid/graphics/Matrix;)V (dark greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/DisplayListCanvas;->drawRenderNode(Landroid/view/RenderNode;)V (light greylist, linking)
+12-23 02:47:46.882  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->isValid()Z (light greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->start(II)Landroid/view/DisplayListCanvas; (light greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V (light greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setAlpha(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setCameraDistance(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLayerPaint(Landroid/graphics/Paint;)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setOutline(Landroid/graphics/Outline;)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotationX(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotationY(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotation(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setScaleX(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setScaleY(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setElevation(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setTranslationX(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setTranslationY(F)Z (dark greylist, linking)
+12-23 02:47:46.883  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-23 02:47:46.893  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:46.893  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:46.897  4542  4558 W UiDevice: Active window root not found.
+12-23 02:47:47.015  4542  4567 D         : HostConnection::get() New Host Connection established 0x7d10c4c3f480, tid 4567
+12-23 02:47:47.015  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:47.017  4542  4558 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Quickstep, id=38, type=TYPE_APPLICATION, layer=0, bounds=Rect(0, 0 - 1440, 3120), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-23 02:47:47.047  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:47.054  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:47.055  4542  4567 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:47:47.055  4542  4567 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:47:47.055  4542  4567 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:47:47.055  4542  4567 D OpenGLRenderer: Swap behavior 1
+12-23 02:47:47.077  4542  4567 D EGL_emulation: eglCreateContext: 0x7d10c4c4bb20: maj 3 min 0 rcv 3
+12-23 02:47:47.112  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:47.146  4542  4542 I Choreographer: Skipped 58 frames!  The application may be doing too much work on its main thread.
+12-23 02:47:47.185  1868  2258 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:47:47.236  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:47.338  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:47.344  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:47.495  4542  4542 W biks.thumblink: Accessing hidden method Landroid/content/Context;->getOpPackageName()Ljava/lang/String; (light greylist, linking)
+12-23 02:47:47.526  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@deb324c)
+12-23 02:47:47.526  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@deb324c)
+12-23 02:47:47.566  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:48.352  4542  4567 I OpenGLRenderer: Davey! duration=2173ms; Flags=1, IntendedVsync=174795650948, Vsync=175762317576, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=175768749979, AnimationStart=175768800482, PerformTraversalsStart=175959465608, DrawStart=176045953452, SyncQueued=176184736738, SyncStart=176189657943, IssueDrawCommandsStart=176189704883, SwapBuffers=176884541558, FrameCompleted=176973955082, DequeueBufferDuration=57000, QueueBufferDuration=6088000, 
+12-23 02:47:48.356  4542  4542 W biks.thumblink: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 02:47:48.356  4542  4542 W biks.thumblink: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 02:47:48.356  4542  4542 W biks.thumblink: Accessing hidden method Landroid/os/Trace;->traceCounter(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 02:47:48.361  1914  1938 I ActivityManager: Displayed com.twtrubiks.thumblinks/.MainActivity: +2s502ms
+12-23 02:47:48.372  4542  4542 I Choreographer: Skipped 62 frames!  The application may be doing too much work on its main thread.
+12-23 02:47:48.373  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 421888
+12-23 02:47:48.433  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 421888
+12-23 02:47:48.503  4542  4567 I OpenGLRenderer: Davey! duration=1127ms; Flags=0, IntendedVsync=175946952270, Vsync=176980285562, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=176994436354, AnimationStart=176994459274, PerformTraversalsStart=177002257878, DrawStart=177002455445, SyncQueued=177005513573, SyncStart=177057084550, IssueDrawCommandsStart=177057141876, SwapBuffers=177057668309, FrameCompleted=177125896848, DequeueBufferDuration=27000, QueueBufferDuration=188000, 
+12-23 02:47:48.526  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@8db7ee4)
+12-23 02:47:48.526  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@8db7ee4)
+12-23 02:47:48.563  1868  1871 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:47:48.563  1868  1871 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:47:48.620  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:48.865  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 4 lines
+12-23 02:47:48.894  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:48.917  4542  4542 W biks.thumblink: Accessing hidden method Landroid/view/View;->getAccessibilityViewId()I (light greylist, reflection)
+12-23 02:47:48.961  4542  4558 I GestureController: can't find MotionEvent#setDisplayId(int)
+12-23 02:47:48.961  4542  4558 I GestureController: java.lang.NoSuchMethodException: setDisplayId [int]
+12-23 02:47:48.961  4542  4558 I GestureController: 	at java.lang.Class.getMethod(Class.java:2068)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at java.lang.Class.getMethod(Class.java:1690)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.uiautomator.GestureController.<clinit>(GestureController.java:64)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.uiautomator.GestureController.getInstance(GestureController.java:116)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.uiautomator.UiObject2.<init>(UiObject2.java:101)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.uiautomator.UiObject2.create(UiObject2.java:122)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.uiautomator.UiDevice.findObject(UiDevice.java:171)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.UiTest.waitFor$lambda$0(UiTest.kt:89)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.UiTest$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.UiTest.poll(UiTest.kt:98)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.UiTest.waitFor(UiTest.kt:89)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.SyncUiTest.launchSynced(SyncUiTest.kt:63)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at com.twtrubiks.thumblinks.SyncUiTest.typedTitleSurvivesSync(SyncUiTest.kt:174)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at java.lang.reflect.Method.invoke(Native Method)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.internal.runner.junit4.statement.RunBefores.evaluate(RunBefores.java:80)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.internal.runner.junit4.statement.RunAfters.evaluate(RunAfters.java:61)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:467)
+12-23 02:47:48.961  4542  4558 I GestureController: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2145)
+12-23 02:47:48.962  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題乙\E'].
+12-23 02:47:48.963  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:48.997  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q標題甲\E'].
+12-23 02:47:48.998  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:49.022  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:49.024  4542  4558 D UiObject2: Long-clicking on (627, 948).
+12-23 02:47:49.024  4542  4558 W UiObject2: Long-clicking on non-long-clickable object: android.view.accessibility.AccessibilityNodeInfo@8fc9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(553, 911 - 701, 985); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 標題甲; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:47:49.220  4542  4542 I ThumbLinks: 先把內建瀏覽器的引擎開起來
+12-23 02:47:49.285  4542  4542 D GeckoThread: State changed to LAUNCHED
+12-23 02:47:49.287  4542  4583 I GeckoThread: preparing to run Gecko
+12-23 02:47:49.290  4542  4542 D GeckoRuntime: Lifecycle: onCreate
+12-23 02:47:49.290  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:47:49.290  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:47:49.306  1914  1932 I ActivityManager: Start proc 4584:com.twtrubiks.thumblinks:crashhelper_disable_art_image_/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.crashhelper.CrashHelper
+12-23 02:47:49.307  4542  4542 D GeckoNetworkManager: Incoming event start for state OffNoListeners -> OnNoListeners
+12-23 02:47:49.309  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:47:49.310  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:47:49.310  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:47:49.310  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.310  4584  4584 I able_art_image: Late-enabling -Xcheck:jni
+12-23 02:47:49.311  4542  4583 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:47:49.312  1914  2371 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:47:49.312  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:47:49.312  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:47:49.312  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:47:49.337  4584  4584 W able_art_image: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:47:49.339  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnNoListeners -> OnNoListeners
+12-23 02:47:49.339  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:47:49.364  4542  4583 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:49.365  4542  4583 W Settings: Setting animator_duration_scale has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only global URI.
+12-23 02:47:49.367  4542  4583 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:49.369  4542  4583 E GeckoLibLoad: Load sqlite start
+12-23 02:47:49.369  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:47:49.369  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:47:49.369  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.371  4542  4583 E GeckoLibLoad: Load sqlite done
+12-23 02:47:49.371  4542  4583 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:49.371  4542  4583 E GeckoLibLoad: Load nss start
+12-23 02:47:49.371  4542  4583 E GeckoLibLoad: Load nss done
+12-23 02:47:49.371  4542  4583 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:47:49.372  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.380  4542  4583 E GeckoLibLoad: Loaded libs in 8.747481ms total, 10ms(10ms) user, 0ms(0ms) system, 0(0) faults
+12-23 02:47:49.380  4542  4583 D GeckoThread: State changed to LIBS_READY
+12-23 02:47:49.380  4542  4583 W GeckoThread: zerdatime 178002 - runGecko
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x24 arg 0x99178) (ignoring)
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x23 arg 0x7a8) (ignoring)
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:47:49.384  4584  4584 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:49.448  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:47:49.486  4542  4583 I Gecko:DumpUtils: Fifo watcher disabled via pref.
+12-23 02:47:49.525  4542  4583 W biks.thumblink: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (light greylist, JNI)
+12-23 02:47:49.525  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@68e6914)
+12-23 02:47:49.526  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@68e6914)
+12-23 02:47:49.526  4542  4583 W biks.thumblink: Accessing hidden field Ljava/lang/Boolean;->value:Z (light greylist, JNI)
+12-23 02:47:49.526  4542  4583 W biks.thumblink: Accessing hidden field Ljava/lang/Integer;->value:I (light greylist, JNI)
+12-23 02:47:49.526  4542  4583 W biks.thumblink: Accessing hidden field Ljava/lang/Long;->value:J (light greylist, JNI)
+12-23 02:47:49.526  4542  4583 W biks.thumblink: Accessing hidden field Ljava/lang/Double;->value:D (light greylist, JNI)
+12-23 02:47:49.526  4542  4583 D GeckoThread: State changed to JNI_READY
+12-23 02:47:49.687  4542  4583 I GeckoConsole: No chrome package registered for chrome://browser/content/built_in_addons.json
+12-23 02:47:49.691  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:47:49.700  4542  4583 D GeckoThread: State changed to PROFILE_READY
+12-23 02:47:49.710  4542  4583 D GeckoThread: State changed to RUNNING
+12-23 02:47:49.723  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:47:49.728  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:47:49.822  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q編輯\E'].
+12-23 02:47:49.823  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:49.832  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:49.936  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:50.022  4542  4542 W Gecko   : type=1400 audit(0.0:14): avc: denied { read } for name="product_name" dev="sysfs" ino=195 scontext=u:r:untrusted_app:s0:c67,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+12-23 02:47:50.040  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x24 arg 0x2350) (ignoring)
+12-23 02:47:50.040  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x23 arg 0x80) (ignoring)
+12-23 02:47:50.040  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:50.041  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x24 arg 0xc78) (ignoring)
+12-23 02:47:50.041  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+12-23 02:47:50.041  4542  4583 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:50.156  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:50.224  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:50.261  4542  4542 D GeckoNetworkManager: Incoming event enableNotifications for state OnNoListeners -> OnWithListeners
+12-23 02:47:50.271  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:47:50.271  1914  2371 W ActivityManager: Receiver with filter android.content.IntentFilter@62337b2 already registered for pid 4542, callerPackage is com.twtrubiks.thumblinks
+12-23 02:47:50.272  4542  4542 I ThumbLinks: 從 AMO 安裝 uBlock Origin
+12-23 02:47:50.279  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:47:50.279  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:47:50.283  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:50.284  4542  4558 D UiObject2: Clicking on (147, 1226).
+12-23 02:47:50.285  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@9c62; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(98, 1189 - 197, 1263); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 編輯; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:47:50.308  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qtitle_input\E'].
+12-23 02:47:50.308  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:50.328  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 4873878 , only wrote 4873680
+12-23 02:47:50.441  4542  4558 W UiDevice: Active window root not found.
+12-23 02:47:50.526  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da32303)
+12-23 02:47:50.526  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da32303)
+12-23 02:47:50.586  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3026944
+12-23 02:47:50.915  4542  4639 D ProfileInstaller: Installing profile for com.twtrubiks.thumblinks
+12-23 02:47:51.200  4542  4583 I GeckoConsole: 1797994071200	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing permissions: Error processing permissions.2: Value "menus" must either: must either [must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one of ["webRequest", "webRequestAuthProvider", "webRequestBlocking", "webRequestFilterResponse", "webRequestFilterResponse.serviceWorkerScript"]], must either [be one of ["mozillaAddons"], be one of ["geckoViewAddons", "nativeMessagingFromContent"], be one of ["activityLog"], be one of ["networkStatus"], or be one of ["telemetry"]], be one of ["alarms", "storage", "unlimitedStorage"], be one of ["declarativeNetRequestWithHostAccess"], be one of ["dns"], or be one of ["theme"]], must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one
+12-23 02:47:51.200  4542  4583 I GeckoConsole: 1797994071200	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing commands: An unexpected property was found in the WebExtension manifest.
+12-23 02:47:51.413  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qfavorite_button\E'].
+12-23 02:47:51.414  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:51.433  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:51.434  4542  4558 D UiObject2: Clicking on (1174, 196).
+12-23 02:47:51.452  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qtitle_input\E'].
+12-23 02:47:51.453  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:51.501  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:51.503  4542  4558 D UiObject2: Setting text to '打到一半的字'.
+12-23 02:47:51.551  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cbb40b9)
+12-23 02:47:51.552  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cbb40b9)
+12-23 02:47:51.860  4542  4542 D WebExtension: handleMessage GeckoView:WebExtension:InstallPrompt
+12-23 02:47:51.869  4542  4583 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnInstalling
+12-23 02:47:51.947  4542  4583 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnInstalled
+12-23 02:47:51.949  4542  4542 I ThumbLinks: uBlock Origin 1.78.0 可以用了
+12-23 02:47:51.968  4542  4583 D         : HostConnection::get() New Host Connection established 0x7d10c4c3f960, tid 4583
+12-23 02:47:51.996  4542  4583 D EGL_emulation: eglCreateContext: 0x7d10b3dea340: maj 3 min 0 rcv 3
+12-23 02:47:51.997  4542  4583 D EGL_emulation: eglMakeCurrent: 0x7d10b3dea340: ver 3 0 (tinfo 0x7d10c4c5bdc0)
+12-23 02:47:52.010  4542  4583 W VideoCapabilities: Unrecognized profile 4 for video/hevc
+12-23 02:47:52.014  4542  4583 I VideoCapabilities: Unsupported profile 4 for video/mp4v-es
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:47:52.020  4542  4583 D HardwareCodecCapability: Found candidate encoder OMX.google.h264.encoder
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:47:52.021  4542  4583 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:47:52.022  4542  4583 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:47:52.036  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, not connected pid, 3 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:47:52.037  4671  4671 I able_art_image: Late-enabling -Xcheck:jni
+12-23 02:47:52.041  1914  1932 I ActivityManager: Start proc 4671:com.twtrubiks.thumblinks:gpu_disable_art_image_/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$gpu
+12-23 02:47:52.045  4671  4671 W able_art_image: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:47:52.064  4542  4583 I GeckoConsole: 1797994072064	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing permissions: Error processing permissions.2: Value "menus" must either: must either [must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one of ["webRequest", "webRequestAuthProvider", "webRequestBlocking", "webRequestFilterResponse", "webRequestFilterResponse.serviceWorkerScript"]], must either [be one of ["mozillaAddons"], be one of ["geckoViewAddons", "nativeMessagingFromContent"], be one of ["activityLog"], be one of ["networkStatus"], or be one of ["telemetry"]], be one of ["alarms", "storage", "unlimitedStorage"], be one of ["declarativeNetRequestWithHostAccess"], be one of ["dns"], or be one of ["theme"]], must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one
+12-23 02:47:52.065  4542  4583 I GeckoConsole: 1797994072065	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing commands: An unexpected property was found in the WebExtension manifest.
+12-23 02:47:52.080  4542  4542 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:47:52.085  4671  4671 I ServiceChildProcess: onCreate, process name: com.twtrubiks.thumblinks:gpu_disable_art_image_
+12-23 02:47:52.087  4671  4671 D GeckoThread: State changed to LAUNCHED
+12-23 02:47:52.088  4671  4687 I GeckoThread: preparing to run Gecko
+12-23 02:47:52.090  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:47:52.090  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:47:52.090  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:52.091  4671  4687 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:47:52.093  4671  4687 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:52.093  4671  4687 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:52.093  4671  4687 E GeckoLibLoad: Load sqlite start
+12-23 02:47:52.094  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:47:52.094  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:47:52.094  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:52.094  4671  4687 E GeckoLibLoad: Load sqlite done
+12-23 02:47:52.094  4671  4687 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:52.094  4671  4687 E GeckoLibLoad: Load nss start
+12-23 02:47:52.094  4671  4687 E GeckoLibLoad: Load nss done
+12-23 02:47:52.094  4671  4687 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:47:52.095  4671  4687 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-8Cg2k9DQavfS7eIREbly9w==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:47:52.100  4671  4687 E GeckoLibLoad: Loaded libs in 5.606613ms total, 0ms(0ms) user, 0ms(0ms) system, 0(0) faults
+12-23 02:47:52.100  4671  4687 D GeckoThread: State changed to LIBS_READY
+12-23 02:47:52.100  4671  4687 W GeckoThread: zerdatime 180722 - runGecko
+12-23 02:47:52.101  4542  4583 D HardwareCodecCapability: Found candidate encoder OMX.google.vp8.encoder
+12-23 02:47:52.101  4542  4583 D HardwareCodecCapability: Found candidate decoder OMX.google.vp8.decoder
+12-23 02:47:52.109  4671  4687 D GeckoThread: State changed to RUNNING
+12-23 02:47:52.119  4671  4693 D         : HostConnection::get() New Host Connection established 0x7d10c3071700, tid 4693
+12-23 02:47:52.122  4671  4693 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:47:52.122  4671  4693 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:47:52.123  4671  4693 D EGL_emulation: eglCreateContext: 0x7d10c31163c0: maj 3 min 0 rcv 3
+12-23 02:47:52.124  4671  4693 D EGL_emulation: eglMakeCurrent: 0x7d10c31163c0: ver 3 0 (tinfo 0x7d10cb135f80)
+12-23 02:47:52.133  4671  4693 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:47:52.133  4671  4693 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:47:52.210  4542  4542 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:47:52.211  4542  4542 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 3 lines
+12-23 02:47:52.211  4542  4542 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:47:52.225  4542  4583 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnReady
+12-23 02:47:52.235  4542  4583 E GeckoConsole: [JavaScript Error: "Native manifests are not supported on android" {file: "resource://gre/modules/NativeManifests.sys.mjs" line: 44}]
+12-23 02:47:52.235  4542  4583 E GeckoConsole: init@resource://gre/modules/NativeManifests.sys.mjs:44:15
+12-23 02:47:52.235  4542  4583 E GeckoConsole: lookupManifest@resource://gre/modules/NativeManifests.sys.mjs:205:17
+12-23 02:47:52.235  4542  4583 E GeckoConsole: lookupManagedStorage@chrome://extensions/content/parent/ext-storage.js:89:36
+12-23 02:47:52.235  4542  4583 E GeckoConsole: getManagedStorageManifestData@chrome://extensions/content/parent/ext-storage.js:104:20
+12-23 02:47:52.235  4542  4583 E GeckoConsole: get@chrome://extensions/content/parent/ext-storage.js:414:30
+12-23 02:47:52.235  4542  4583 E GeckoConsole: recvAPICall/result</</<@resource://gre/modules/ExtensionParent.sys.mjs:1319:16
+12-23 02:47:52.235  4542  4583 E GeckoConsole: withCallContextData@resource://gre/modules/ExtensionParent.sys.mjs:750:14
+12-23 02:47:52.235  4542  4583 E GeckoConsole: recvAPICall/result</<@resource://gre/modules/ExtensionParent.sys.mjs:1318:19
+12-23 02:47:52.235  4542  4583 E GeckoConsole: withPendingBrowser@resource://gre/modules/ExtensionParent.sys.mjs:760:26
+12-23 02:47:52.235  4542  4583 E GeckoConsole: recvAPICall/result<@resource://gre/modules/ExtensionParent.sys.mjs:1317:24
+12-23 02:47:52.235  4542  4583 E GeckoConsole: callAndLog@resource://gre/modules/ExtensionParent.sys.mjs:1270:14
+12-23 02:47:52.235  4542  4583 E GeckoConsole: recvAPICall@resource://gre/modules/ExtensionParent.sys.mjs:1316:25
+12-23 02:47:52.238  4542  4583 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 4 lines
+12-23 02:47:52.255  4542  4583 E GeckoConsole: [JavaScript Error: "Native manifests are not supported on android" {file: "resource://gre/modules/NativeManifests.sys.mjs" line: 44}]
+12-23 02:47:52.255  4542  4583 E GeckoConsole: init@resource://gre/modules/NativeManifests.sys.mjs:44:15
+12-23 02:47:52.255  4542  4583 E GeckoConsole: lookupManifest@resource://gre/modules/NativeManifests.sys.mjs:205:17
+12-23 02:47:52.255  4542  4583 E GeckoConsole: lookupManagedStorage@chrome://extensions/content/parent/ext-storage.js:89:36
+12-23 02:47:52.255  4542  4583 E GeckoConsole: getManagedStorageManifestData@chrome://extensions/content/parent/ext-storage.js:104:20
+12-23 02:47:52.255  4542  4583 E GeckoConsole: get@chrome://extensions/content/parent/ext-storage.js:414:30
+12-23 02:47:52.255  4542  4583 E GeckoConsole: recvAPICall/result</</<@resource://gre/modules/ExtensionParent.sys.mjs:1319:16
+12-23 02:47:52.255  4542  4583 E GeckoConsole: withCallContextData@resource://gre/modules/ExtensionParent.sys.mjs:750:14
+12-23 02:47:52.255  4542  4583 E GeckoConsole: recvAPICall/result</<@resource://gre/modules/ExtensionParent.sys.mjs:1318:19
+12-23 02:47:52.255  4542  4583 E GeckoConsole: withPendingBrowser@resource://gre/modules/ExtensionParent.sys.mjs:760:26
+12-23 02:47:52.255  4542  4583 E GeckoConsole: recvAPICall/result<@resource://gre/modules/ExtensionParent.sys.mjs:1317:24
+12-23 02:47:52.255  4542  4583 E GeckoConsole: callAndLog@resource://gre/modules/ExtensionParent.sys.mjs:1270:14
+12-23 02:47:52.255  4542  4583 E GeckoConsole: recvAPICall@resource://gre/modules/ExtensionParent.sys.mjs:1316:25
+12-23 02:47:52.528  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5574df1)
+12-23 02:47:52.528  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5574df1)
+12-23 02:47:52.598  1914  2213 D WificondControl: Scan result ready event
+12-23 02:47:53.528  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@951cdd6)
+12-23 02:47:53.528  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@951cdd6)
+12-23 02:47:53.597  4542  4542 D GeckoNetworkManager: Incoming event enableNotifications for state OnWithListeners -> null
+12-23 02:47:53.597  4542  4542 W GeckoNetworkManager: Invalid event enableNotifications for state OnWithListeners
+12-23 02:47:54.243  4542  4542 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:47:54.244  4542  4542 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:47:54.244  4542  4542 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:47:54.532  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da3ad6b)
+12-23 02:47:54.532  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da3ad6b)
+12-23 02:47:54.619  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 5284144 , only wrote 5079600
+12-23 02:47:55.525  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qtitle_input\E'].
+12-23 02:47:55.526  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:55.529  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@949a0c8)
+12-23 02:47:55.529  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@949a0c8)
+12-23 02:47:55.540  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:55.541  4542  4558 D UiDevice: Taking screenshot (scale=0.500000, quality=90) and storing at /storage/emulated/0/Android/data/com.twtrubiks.thumblinks/files/screenshots/sync-04-typing.png.
+12-23 02:47:55.542  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:55.565  4532  4541 D         : HostConnection::get() New Host Connection established 0x77a7021bd660, tid 4541
+12-23 02:47:55.568  4532  4541 D OpenGLRenderer: Skia GL Pipeline
+12-23 02:47:55.569  1868  1871 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:47:55.569  4532  4720 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-23 02:47:55.577  4532  4720 W libc    : Unable to set property "qemu.gles" to "1": error code: 0x18
+12-23 02:47:55.577  4532  4720 E vndksupport: Could not load /vendor/lib64/egl/libGLES_emulation.so from sphal namespace: dlopen failed: library "/vendor/lib64/egl/libGLES_emulation.so" not found.
+12-23 02:47:55.577  4532  4720 E libEGL  : load_driver(/vendor/lib64/egl/libGLES_emulation.so): unknown
+12-23 02:47:55.578  4532  4720 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-23 02:47:55.578  4532  4720 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-23 02:47:55.581  4532  4720 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-23 02:47:55.585  4532  4720 D         : HostConnection::get() New Host Connection established 0x77a6fbc46000, tid 4720
+12-23 02:47:55.586  4532  4720 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:47:55.586  4532  4720 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:47:55.586  4532  4720 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:47:55.586  4532  4720 D OpenGLRenderer: Swap behavior 1
+12-23 02:47:55.587  4532  4720 D EGL_emulation: eglCreateContext: 0x77a6fbc36500: maj 3 min 0 rcv 3
+12-23 02:47:55.588  4532  4720 D EGL_emulation: eglMakeCurrent: 0x77a6fbc36500: ver 3 0 (tinfo 0x77a6fbc17380)
+12-23 02:47:55.589  1868  1871 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:47:55.801  4542  4558 D UiDevice: Executing shell command: dumpsys input_method
+12-23 02:47:55.813  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q儲存\E'].
+12-23 02:47:55.814  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:55.827  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q儲存\E'].
+12-23 02:47:55.827  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:55.838  4542  4558 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:47:55.839  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:55.840  4542  4558 D UiObject2: Clicking on (720, 2305).
+12-23 02:47:55.840  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@9b0c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(671, 2268 - 770, 2342); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 儲存; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:47:55.853  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 5079653 , only wrote 5079600
+12-23 02:47:55.858  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qlink_list\E'].
+12-23 02:47:55.858  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:56.530  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da65ee3)
+12-23 02:47:56.530  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@da65ee3)
+12-23 02:47:57.529  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@751c0e0)
+12-23 02:47:57.529  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@751c0e0)
+12-23 02:47:58.529  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3d38f99)
+12-23 02:47:58.529  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3d38f99)
+12-23 02:47:58.909  4542  4558 I TestRunner: finished: typedTitleSurvivesSync(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:47:58.911  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:58.911  4542  4542 I MonitoringInstr: Finishing activity: com.twtrubiks.thumblinks.MainActivity@9368483
+12-23 02:47:58.913  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: PAUSED
+12-23 02:47:58.918  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:47:58.918  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:47:58.961  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:47:58.961  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:47:58.961  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:58.979  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:47:58.979  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:47:59.002  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:59.012  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.051  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:59.062  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.063  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 5385791 , only wrote 5233680
+12-23 02:47:59.064  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:59.103  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:47:59.113  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.163  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.165  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.183  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.217  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.226  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:47:59.268  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.301  2544  2575 D         : HostConnection::get() New Host Connection established 0x7d10c4c3ca20, tid 2575
+12-23 02:47:59.319  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.476  4542  4558 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 3 lines
+12-23 02:47:59.526  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.536  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.536  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@11cafa4)
+12-23 02:47:59.536  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@11cafa4)
+12-23 02:47:59.577  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.581  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.614  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:47:59.614  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:47:59.615  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:47:59.630  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.677  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.681  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.731  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.769  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:47:59.783  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.811  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:47:59.838  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:47:59.862  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: STOPPED
+12-23 02:47:59.888  4542  4558 I TestRunner: started: remoteEditsShowEvenIfUploadFails(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:47:59.913  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:47:59.913  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:47:59.913  1914  4172 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:47:59.913  1914  4172 D OpenGLRenderer: Swap behavior 1
+12-23 02:47:59.938  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@9368483 in: DESTROYED
+12-23 02:47:59.943  1914  3405 I ActivityManager: Killing 2929:com.android.onetimeinitializer/u0a21 (adj 906): empty #17
+12-23 02:47:59.943  1914  1933 W libprocessgroup: kill(-2929, 9) failed: No such process
+12-23 02:47:59.946  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:47:59.955  1868  1875 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{5ec089f token=Token{b68023e ActivityRecord{95d72f9 u0 com.twtrubiks.thumblinks/.MainActivity t8}}}#0
+12-23 02:47:59.976  1914  4172 D EGL_emulation: eglCreateContext: 0x7d10ad54bb00: maj 3 min 0 rcv 3
+12-23 02:47:59.979  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:47:59.980  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:47:59.988  1914  1933 W libprocessgroup: kill(-2929, 9) failed: No such process
+12-23 02:47:59.988  1914  1933 I libprocessgroup: Successfully killed process cgroup uid 10021 pid 2929 in 45ms
+12-23 02:47:59.988  1869  1869 I Zygote  : Process 2929 exited due to signal (9)
+12-23 02:48:00.026  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:00.036  1914  4172 D EGL_emulation: eglMakeCurrent: 0x7d10ad54bb00: ver 3 0 (tinfo 0x7d10ad5a5a20)
+12-23 02:48:00.084  4542  4558 D UiDevice: Node not found with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:48:00.084  1914  1925 I ActivityManager: START u0 {flg=0x10008000 cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:00.191  1914  1965 W system_server: Long monitor contention with owner Binder:1914_1 (1925) at void com.android.server.wm.StackWindowController.<init>(int, com.android.server.wm.StackWindowListener, int, boolean, android.graphics.Rect, com.android.server.wm.WindowManagerService)(StackWindowController.java:70) waiters=0 in void com.android.server.wm.WindowAnimator.lambda$new$1(com.android.server.wm.WindowAnimator, long) for 101ms
+12-23 02:48:00.290  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q原本的標題\E'].
+12-23 02:48:00.290  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:00.436  4542  4542 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@ce31dc6
+12-23 02:48:00.448  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:48:00.448  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:48:00.451  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:00.452  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: PRE_ON_CREATE
+12-23 02:48:00.460  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: CREATED
+12-23 02:48:00.463  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STARTED
+12-23 02:48:00.463  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:00.463  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: RESUMED
+12-23 02:48:00.464  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:00.464  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:00.466  1914  1925 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:00.467  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:00.467  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:00.467  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:00.478  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:00.542  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5715588)
+12-23 02:48:00.542  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5715588)
+12-23 02:48:00.691  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:00.833  1563  1609 I chatty  : uid=1000(system) HwBinder:1563_2 identical 2 lines
+12-23 02:48:00.912  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:00.922  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q原本的標題\E'].
+12-23 02:48:00.994  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:00.995  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:01.025  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q原本的標題\E'].
+12-23 02:48:01.026  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:01.035  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:01.106  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:01.231  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 1 line
+12-23 02:48:01.262  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:01.293  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:01.298  1914  1938 I ActivityManager: Displayed com.twtrubiks.thumblinks/.MainActivity: +816ms
+12-23 02:48:01.465  1868  1942 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:01.465  1868  1942 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:01.512  4542  4553 I biks.thumblink: NativeAlloc concurrent copying GC freed 72575(2MB) AllocSpace objects, 11(420KB) LOS objects, 46% free, 6MB/12MB, paused 18us total 158.990ms
+12-23 02:48:01.531  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@682b9f7)
+12-23 02:48:01.531  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@682b9f7)
+12-23 02:48:01.622  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 421888
+12-23 02:48:01.665  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:01.710  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:01.814  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:01.814  4542  4558 D UiDevice: Pressing home button.
+12-23 02:48:01.817  1914  1936 D AutofillManagerService: Close system dialogs
+12-23 02:48:01.817  1914  1984 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=com.android.launcher3/.Launcher (has extras)} from uid 1000
+12-23 02:48:01.819  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: PAUSED
+12-23 02:48:01.906  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:01.908  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:01.915  1563  1609 I chatty  : uid=1000(system) HwBinder:1563_2 identical 1 line
+12-23 02:48:01.944  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:01.947  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.027  2047  2047 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{33b760 V.ED..... ........ 0,0-1440,84} canPanelBeCollapsed(): false
+12-23 02:48:02.028  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:02.038  2047  2047 I vol.Events: writeEvent dismiss_dialog volume_controller
+12-23 02:48:02.040  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:02.084  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STOPPED
+12-23 02:48:02.143  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.164  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.193  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:02.259  1914  1925 W system_server: Long monitor contention with owner android.anim (1965) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0(com.android.server.wm.WindowSurfacePlacer)(WindowSurfacePlacer.java:117) waiters=0 in boolean com.android.server.wm.WindowManagerService.containsShowWhenLockedWindow(android.os.IBinder) for 142ms
+12-23 02:48:02.493  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.519  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:02.519  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:02.520  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:02.524  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.527  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:02.534  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3461c00)
+12-23 02:48:02.534  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3461c00)
+12-23 02:48:02.585  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.676  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.736  1868  1871 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:02.736  1868  1871 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:02.752  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.822  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:02.941  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:48:02.942  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:48:02.942  1914  4172 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:48:02.942  1914  4172 D OpenGLRenderer: Swap behavior 1
+12-23 02:48:02.944  1914  4172 D EGL_emulation: eglCreateContext: 0x7d10ad54bb00: maj 3 min 0 rcv 3
+12-23 02:48:02.947  1914  4172 D EGL_emulation: eglMakeCurrent: 0x7d10ad54bb00: ver 3 0 (tinfo 0x7d10ad5a5a20)
+12-23 02:48:02.973  1914  2213 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.twtrubiks.thumblinks cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:02.973  1914  2213 W ActivityManager: Activity start request from 10067 stopped
+12-23 02:48:02.998  4542  4542 I ThumbLinks: 先把內建瀏覽器的引擎開起來
+12-23 02:48:03.533  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@25f3df)
+12-23 02:48:03.534  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@25f3df)
+12-23 02:48:04.068  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:04.533  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@df0f82c)
+12-23 02:48:04.533  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@df0f82c)
+12-23 02:48:04.833  4542  4542 W ThumbLinks: 同步失敗：server 出錯了（HTTP 413）
+12-23 02:48:05.540  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@93f42f5)
+12-23 02:48:05.541  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@93f42f5)
+12-23 02:48:05.883  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:05.887  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.069  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.169  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.170  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.176  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.250  1708  1755 E storaged: getDiskStats failed with result NOT_SUPPORTED and size 0
+12-23 02:48:06.277  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.277  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.283  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.383  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.384  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.390  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.490  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.490  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.496  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.536  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d4588a)
+12-23 02:48:06.536  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d4588a)
+12-23 02:48:06.596  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.597  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.602  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.702  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.702  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.708  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.808  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.809  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.816  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.916  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:06.920  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:06.959  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: RESTARTED
+12-23 02:48:06.968  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STARTED
+12-23 02:48:06.968  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:06.971  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: RESUMED
+12-23 02:48:06.971  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:06.971  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:06.973  1914  2213 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:06.973  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:06.973  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:06.973  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:06.975  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:06.979  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.061  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.063  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:07.112  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:07.113  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.116  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:07.120  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:07.121  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:07.168  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.176  4542  4558 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Quickstep, id=38, type=TYPE_APPLICATION, layer=0, bounds=Rect(0, 0 - 1440, 3120), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-23 02:48:07.176  4542  4558 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce4; boundsInParent: Rect(0, 0 - 1440, 3120); boundsInScreen: Rect(0, 0 - 1440, 3120); packageName: com.android.launcher3; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 02:48:07.176  4542  4558 W ByMatcher: Skipping null child (0 of 1)
+12-23 02:48:07.177  4542  4558 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce4; boundsInParent: Rect(0, 0 - 1440, 3120); boundsInScreen: Rect(0, 0 - 1440, 3120); packageName: com.android.launcher3; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 02:48:07.177  4542  4558 W ByMatcher: Skipping null child (0 of 1)
+12-23 02:48:07.184  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:07.230  4542  4570 D skia    : libjpeg error 102 <Start of Image> from ReadHeader
+12-23 02:48:07.230  4542  4570 D skia    : --- Failed to create image decoder with message 'incomplete input'
+12-23 02:48:07.230  4542  4570 D skia    : libjpeg error 102 <Start of Image> from ReadHeader
+12-23 02:48:07.230  4542  4570 D skia    : --- Failed to create image decoder with message 'incomplete input'
+12-23 02:48:07.239  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:07.289  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:07.289  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:07.305  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:07.307  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.339  4542  4542 W ThumbLinks: 同步失敗：server 出錯了（HTTP 413）
+12-23 02:48:07.362  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:07.538  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@caf9a60)
+12-23 02:48:07.538  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@caf9a60)
+12-23 02:48:07.569  1868  2238 W SurfaceFlinger: Attempting to set client state on removed layer: SnapshotStartingWindow for taskId=9#0
+12-23 02:48:07.569  1868  2238 W SurfaceFlinger: Attempting to destroy on removed layer: SnapshotStartingWindow for taskId=9#0
+12-23 02:48:08.525  1914  2213 E memtrack: Couldn't load memtrack module
+12-23 02:48:08.525  1914  2213 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:48:08.540  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b8027de)
+12-23 02:48:08.540  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b8027de)
+12-23 02:48:09.102  4542  4558 D UiDevice: Taking screenshot (scale=0.500000, quality=90) and storing at /storage/emulated/0/Android/data/com.twtrubiks.thumblinks/files/screenshots/sync-03-upload-failed.png.
+12-23 02:48:09.105  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:09.125  4532  4722 D         : HostConnection::get() New Host Connection established 0x77a6fbc464e0, tid 4722
+12-23 02:48:09.130  4532  4536 D         : HostConnection::get() New Host Connection established 0x77a6fbc46900, tid 4536
+12-23 02:48:09.230  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改的標題\E'].
+12-23 02:48:09.231  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:09.238  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:09.239  4542  4558 D UiObject2: Long-clicking on (700, 948).
+12-23 02:48:09.239  4542  4558 W UiObject2: Long-clicking on non-long-clickable object: android.view.accessibility.AccessibilityNodeInfo@c8f4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(553, 911 - 848, 985); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 電腦改的標題; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:09.544  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@56acdbf)
+12-23 02:48:09.544  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@56acdbf)
+12-23 02:48:09.795  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:48:09.803  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:48:09.804  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:48:09.877  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:09.910  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:09.918  1886  2671 W DnsTlsSocket: SSL_connect error 5, errno=111
+12-23 02:48:10.019  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:10.153  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:10.179  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q編輯\E'].
+12-23 02:48:10.180  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:10.206  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:10.340  4542  4567 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:48:10.369  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:10.430  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:10.434  4542  4558 D UiObject2: Clicking on (147, 1226).
+12-23 02:48:10.434  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@da65; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(98, 1189 - 197, 1263); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 編輯; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:10.465  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qtitle_input\E'].
+12-23 02:48:10.466  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:10.475  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 5234031 , only wrote 5233680
+12-23 02:48:10.537  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@30886db)
+12-23 02:48:10.537  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@30886db)
+12-23 02:48:10.545  4542  4558 W UiDevice: Active window root not found.
+12-23 02:48:10.832  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3026944
+12-23 02:48:11.242  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:11.242  4542  4558 D UiDevice: Pressing home button.
+12-23 02:48:11.244  1914  1936 D AutofillManagerService: Close system dialogs
+12-23 02:48:11.244  1914  1984 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=com.android.launcher3/.Launcher (has extras)} from uid 1000
+12-23 02:48:11.245  2047  2047 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{33b760 V.ED..... ........ 0,0-1440,84} canPanelBeCollapsed(): false
+12-23 02:48:11.245  2047  2047 I vol.Events: writeEvent dismiss_dialog volume_controller
+12-23 02:48:11.246  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: PAUSED
+12-23 02:48:11.337  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:11.348  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:11.350  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STOPPED
+12-23 02:48:11.358  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:11.361  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:11.406  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:11.454  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:11.459  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:11.491  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:11.537  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7feb5b7)
+12-23 02:48:11.537  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7feb5b7)
+12-23 02:48:11.598  2047  2296 D         : HostConnection::get() New Host Connection established 0x7d10cb02e000, tid 2296
+12-23 02:48:11.768  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:11.773  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 1 line
+12-23 02:48:11.874  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:11.946  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:11.946  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:11.948  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:11.955  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:11.970  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:11.996  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:12.048  1868  1875 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:12.048  1868  1875 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:12.048  1868  1875 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:12.048  1868  1875 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:12.075  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:12.395  1914  1925 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.twtrubiks.thumblinks cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:12.395  1914  1925 W ActivityManager: Activity start request from 10067 stopped
+12-23 02:48:12.541  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7421a43)
+12-23 02:48:12.541  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7421a43)
+12-23 02:48:12.901  1886  2967 W DnsTlsSocket: SSL_connect error 5, errno=111
+12-23 02:48:13.539  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@df7c8c0)
+12-23 02:48:13.539  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@df7c8c0)
+12-23 02:48:13.730  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 5544188 , only wrote 5389920
+12-23 02:48:14.538  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@62b29f9)
+12-23 02:48:14.538  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@62b29f9)
+12-23 02:48:15.542  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6c0ed3e)
+12-23 02:48:15.542  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6c0ed3e)
+12-23 02:48:16.266  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: RESTARTED
+12-23 02:48:16.267  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STARTED
+12-23 02:48:16.267  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:16.267  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: RESUMED
+12-23 02:48:16.268  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:16.268  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:16.274  1914  3405 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:16.274  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:16.274  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:16.274  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:16.281  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.293  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:16.339  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:16.344  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:16.344  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.392  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:16.408  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:16.412  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:16.455  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.515  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:16.528  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.546  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d11ed25)
+12-23 02:48:16.547  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d11ed25)
+12-23 02:48:16.640  4542  4542 W ThumbLinks: 同步失敗：server 出錯了（HTTP 413）
+12-23 02:48:16.744  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:16.746  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.845  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:16.946  1868  2258 W SurfaceFlinger: Attempting to set client state on removed layer: SnapshotStartingWindow for taskId=9#0
+12-23 02:48:16.946  1868  2258 W SurfaceFlinger: Attempting to destroy on removed layer: SnapshotStartingWindow for taskId=9#0
+12-23 02:48:17.545  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@74ae352)
+12-23 02:48:17.545  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@74ae352)
+12-23 02:48:17.737  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qtitle_input\E'].
+12-23 02:48:17.744  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:17.844  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:17.890  4542  4558 I TestRunner: finished: remoteEditsShowEvenIfUploadFails(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:48:17.897  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:17.899  4542  4542 I MonitoringInstr: Finishing activity: com.twtrubiks.thumblinks.MainActivity@b421f9e
+12-23 02:48:17.905  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: PAUSED
+12-23 02:48:17.936  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:17.952  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:17.999  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:18.005  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.046  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:18.057  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.087  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:18.107  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.163  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.203  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:18.214  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.220  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.230  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.260  2544  2577 D         : HostConnection::get() New Host Connection established 0x7d10c4c3c180, tid 2577
+12-23 02:48:18.260  2544  2571 D         : HostConnection::get() New Host Connection established 0x7d10c4c3da40, tid 2571
+12-23 02:48:18.264  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.467  4542  4558 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 4 lines
+12-23 02:48:18.518  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.524  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.547  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5aec502)
+12-23 02:48:18.548  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5aec502)
+12-23 02:48:18.568  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.605  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.606  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:18.606  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:18.607  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:18.609  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:18.618  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.669  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.676  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.704  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:18.705  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:18.719  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:18.741  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: STOPPED
+12-23 02:48:18.768  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@b421f9e in: DESTROYED
+12-23 02:48:18.771  4542  4558 I TestRunner: started: settingsAndBothWays(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:48:18.800  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:48:18.801  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:18.892  4542  4558 D UiDevice: Node not found with selector: BySelector [RES='\Qandroid:id/aerr_close\E'].
+12-23 02:48:18.893  1914  3405 I ActivityManager: START u0 {flg=0x10008000 cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:19.098  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q手機上原本的\E'].
+12-23 02:48:19.098  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:19.104  4542  4542 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@7e3b218
+12-23 02:48:19.197  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: PRE_ON_CREATE
+12-23 02:48:19.205  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: CREATED
+12-23 02:48:19.206  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STARTED
+12-23 02:48:19.207  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:19.207  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: RESUMED
+12-23 02:48:19.207  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:19.207  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:19.211  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:19.212  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:19.212  1914  2371 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:19.213  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:19.213  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:19.213  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:19.548  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7c06c6b)
+12-23 02:48:19.548  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7c06c6b)
+12-23 02:48:19.583  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:19.687  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 2 lines
+12-23 02:48:19.729  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:19.754  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q手機上原本的\E'].
+12-23 02:48:19.785  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:19.786  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:19.850  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:19.858  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q手機上原本的\E'].
+12-23 02:48:19.862  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:19.953  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:19.994  1914  1938 I ActivityManager: Displayed com.twtrubiks.thumblinks/.MainActivity: +890ms
+12-23 02:48:19.999  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:20.075  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:20.316  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 421888
+12-23 02:48:20.336  1868  1871 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:20.336  1868  1871 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:20.370  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:20.505  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qmore_button\E'].
+12-23 02:48:20.506  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:20.516  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:20.544  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ea0ee0c)
+12-23 02:48:20.545  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ea0ee0c)
+12-23 02:48:20.552  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:20.563  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 1 line
+12-23 02:48:20.631  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:20.647  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:20.650  4542  4558 D UiObject2: Clicking on (1342, 196).
+12-23 02:48:20.680  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 5390212 , only wrote 5389920
+12-23 02:48:20.681  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q同步設定\E'].
+12-23 02:48:20.681  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:20.833  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:48:20.858  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-23 02:48:20.864  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1355776
+12-23 02:48:21.123  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:21.268  4542  4567 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 2 lines
+12-23 02:48:21.295  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:21.328  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:21.363  4542  4558 D UiObject2: Clicking on (1174, 728).
+12-23 02:48:21.364  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@11e95; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1076, 691 - 1273, 765); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 同步設定; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:21.390  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_url\E'].
+12-23 02:48:21.391  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:21.432  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:21.501  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:21.542  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@174def8)
+12-23 02:48:21.542  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@174def8)
+12-23 02:48:21.584  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:21.585  4542  4558 W UiDevice: Active window root not found.
+12-23 02:48:21.644  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:21.685  4542  4558 D UiObject2: Setting text to 'links.example'.
+12-23 02:48:21.764  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_save\E'].
+12-23 02:48:21.764  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:21.974  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.180  4542  4542 I ThumbLinks: 先把內建瀏覽器的引擎開起來
+12-23 02:48:22.181  4542  4558 D UiObject2: Clicking on (720, 1194).
+12-23 02:48:22.206  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Qserver 網址要是\E.*$'].
+12-23 02:48:22.207  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.319  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_url\E'].
+12-23 02:48:22.319  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.452  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.457  4542  4558 D UiObject2: Setting text to 'http://127.0.0.1:41885'.
+12-23 02:48:22.464  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_token\E'].
+12-23 02:48:22.464  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.498  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.545  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3dcba36)
+12-23 02:48:22.545  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3dcba36)
+12-23 02:48:22.555  4542  4558 D UiObject2: Setting text to 'bad-token'.
+12-23 02:48:22.559  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_save\E'].
+12-23 02:48:22.562  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.754  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:22.814  4542  4558 D UiObject2: Clicking on (720, 1270).
+12-23 02:48:22.833  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q同步失敗：token 不對\E'].
+12-23 02:48:22.833  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.020  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q同步失敗：token 不對\E'].
+12-23 02:48:23.074  4542  4542 W ThumbLinks: 同步失敗：token 不對
+12-23 02:48:23.121  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q同步失敗：token 不對\E'].
+12-23 02:48:23.122  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.211  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_token\E'].
+12-23 02:48:23.212  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.254  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.259  4542  4558 D UiObject2: Setting text to 'good-token'.
+12-23 02:48:23.262  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qsync_save\E'].
+12-23 02:48:23.263  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.392  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.402  4542  4558 D UiObject2: Clicking on (720, 1270).
+12-23 02:48:23.433  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Q同步好了\E.*$'].
+12-23 02:48:23.439  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:23.544  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@17bed37)
+12-23 02:48:23.544  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@17bed37)
+12-23 02:48:23.681  2426  3000 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-23 02:48:23.681  2426  2426 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-23 02:48:23.682  2426  2426 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-23 02:48:23.682  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:48:23.682  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:48:23.685  2426  2426 I Dialer  : VvmTaskReceiver - task received
+12-23 02:48:23.685  2426  2426 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-23 02:48:23.685  2426  2426 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-23 02:48:23.685  2426  2426 I Dialer  : RetryPolicy - retry #3 for com.android.voicemail.impl.ActivationTask@26b7085 queued, executing in 5000
+12-23 02:48:23.685  2426  2426 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@26b7085 added
+12-23 02:48:23.685  2426  2426 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-23 02:48:23.685  2426  2426 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-23 02:48:23.696  4542  4558 D UiDevice: Executing shell command: dumpsys input_method
+12-23 02:48:23.728  4542  4558 D UiDevice: Taking screenshot (scale=0.500000, quality=90) and storing at /storage/emulated/0/Android/data/com.twtrubiks.thumblinks/files/screenshots/sync-01-settings.png.
+12-23 02:48:23.729  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:24.008  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:24.008  4542  4558 D UiDevice: Pressing back button.
+12-23 02:48:24.010  1914  1931 D AutofillManagerService: onBackKeyPressed()
+12-23 02:48:24.035  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦上加的\E'].
+12-23 02:48:24.035  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:24.118  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q手機上原本的\E'].
+12-23 02:48:24.120  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:24.187  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 421888
+12-23 02:48:24.543  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9b243c2)
+12-23 02:48:24.543  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9b243c2)
+12-23 02:48:24.932  4542  4558 D UiDevice: Taking screenshot (scale=0.500000, quality=90) and storing at /storage/emulated/0/Android/data/com.twtrubiks.thumblinks/files/screenshots/sync-02-list.png.
+12-23 02:48:24.933  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:25.060  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qfavorite_button\E'].
+12-23 02:48:25.060  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:25.067  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:25.068  4542  4558 D UiObject2: Clicking on (1300, 678).
+12-23 02:48:25.079  1790  1810 D hwcomposer: hw_composer sent 96 syncs in 84s
+12-23 02:48:25.544  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b9825d3)
+12-23 02:48:25.545  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b9825d3)
+12-23 02:48:26.543  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f809510)
+12-23 02:48:26.543  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f809510)
+12-23 02:48:27.543  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@18a8809)
+12-23 02:48:27.543  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@18a8809)
+12-23 02:48:28.095  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:28.095  4542  4558 D UiDevice: Pressing home button.
+12-23 02:48:28.097  1914  1936 D AutofillManagerService: Close system dialogs
+12-23 02:48:28.097  2047  2047 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{33b760 V.ED..... ........ 0,0-1440,84} canPanelBeCollapsed(): false
+12-23 02:48:28.097  2047  2047 I vol.Events: writeEvent dismiss_dialog volume_controller
+12-23 02:48:28.097  1914  1984 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=com.android.launcher3/.Launcher (has extras)} from uid 1000
+12-23 02:48:28.099  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: PAUSED
+12-23 02:48:28.103  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:28.106  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STOPPED
+12-23 02:48:28.149  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:28.155  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-23 02:48:28.163  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:28.219  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:28.255  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.257  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:28.278  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.286  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 6118157 , only wrote 5754960
+12-23 02:48:28.334  2047  2502 D         : HostConnection::get() New Host Connection established 0x7d10cb1c6720, tid 2502
+12-23 02:48:28.551  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f6c4cd4)
+12-23 02:48:28.551  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f6c4cd4)
+12-23 02:48:28.623  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.719  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.727  2426  3000 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@26b7085
+12-23 02:48:28.727  2426  3000 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-23 02:48:28.757  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.801  2451  2993 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 02:48:28.802  2426  3000 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-23 02:48:28.802  2426  3000 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-23 02:48:28.804  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:28.804  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:28.804  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:28.807  1868  2258 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:28.807  1868  2258 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:28.807  1868  2258 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:28.807  1868  2258 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:28.809  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:28.812  2451  2463 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 02:48:28.813  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:28.848  2426  3000 I Dialer  : TelephonyMangerCompat.setVisualVoicemailSmsFilterSettings - using TelephonyManager
+12-23 02:48:28.860  2426  3000 I Dialer  : TelephonyMangerCompat.sendVisualVoicemailSms - using TelephonyManager
+12-23 02:48:28.910  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:48:28.910  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:48:28.910  1914  4172 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:48:28.910  1914  4172 D OpenGLRenderer: Swap behavior 1
+12-23 02:48:28.921  1914  4172 D EGL_emulation: eglCreateContext: 0x7d10ad54bb00: maj 3 min 0 rcv 3
+12-23 02:48:28.957  1914  4172 D EGL_emulation: eglMakeCurrent: 0x7d10ad54bb00: ver 3 0 (tinfo 0x7d10ad5a5a20)
+12-23 02:48:29.196  1914  1926 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.twtrubiks.thumblinks cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:29.196  1914  1926 W ActivityManager: Activity start request from 10067 stopped
+12-23 02:48:29.548  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aa69304)
+12-23 02:48:29.548  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aa69304)
+12-23 02:48:30.547  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2d000ed)
+12-23 02:48:30.547  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2d000ed)
+12-23 02:48:31.547  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@726cb22)
+12-23 02:48:31.547  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@726cb22)
+12-23 02:48:32.551  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bb509b3)
+12-23 02:48:32.552  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bb509b3)
+12-23 02:48:33.119  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: RESTARTED
+12-23 02:48:33.120  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STARTED
+12-23 02:48:33.120  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:33.120  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: RESUMED
+12-23 02:48:33.121  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:33.121  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:33.121  1914  2213 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:33.121  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:33.121  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:33.121  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.130  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:33.131  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:33.171  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.188  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:33.196  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:33.198  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.233  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:33.241  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:33.242  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:33.245  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.305  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:33.389  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.412  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.512  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:33.550  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a1e43b8)
+12-23 02:48:33.550  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a1e43b8)
+12-23 02:48:33.589  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:33.681  1868  2238 W SurfaceFlinger: Attempting to set client state on removed layer: SnapshotStartingWindow for taskId=10#0
+12-23 02:48:33.681  1868  2238 W SurfaceFlinger: Attempting to destroy on removed layer: SnapshotStartingWindow for taskId=10#0
+12-23 02:48:33.681  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:34.320  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改過的標題\E'].
+12-23 02:48:34.324  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:34.448  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:34.448  4542  4558 D UiDevice: Pressing home button.
+12-23 02:48:34.465  1914  1936 D AutofillManagerService: Close system dialogs
+12-23 02:48:34.466  1914  1984 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=com.android.launcher3/.Launcher (has extras)} from uid 1000
+12-23 02:48:34.478  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: PAUSED
+12-23 02:48:34.489  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:34.497  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STOPPED
+12-23 02:48:34.520  2047  2047 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{33b760 V.ED..... ........ 0,0-1440,84} canPanelBeCollapsed(): false
+12-23 02:48:34.520  2047  2047 I vol.Events: writeEvent dismiss_dialog volume_controller
+12-23 02:48:34.535  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:34.550  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:34.554  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c4fe364)
+12-23 02:48:34.554  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c4fe364)
+12-23 02:48:34.558  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:34.590  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:34.703  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:34.721  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:35.098  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 6 lines
+12-23 02:48:35.179  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:35.186  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:35.186  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:35.190  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:35.197  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:35.238  1868  1871 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:35.238  1868  1871 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:35.239  1868  1871 W SurfaceFlinger: Attempting to set client state on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:35.239  1868  1871 W SurfaceFlinger: Attempting to destroy on removed layer: com.twtrubiks.thumblinks/com.twtrubiks.thumblinks.MainActivity#0
+12-23 02:48:35.553  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b5cd339)
+12-23 02:48:35.553  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b5cd339)
+12-23 02:48:35.569  1914  1926 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.twtrubiks.thumblinks cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 10067
+12-23 02:48:35.569  1914  1926 W ActivityManager: Activity start request from 10067 stopped
+12-23 02:48:36.130  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:36.554  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5f77d7e)
+12-23 02:48:36.554  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5f77d7e)
+12-23 02:48:37.553  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1102df)
+12-23 02:48:37.553  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1102df)
+12-23 02:48:38.555  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d985b2c)
+12-23 02:48:38.555  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d985b2c)
+12-23 02:48:39.477  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: RESTARTED
+12-23 02:48:39.486  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STARTED
+12-23 02:48:39.486  4542  4542 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:39.486  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: RESUMED
+12-23 02:48:39.487  4542  4542 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:39.487  4542  4542 D GeckoNetworkManager: Incoming event start for state OffWithListeners -> OnWithListeners
+12-23 02:48:39.492  1914  2498 D ConnectivityService: requestNetwork for uid/pid:10067/4542 NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:39.492  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:39.492  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:39.492  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:39.499  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, 4671 pid, 2 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:39.509  4542  4542 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:39.510  4542  4542 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:39.537  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.545  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:39.546  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:39.554  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7114beb)
+12-23 02:48:39.554  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:39.554  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7114beb)
+12-23 02:48:39.617  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.633  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.688  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:39.740  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.815  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.845  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:39.916  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.939  2047  2268 I chatty  : uid=10013(com.android.systemui) RenderThread identical 1 line
+12-23 02:48:39.976  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:39.982  1868  1942 W SurfaceFlinger: Attempting to set client state on removed layer: SnapshotStartingWindow for taskId=10#0
+12-23 02:48:39.982  1868  1942 W SurfaceFlinger: Attempting to destroy on removed layer: SnapshotStartingWindow for taskId=10#0
+12-23 02:48:40.557  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@72c4d60)
+12-23 02:48:40.558  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@72c4d60)
+12-23 02:48:40.592  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q電腦改過的標題\E'].
+12-23 02:48:40.597  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:40.881  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='\Q電腦改過的標題\E'].
+12-23 02:48:40.881  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qmore_button\E'].
+12-23 02:48:40.881  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:40.994  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:41.001  4542  4558 D UiObject2: Clicking on (1342, 196).
+12-23 02:48:41.028  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q立即同步\E'].
+12-23 02:48:41.032  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 5755629 , only wrote 5754960
+12-23 02:48:41.033  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:41.231  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1695744
+12-23 02:48:41.252  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-23 02:48:41.255  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1695744
+12-23 02:48:41.412  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:41.489  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:41.558  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@af8df8c)
+12-23 02:48:41.558  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@af8df8c)
+12-23 02:48:41.711  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:41.744  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:41.837  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:41.858  4542  4558 D UiObject2: Clicking on (1174, 728).
+12-23 02:48:41.858  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@13a32; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1076, 691 - 1273, 765); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 立即同步; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:41.894  4542  4558 W GestureController: Gestures took longer than expected (33ms >> 16ms), device might be in a busy state.
+12-23 02:48:41.895  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Q同步好了\E.*$'].
+12-23 02:48:41.896  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:41.930  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:41.986  4542  4558 D UiDevice: Node not found with selector: BySelector [TEXT='^\Q同步好了\E.*$'].
+12-23 02:48:42.086  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Q同步好了\E.*$'].
+12-23 02:48:42.086  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:42.149  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:42.213  4542  4567 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:48:42.243  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:42.245  4542  4567 D OpenGLRenderer: endAllActiveAnimators on 0x7d10b2549800 (UnprojectedRipple) with handle 0x7d10c4d64a60
+12-23 02:48:42.279  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:42.283  4542  4558 W UiDevice: Active window root not found.
+12-23 02:48:42.476  4542  4558 D UiDevice: Retrieving node with selector: BySelector [RES='\Qmore_button\E'].
+12-23 02:48:42.476  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:42.518  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:42.520  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:42.520  4542  4558 D UiObject2: Clicking on (1342, 196).
+12-23 02:48:42.550  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Q同步設定\E'].
+12-23 02:48:42.550  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:42.556  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@901feea)
+12-23 02:48:42.556  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@901feea)
+12-23 02:48:42.716  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1695744
+12-23 02:48:42.748  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-23 02:48:42.774  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1695744
+12-23 02:48:43.043  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:43.179  4542  4567 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 2 lines
+12-23 02:48:43.215  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:43.233  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:43.264  4542  4558 D UiObject2: Clicking on (1174, 896).
+12-23 02:48:43.264  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1487d; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1076, 859 - 1273, 933); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 同步設定; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:43.295  4542  4558 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Q停止同步\E.*$'].
+12-23 02:48:43.296  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:43.371  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:43.410  4542  4567 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:48:43.522  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:43.524  4542  4558 W UiDevice: Active window root not found.
+12-23 02:48:43.563  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@20024b7)
+12-23 02:48:43.563  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@20024b7)
+12-23 02:48:43.695  4542  4558 W QueryController: Could not detect idle state.
+12-23 02:48:43.707  4542  4558 D UiObject2: Clicking on (720, 1634).
+12-23 02:48:43.707  4542  4558 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1213e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(401, 1597 - 1039, 1671); packageName: com.twtrubiks.thumblinks; className: android.widget.TextView; text: 停止同步（清單留在手機上）; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-23 02:48:43.745  4542  4558 W GestureController: Gestures took longer than expected (38ms >> 16ms), device might be in a busy state.
+12-23 02:48:43.788  4542  4558 I TestRunner: finished: settingsAndBothWays(com.twtrubiks.thumblinks.SyncUiTest)
+12-23 02:48:43.796  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:43.847  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:43.890  4542  4542 I MonitoringInstr: Finishing activity: com.twtrubiks.thumblinks.MainActivity@52ac30
+12-23 02:48:43.901  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:43.957  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:43.961  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: PAUSED
+12-23 02:48:44.007  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.051  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:44.057  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.084  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:44.086  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:44.108  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.158  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.168  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:44.208  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.226  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.242  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.258  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.282  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:44.309  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.360  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.365  1914  1938 W system_server: Long monitor contention with owner android.anim (1965) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0(com.android.server.wm.WindowSurfacePlacer)(WindowSurfacePlacer.java:117) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 148ms
+12-23 02:48:44.374  2047  2061 D         : HostConnection::get() New Host Connection established 0x7d10c4c45000, tid 2061
+12-23 02:48:44.415  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.468  4542  4558 I chatty  : uid=10067(com.twtrubiks.thumblinks) identical 1 line
+12-23 02:48:44.519  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.557  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2cc4e54)
+12-23 02:48:44.558  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2cc4e54)
+12-23 02:48:44.569  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.612  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.620  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.667  4542  4542 D GeckoRuntime: Lifecycle: onPause
+12-23 02:48:44.667  4542  4542 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:48:44.672  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:48:44.673  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.682  4542  4615 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4671 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:48:44.704  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.723  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.731  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.773  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.797  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:44.826  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.877  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.885  4542  4567 D EGL_emulation: eglMakeCurrent: 0x7d10c4c4bb20: ver 3 0 (tinfo 0x7d10c4c0de80)
+12-23 02:48:44.928  4542  4558 I MonitoringInstr: Unstopped activity count: 1
+12-23 02:48:44.934  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: STOPPED
+12-23 02:48:44.949  4542  4542 D LifecycleMonitor: Lifecycle status change: com.twtrubiks.thumblinks.MainActivity@52ac30 in: DESTROYED
+12-23 02:48:44.959  1868  2258 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{1f0a168 token=Token{8b9cc8b ActivityRecord{6fbf25a u0 com.twtrubiks.thumblinks/.MainActivity t10}}}#0
+12-23 02:48:44.979  4542  4558 I TestRunner: run finished: 3 tests, 0 failed, 0 ignored
+12-23 02:48:44.985  1914  2674 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@10248f2
+12-23 02:48:44.986  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:48:44.988  1914  2674 I ActivityManager: Force stopping com.twtrubiks.thumblinks appid=10067 user=0: finished inst
+12-23 02:48:44.988  1914  2674 I ActivityManager: Killing 4584:com.twtrubiks.thumblinks:crashhelper_disable_art_image_/u0a67 (adj 100): stop com.twtrubiks.thumblinks
+12-23 02:48:44.988  1914  2674 W ActivityManager: Scheduling restart of crashed service com.twtrubiks.thumblinks/org.mozilla.gecko.crashhelper.CrashHelper in 1000ms
+12-23 02:48:44.988  1914  1933 W libprocessgroup: kill(-4584, 9) failed: No such process
+12-23 02:48:44.988  1914  4793 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-23 02:48:44.988  1914  4793 W Binder  : java.lang.Throwable
+12-23 02:48:44.988  1914  4793 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:1114)
+12-23 02:48:44.988  1914  4793 W Binder  : 	at android.app.IInstrumentationWatcher$Stub$Proxy.instrumentationFinished(IInstrumentationWatcher.java:164)
+12-23 02:48:44.988  1914  4793 W Binder  : 	at com.android.server.am.InstrumentationReporter$MyThread.run(InstrumentationReporter.java:86)
+12-23 02:48:44.991  4532  4532 D AndroidRuntime: Shutting down VM
+12-23 02:48:44.992  1914  2674 I ActivityManager: Killing 4671:com.twtrubiks.thumblinks:gpu_disable_art_image_/u0a67 (adj 900): stop com.twtrubiks.thumblinks
+12-23 02:48:44.992  1914  2674 W ActivityManager: Scheduling restart of crashed service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$gpu in 10996ms
+12-23 02:48:44.998  1914  2674 I ActivityManager: Killing 4542:com.twtrubiks.thumblinks/u0a67 (adj 0): stop com.twtrubiks.thumblinks
+12-23 02:48:45.034  1914  1933 W libprocessgroup: kill(-4584, 9) failed: No such process
+12-23 02:48:45.038  1869  1869 I Zygote  : Process 4584 exited due to signal (9)
+12-23 02:48:45.038  1869  1869 I Zygote  : Process 4671 exited due to signal (9)
+12-23 02:48:45.078  1914  1933 W libprocessgroup: kill(-4584, 9) failed: No such process
+12-23 02:48:45.078  1914  1933 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 4584 in 90ms
+12-23 02:48:45.079  1914  1933 W libprocessgroup: kill(-4671, 9) failed: No such process
+12-23 02:48:45.079  1914  1933 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 4671 in 0ms
+12-23 02:48:45.079  1914  1933 W libprocessgroup: kill(-4542, 9) failed: No such process
+12-23 02:48:45.104  1869  1869 I Zygote  : Process 4542 exited due to signal (9)
+12-23 02:48:45.118  1914  1938 W ActivityManager: setHasOverlayUi called on unknown pid: 4542
+12-23 02:48:45.123  1914  1933 W libprocessgroup: kill(-4542, 9) failed: No such process
+12-23 02:48:45.123  1914  1933 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 4542 in 44ms
+12-23 02:48:45.281  1914  2199 I ActivityManager: Force stopping com.twtrubiks.thumblinks appid=10067 user=0: from pid 4796
+12-23 02:48:45.285  2124  2124 D CarrierSvcBindHelper: No carrier app for: 0

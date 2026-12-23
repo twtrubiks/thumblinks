@@ -1,0 +1,8 @@
+
+com.twtrubiks.thumblinks.SystemUiTest:.
+
+Time: 30.649
+
+OK (1 test)
+
+

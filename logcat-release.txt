@@ -1,0 +1,951 @@
+--------- beginning of system
+12-23 02:48:51.819  1914  2371 I ActivityManager: START u0 {flg=0x10000000 cmp=com.twtrubiks.thumblinks/.MainActivity} from uid 2000
+12-23 02:48:51.846  1914  1932 I ActivityManager: Start proc 4845:com.twtrubiks.thumblinks/u0a67 for activity com.twtrubiks.thumblinks/.MainActivity
+--------- beginning of main
+12-23 02:48:51.851  4845  4845 W biks.thumblink: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:48:51.914  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:51.985  4845  4845 D OpenGLRenderer: Skia GL Pipeline
+12-23 02:48:51.988  1868  2258 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:48:52.122  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:52.246  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:52.249  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:48:52.293  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:52.314  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-23 02:48:52.314  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotation(F)Z (dark greylist, linking)
+12-23 02:48:52.314  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setScaleY(F)Z (dark greylist, linking)
+12-23 02:48:52.314  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getMatrix(Landroid/graphics/Matrix;)V (dark greylist, linking)
+12-23 02:48:52.314  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setCameraDistance(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setClipToOutline(Z)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setClipToOutline(Z)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 1 line
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotationX(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setAlpha(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setElevation(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setTranslationY(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setRotationY(F)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setOutline(Landroid/graphics/Outline;)Z (dark greylist, linking)
+12-23 02:48:52.315  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setScaleX(F)Z (dark greylist, linking)
+12-23 02:48:52.316  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->setTranslationX(F)Z (dark greylist, linking)
+12-23 02:48:52.316  4845  4845 W biks.thumblink: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-23 02:48:52.371  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:52.389  4845  4863 D         : HostConnection::get() New Host Connection established 0x7d10c3070b60, tid 4863
+12-23 02:48:52.391  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:52.425  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:52.440  4845  4863 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:48:52.440  4845  4863 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:48:52.440  4845  4863 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:48:52.440  4845  4863 D OpenGLRenderer: Swap behavior 1
+12-23 02:48:52.441  4845  4863 D EGL_emulation: eglCreateContext: 0x7d10c316e8c0: maj 3 min 0 rcv 3
+12-23 02:48:52.442  4845  4863 D EGL_emulation: eglMakeCurrent: 0x7d10c316e8c0: ver 3 0 (tinfo 0x7d10c3058000)
+12-23 02:48:52.443  1868  2258 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:48:52.495  4845  4863 D EGL_emulation: eglMakeCurrent: 0x7d10c316e8c0: ver 3 0 (tinfo 0x7d10c3058000)
+12-23 02:48:52.559  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@63a63d6)
+12-23 02:48:52.559  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@63a63d6)
+12-23 02:48:52.894  1914  1938 I ActivityManager: Displayed com.twtrubiks.thumblinks/.MainActivity: +1s27ms
+12-23 02:48:52.909  1868  2258 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:52.909  1868  2258 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.twtrubiks.thumblinks#0
+12-23 02:48:52.934  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:52.990  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:48:53.559  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@527494f)
+12-23 02:48:53.559  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@527494f)
+12-23 02:48:54.205  1914  2494 V BackupManagerConstants: getFullBackupRequiredNetworkType(...) returns 2
+12-23 02:48:54.205  1914  2494 V BackupManagerConstants: getFullBackupRequireCharging(...) returns true
+12-23 02:48:54.459  4845  4845 I ThumbLinks: 先把內建瀏覽器的引擎開起來
+12-23 02:48:54.464  4845  4845 D GeckoThread: State changed to LAUNCHED
+12-23 02:48:54.466  4845  4870 I GeckoThread: preparing to run Gecko
+12-23 02:48:54.467  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:48:54.467  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:48:54.467  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.467  4845  4870 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:48:54.468  4845  4845 D GeckoRuntime: Lifecycle: onCreate
+12-23 02:48:54.468  4845  4845 D GeckoRuntime: Lifecycle: onStart
+12-23 02:48:54.468  4845  4845 D GeckoRuntime: Lifecycle: onResume
+12-23 02:48:54.468  4845  4845 D GeckoNetworkManager: Incoming event start for state OffNoListeners -> OnNoListeners
+12-23 02:48:54.468  4845  4845 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:54.472  4872  4872 W able_art_image: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:48:54.472  1914  2213 D ConnectivityService: requestNetwork for uid/pid:10067/4845 NetworkRequest [ TRACK_DEFAULT id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ]
+12-23 02:48:54.472  4845  4870 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:54.472  1914  2005 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:54.472  1914  2005 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:54.473  2124  2124 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] with score 60
+12-23 02:48:54.473  4845  4870 W Settings: Setting animator_duration_scale has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only global URI.
+12-23 02:48:54.474  4845  4845 D GeckoNetworkManager: Incoming event receivedUpdate for state OnNoListeners -> OnNoListeners
+12-23 02:48:54.475  1914  1932 I ActivityManager: Start proc 4872:com.twtrubiks.thumblinks:crashhelper_disable_art_image_/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.crashhelper.CrashHelper
+12-23 02:48:54.475  4845  4845 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x24 arg 0x99178) (ignoring)
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x23 arg 0x7a8) (ignoring)
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libcrashhelper.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:48:54.487  4872  4872 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.508  4845  4870 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:54.509  4845  4870 E GeckoLibLoad: Load sqlite start
+12-23 02:48:54.509  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:48:54.509  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:48:54.509  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.509  4845  4870 E GeckoLibLoad: Load sqlite done
+12-23 02:48:54.509  4845  4870 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:54.509  4845  4870 E GeckoLibLoad: Load nss start
+12-23 02:48:54.509  4845  4870 E GeckoLibLoad: Load nss done
+12-23 02:48:54.509  4845  4870 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:48:54.510  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.515  4845  4870 E GeckoLibLoad: Loaded libs in 5.867093ms total, 0ms(0ms) user, 0ms(0ms) system, 0(0) faults
+12-23 02:48:54.515  4845  4870 D GeckoThread: State changed to LIBS_READY
+12-23 02:48:54.515  4845  4870 W GeckoThread: zerdatime 243137 - runGecko
+12-23 02:48:54.559  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6ad9ce3)
+12-23 02:48:54.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6ad9ce3)
+12-23 02:48:54.566  4845  4870 I Gecko:DumpUtils: Fifo watcher disabled via pref.
+12-23 02:48:54.573  4845  4870 D GeckoThread: State changed to JNI_READY
+12-23 02:48:54.608  4845  4870 I GeckoConsole: No chrome package registered for chrome://browser/content/built_in_addons.json
+12-23 02:48:54.614  4845  4870 D GeckoThread: State changed to PROFILE_READY
+12-23 02:48:54.619  4845  4870 D GeckoThread: State changed to RUNNING
+12-23 02:48:54.662  4845  4845 W Gecko   : type=1400 audit(0.0:15): avc: denied { read } for name="product_name" dev="sysfs" ino=195 scontext=u:r:untrusted_app:s0:c67,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+12-23 02:48:54.670  4845  4845 I ThumbLinks: 從 AMO 安裝 uBlock Origin
+12-23 02:48:54.677  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x24 arg 0x2350) (ignoring)
+12-23 02:48:54.677  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x23 arg 0x80) (ignoring)
+12-23 02:48:54.677  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.678  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x24 arg 0xc78) (ignoring)
+12-23 02:48:54.678  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+12-23 02:48:54.678  4845  4870 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:54.682  4845  4845 D GeckoNetworkManager: Incoming event enableNotifications for state OnNoListeners -> OnWithListeners
+12-23 02:48:54.688  4845  4845 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:54.689  1914  3405 W ActivityManager: Receiver with filter android.content.IntentFilter@84b26e0 already registered for pid 4845, callerPackage is com.twtrubiks.thumblinks
+12-23 02:48:54.689  4845  4845 D GeckoNetworkManager: Incoming event receivedUpdate for state OnWithListeners -> OnWithListeners
+12-23 02:48:54.690  4845  4845 D GeckoNetworkManager: New network state: UP, WIFI, WIFI
+12-23 02:48:55.218  4845  4870 I GeckoConsole: 1797994135218	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing permissions: Error processing permissions.2: Value "menus" must either: must either [must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one of ["webRequest", "webRequestAuthProvider", "webRequestBlocking", "webRequestFilterResponse", "webRequestFilterResponse.serviceWorkerScript"]], must either [be one of ["mozillaAddons"], be one of ["geckoViewAddons", "nativeMessagingFromContent"], be one of ["activityLog"], be one of ["networkStatus"], or be one of ["telemetry"]], be one of ["alarms", "storage", "unlimitedStorage"], be one of ["declarativeNetRequestWithHostAccess"], be one of ["dns"], or be one of ["theme"]], must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one
+12-23 02:48:55.219  4845  4870 I GeckoConsole: 1797994135219	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing commands: An unexpected property was found in the WebExtension manifest.
+12-23 02:48:55.407  1914  2033 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 02:48:55.559  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a4bff0d)
+12-23 02:48:55.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a4bff0d)
+12-23 02:48:56.061  1868  2258 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:48:56.061  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:48:56.085  4942  4942 D         : HostConnection::get() New Host Connection established 0x7a3f47a2ee40, tid 4942
+12-23 02:48:56.111  4845  4845 D WebExtension: handleMessage GeckoView:WebExtension:InstallPrompt
+12-23 02:48:56.120  4845  4870 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnInstalling
+12-23 02:48:56.160  4845  4870 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnInstalled
+12-23 02:48:56.162  4845  4845 I ThumbLinks: uBlock Origin 1.78.0 可以用了
+12-23 02:48:56.164  4845  4870 I GeckoConsole: 1797994136164	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing permissions: Error processing permissions.2: Value "menus" must either: must either [must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one of ["webRequest", "webRequestAuthProvider", "webRequestBlocking", "webRequestFilterResponse", "webRequestFilterResponse.serviceWorkerScript"]], must either [be one of ["mozillaAddons"], be one of ["geckoViewAddons", "nativeMessagingFromContent"], be one of ["activityLog"], be one of ["networkStatus"], or be one of ["telemetry"]], be one of ["alarms", "storage", "unlimitedStorage"], be one of ["declarativeNetRequestWithHostAccess"], be one of ["dns"], or be one of ["theme"]], must either [must either [be one of ["idle"], be one of ["activeTab"], be one of ["cookies"], be one of ["publicSuffix"], be one of ["scripting"], or be one
+12-23 02:48:56.164  4845  4870 I GeckoConsole: 1797994136164	addons.webextension.uBlock0@raymondhill.net	WARN	Loading extension 'uBlock0@raymondhill.net': Reading manifest: Warning processing commands: An unexpected property was found in the WebExtension manifest.
+12-23 02:48:56.184  4845  4870 D         : HostConnection::get() New Host Connection established 0x7d10c4d56e00, tid 4870
+12-23 02:48:56.185  4845  4870 D EGL_emulation: eglCreateContext: 0x7d10c4d81980: maj 3 min 0 rcv 3
+12-23 02:48:56.186  4845  4870 D EGL_emulation: eglMakeCurrent: 0x7d10c4d81980: ver 3 0 (tinfo 0x7d10c4dcbae0)
+12-23 02:48:56.193  4845  4870 W VideoCapabilities: Unrecognized profile 4 for video/hevc
+12-23 02:48:56.194  4845  4870 I VideoCapabilities: Unsupported profile 4 for video/mp4v-es
+12-23 02:48:56.194  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:48:56.194  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: Found candidate encoder OMX.google.h264.encoder
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-mlaw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/raw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/amr-wb
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/hevc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW10B video/x-vnd.on2.vp9
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/mp4v-es
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/vorbis
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/gsm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/3gpp
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE video/avc
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/flac
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/opus
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SWE audio/mp4a-latm
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/mpeg
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW audio/g711-alaw
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp8
+12-23 02:48:56.195  4845  4870 D HardwareCodecCapability: MIME support: SW video/x-vnd.on2.vp9
+12-23 02:48:56.201  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: FOREGROUND priority, 0 importance, not connected pid, 3 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:48:56.208  4950  4950 W able_art_image: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:48:56.211  1914  1932 I ActivityManager: Start proc 4950:com.twtrubiks.thumblinks:gpu_disable_art_image_/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$gpu
+12-23 02:48:56.227  4950  4950 I ServiceChildProcess: onCreate, process name: com.twtrubiks.thumblinks:gpu_disable_art_image_
+12-23 02:48:56.227  4950  4950 D GeckoThread: State changed to LAUNCHED
+12-23 02:48:56.229  4950  4966 I GeckoThread: preparing to run Gecko
+12-23 02:48:56.230  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:48:56.230  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:48:56.230  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:56.230  4950  4966 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:48:56.231  4950  4966 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:56.231  4950  4966 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:56.233  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:48:56.233  4845  4870 D HardwareCodecCapability: Found candidate encoder OMX.google.vp8.encoder
+12-23 02:48:56.233  4845  4870 D HardwareCodecCapability: Found candidate decoder OMX.google.vp8.decoder
+12-23 02:48:56.240  4950  4966 E GeckoLibLoad: Load sqlite start
+12-23 02:48:56.240  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:48:56.240  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:48:56.240  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:56.240  4950  4966 E GeckoLibLoad: Load sqlite done
+12-23 02:48:56.240  4950  4966 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:56.240  4950  4966 E GeckoLibLoad: Load nss start
+12-23 02:48:56.240  4950  4966 E GeckoLibLoad: Load nss done
+12-23 02:48:56.240  4950  4966 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:48:56.241  4950  4966 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:48:56.246  4950  4966 E GeckoLibLoad: Loaded libs in 5.468382ms total, 0ms(10ms) user, 0ms(0ms) system, 0(0) faults
+12-23 02:48:56.246  4950  4966 D GeckoThread: State changed to LIBS_READY
+12-23 02:48:56.253  4950  4966 W GeckoThread: zerdatime 244875 - runGecko
+12-23 02:48:56.262  4950  4966 D GeckoThread: State changed to RUNNING
+12-23 02:48:56.276  4950  4973 D         : HostConnection::get() New Host Connection established 0x7d10c3070aa0, tid 4973
+12-23 02:48:56.278  4950  4973 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:48:56.278  4950  4973 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:48:56.279  4950  4973 D EGL_emulation: eglCreateContext: 0x7d10c31161e0: maj 3 min 0 rcv 3
+12-23 02:48:56.280  4950  4973 D EGL_emulation: eglMakeCurrent: 0x7d10c31161e0: ver 3 0 (tinfo 0x7d10cb135e20)
+12-23 02:48:56.288  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:48:56.288  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:48:56.385  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:48:56.386  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 3 lines
+12-23 02:48:56.386  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:48:56.395  4845  4870 W GeckoEventDispatcher: No listener for GeckoView:WebExtension:OnReady
+12-23 02:48:56.412  4845  4870 E GeckoConsole: [JavaScript Error: "Native manifests are not supported on android" {file: "resource://gre/modules/NativeManifests.sys.mjs" line: 44}]
+12-23 02:48:56.412  4845  4870 E GeckoConsole: init@resource://gre/modules/NativeManifests.sys.mjs:44:15
+12-23 02:48:56.412  4845  4870 E GeckoConsole: lookupManifest@resource://gre/modules/NativeManifests.sys.mjs:205:17
+12-23 02:48:56.412  4845  4870 E GeckoConsole: lookupManagedStorage@chrome://extensions/content/parent/ext-storage.js:89:36
+12-23 02:48:56.412  4845  4870 E GeckoConsole: getManagedStorageManifestData@chrome://extensions/content/parent/ext-storage.js:104:20
+12-23 02:48:56.412  4845  4870 E GeckoConsole: get@chrome://extensions/content/parent/ext-storage.js:414:30
+12-23 02:48:56.412  4845  4870 E GeckoConsole: recvAPICall/result</</<@resource://gre/modules/ExtensionParent.sys.mjs:1319:16
+12-23 02:48:56.412  4845  4870 E GeckoConsole: withCallContextData@resource://gre/modules/ExtensionParent.sys.mjs:750:14
+12-23 02:48:56.412  4845  4870 E GeckoConsole: recvAPICall/result</<@resource://gre/modules/ExtensionParent.sys.mjs:1318:19
+12-23 02:48:56.412  4845  4870 E GeckoConsole: withPendingBrowser@resource://gre/modules/ExtensionParent.sys.mjs:760:26
+12-23 02:48:56.412  4845  4870 E GeckoConsole: recvAPICall/result<@resource://gre/modules/ExtensionParent.sys.mjs:1317:24
+12-23 02:48:56.412  4845  4870 E GeckoConsole: callAndLog@resource://gre/modules/ExtensionParent.sys.mjs:1270:14
+12-23 02:48:56.412  4845  4870 E GeckoConsole: recvAPICall@resource://gre/modules/ExtensionParent.sys.mjs:1316:25
+12-23 02:48:56.417  4845  4870 I chatty  : uid=10067(com.twtrubiks.thumblinks) Gecko identical 4 lines
+12-23 02:48:56.428  4845  4870 E GeckoConsole: [JavaScript Error: "Native manifests are not supported on android" {file: "resource://gre/modules/NativeManifests.sys.mjs" line: 44}]
+12-23 02:48:56.428  4845  4870 E GeckoConsole: init@resource://gre/modules/NativeManifests.sys.mjs:44:15
+12-23 02:48:56.428  4845  4870 E GeckoConsole: lookupManifest@resource://gre/modules/NativeManifests.sys.mjs:205:17
+12-23 02:48:56.428  4845  4870 E GeckoConsole: lookupManagedStorage@chrome://extensions/content/parent/ext-storage.js:89:36
+12-23 02:48:56.428  4845  4870 E GeckoConsole: getManagedStorageManifestData@chrome://extensions/content/parent/ext-storage.js:104:20
+12-23 02:48:56.428  4845  4870 E GeckoConsole: get@chrome://extensions/content/parent/ext-storage.js:414:30
+12-23 02:48:56.428  4845  4870 E GeckoConsole: recvAPICall/result</</<@resource://gre/modules/ExtensionParent.sys.mjs:1319:16
+12-23 02:48:56.428  4845  4870 E GeckoConsole: withCallContextData@resource://gre/modules/ExtensionParent.sys.mjs:750:14
+12-23 02:48:56.428  4845  4870 E GeckoConsole: recvAPICall/result</<@resource://gre/modules/ExtensionParent.sys.mjs:1318:19
+12-23 02:48:56.428  4845  4870 E GeckoConsole: withPendingBrowser@resource://gre/modules/ExtensionParent.sys.mjs:760:26
+12-23 02:48:56.428  4845  4870 E GeckoConsole: recvAPICall/result<@resource://gre/modules/ExtensionParent.sys.mjs:1317:24
+12-23 02:48:56.428  4845  4870 E GeckoConsole: callAndLog@resource://gre/modules/ExtensionParent.sys.mjs:1270:14
+12-23 02:48:56.428  4845  4870 E GeckoConsole: recvAPICall@resource://gre/modules/ExtensionParent.sys.mjs:1316:25
+12-23 02:48:56.465  4988  4988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:48:56.467  4988  4988 I app_process: RelocateImage: /system/bin/patchoat --input-image-location=/system/framework/boot.art --output-image-directory=/data/local/tmp/dalvik-cache/x86_64 --instruction-set=x86_64 --base-offset-delta=14987264
+12-23 02:48:56.560  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@54f02c5)
+12-23 02:48:56.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@54f02c5)
+12-23 02:48:56.685  4988  4988 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:48:56.688  4988  4988 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:48:56.689  4988  4988 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:48:56.700  4988  4988 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 02:48:56.713  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:48:57.222  4845  5006 D ProfileInstaller: Installing profile for com.twtrubiks.thumblinks
+12-23 02:48:57.560  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@81ac928)
+12-23 02:48:57.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@81ac928)
+12-23 02:48:57.759  4988  4988 W AccessibilityNodeInfoDumper: Fetch time: 28ms
+12-23 02:48:57.760  1914  2371 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@eda641a
+12-23 02:48:57.760  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:48:57.764  4988  4988 D AndroidRuntime: Shutting down VM
+12-23 02:48:57.776  4845  4850 I biks.thumblink: Compiler allocated 4MB to compile q2 g8.p(int)
+12-23 02:48:57.886  5010  5010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:48:57.910  5010  5010 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:48:57.911  5010  5010 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:48:57.920  5010  5010 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:48:57.921  5010  5010 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=1208.0, y[0]=2798.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=246542, downTime=246542, deviceId=0, source=0x1002 }
+12-23 02:48:57.925  5010  5010 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1208.0, y[0]=2798.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=246542, downTime=246542, deviceId=0, source=0x1002 }
+12-23 02:48:57.927  5010  5010 D AndroidRuntime: Shutting down VM
+12-23 02:48:57.929  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 6036535 , only wrote 6036480
+12-23 02:48:57.997  4845  4845 D GeckoNetworkManager: Incoming event enableNotifications for state OnWithListeners -> null
+12-23 02:48:57.997  4845  4845 W GeckoNetworkManager: Invalid event enableNotifications for state OnWithListeners
+12-23 02:48:58.560  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2aa7e6)
+12-23 02:48:58.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2aa7e6)
+12-23 02:48:58.626  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:48:58.627  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 1 line
+12-23 02:48:58.627  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:48:59.560  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@635c127)
+12-23 02:48:59.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@635c127)
+12-23 02:49:00.006  5024  5024 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:00.034  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:00.051  5024  5024 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:00.052  5024  5024 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:00.052  5024  5024 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:00.075  5024  5024 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 02:49:00.094  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:00.560  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3b348c3)
+12-23 02:49:00.560  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3b348c3)
+12-23 02:49:01.109  5024  5024 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-23 02:49:01.109  1914  4173 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@ec7c57d
+12-23 02:49:01.110  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:01.132  5024  5024 D AndroidRuntime: Shutting down VM
+12-23 02:49:01.140  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 6342614 , only wrote 6190560
+12-23 02:49:01.233  5041  5041 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:01.256  5041  5041 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:01.257  5041  5041 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:01.267  5041  5041 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:01.269  5041  5041 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=572.0, y[0]=462.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=249889, downTime=249889, deviceId=0, source=0x1002 }
+12-23 02:49:01.274  5041  5041 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=572.0, y[0]=462.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=249889, downTime=249889, deviceId=0, source=0x1002 }
+12-23 02:49:01.276  1914  2213 D AutofillManagerServiceImpl: Reset component for user 0 ()
+12-23 02:49:01.282  5041  5041 D AndroidRuntime: Shutting down VM
+12-23 02:49:01.307  2034  2034 I LatinIME: Starting input. Cursor position = 0,0
+12-23 02:49:01.436  5052  5052 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:01.480  5052  5052 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:01.492  5052  5052 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:01.524  5052  5052 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:01.528  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_H, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:01.540  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 40960
+12-23 02:49:01.540  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_H, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:01.559  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17489920
+12-23 02:49:01.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@32407ca)
+12-23 02:49:01.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@32407ca)
+12-23 02:49:01.566  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17489920
+12-23 02:49:01.599  1563  1609 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 40960
+12-23 02:49:01.624  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17489920
+12-23 02:49:01.660  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:01.732  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:01.739  2034  3707 D EGL_emulation: eglMakeCurrent: 0x7d10b509b0e0: ver 3 0 (tinfo 0x7d10b53bada0)
+12-23 02:49:01.745  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:01.882  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.006  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.012  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_P, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.088  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_P, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.222  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_S, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.321  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_S, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.322  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SHIFT_LEFT, scanCode=0, metaState=META_SHIFT_ON|META_SHIFT_LEFT_ON, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.325  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SEMICOLON, scanCode=0, metaState=META_SHIFT_ON|META_SHIFT_LEFT_ON, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.326  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SEMICOLON, scanCode=0, metaState=META_SHIFT_ON|META_SHIFT_LEFT_ON, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.327  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SHIFT_LEFT, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.327  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.453  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.543  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7ba07ed)
+12-23 02:49:02.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7ba07ed)
+12-23 02:49:02.703  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.712  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.712  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.713  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.716  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.780  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.850  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:02.937  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_H, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.005  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_H, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.151  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_U, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.254  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_U, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.255  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_B, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.487  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_B, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.494  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_PERIOD, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.569  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6edc622)
+12-23 02:49:03.569  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6edc622)
+12-23 02:49:03.574  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_PERIOD, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.651  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_C, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.722  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_C, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.889  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_O, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.988  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_O, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.989  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_M, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.990  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_M, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.990  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:03.999  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.077  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.255  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.258  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.269  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.354  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.530  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.538  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.568  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5e7e8b3)
+12-23 02:49:04.568  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5e7e8b3)
+12-23 02:49:04.698  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_SLASH, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.859  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.977  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_G, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:04.990  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:05.129  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_I, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:05.294  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:05.390  5052  5052 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_T, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=250150, downTime=250150, deviceId=-1, source=0x101 }
+12-23 02:49:05.394  5052  5052 D AndroidRuntime: Shutting down VM
+12-23 02:49:05.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@56e5d0f)
+12-23 02:49:05.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@56e5d0f)
+12-23 02:49:05.817  5073  5073 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:05.851  5073  5073 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:05.852  5073  5073 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:05.871  5073  5073 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:05.871  5073  5073 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=254493, downTime=254493, deviceId=-1, source=0x101 }
+12-23 02:49:05.872  5073  5073 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=254493, downTime=254493, deviceId=-1, source=0x101 }
+12-23 02:49:05.872  1914  1931 D AutofillManagerService: onBackKeyPressed()
+12-23 02:49:05.877  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:49:05.877  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:05.880  5073  5073 D AndroidRuntime: Shutting down VM
+12-23 02:49:05.890  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 40960
+12-23 02:49:05.905  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:49:05.905  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:05.906  2034  3707 D EGL_emulation: eglMakeCurrent: 0x7d10b509b0e0: ver 3 0 (tinfo 0x7d10b53bada0)
+12-23 02:49:05.952  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 40960
+12-23 02:49:06.252  1708  1755 E storaged: getDiskStats failed with result NOT_SUPPORTED and size 0
+12-23 02:49:06.563  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b1c1146)
+12-23 02:49:06.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b1c1146)
+12-23 02:49:06.976  5084  5084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:07.000  5084  5084 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:07.001  5084  5084 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:07.010  5084  5084 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:07.012  5084  5084 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=228.0, y[0]=714.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=255632, downTime=255632, deviceId=0, source=0x1002 }
+12-23 02:49:07.014  5084  5084 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=228.0, y[0]=714.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=255632, downTime=255632, deviceId=0, source=0x1002 }
+12-23 02:49:07.017  5084  5084 D AndroidRuntime: Shutting down VM
+12-23 02:49:07.017  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 6190615 , only wrote 6190560
+12-23 02:49:07.119  4845  4845 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-23 02:49:07.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f0f4834)
+12-23 02:49:07.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f0f4834)
+12-23 02:49:07.755  4845  4850 I biks.thumblink: Compiler allocated 4MB to compile boolean ga1.d(zp3, o91)
+12-23 02:49:08.072  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2883584
+12-23 02:49:08.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@db9c65d)
+12-23 02:49:08.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@db9c65d)
+12-23 02:49:08.621  1914  3405 E memtrack: Couldn't load memtrack module
+12-23 02:49:08.621  1914  3405 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:09.109  5106  5106 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:09.133  5106  5106 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:09.134  5106  5106 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:09.134  5106  5106 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:09.144  5106  5106 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 02:49:09.148  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:09.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@472b3a0)
+12-23 02:49:09.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@472b3a0)
+12-23 02:49:10.166  5106  5106 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-23 02:49:10.167  1914  2199 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@b77fbd2
+12-23 02:49:10.168  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:10.172  5106  5106 D AndroidRuntime: Shutting down VM
+12-23 02:49:10.214  4845  4850 I biks.thumblink: Compiler allocated 4MB to compile q2 g8.p(int)
+12-23 02:49:10.242  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 6498196 , only wrote 6345360
+12-23 02:49:10.255  1868  1871 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:49:10.255  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:49:10.275  5125  5125 D         : HostConnection::get() New Host Connection established 0x7f098222ee40, tid 5125
+12-23 02:49:10.561  5127  5127 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:10.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236031e)
+12-23 02:49:10.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236031e)
+12-23 02:49:10.597  5127  5127 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:10.598  5127  5127 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:10.615  5127  5127 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:10.616  5127  5127 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=720.0, y[0]=2109.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=259237, downTime=259237, deviceId=0, source=0x1002 }
+12-23 02:49:10.618  5127  5127 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=720.0, y[0]=2109.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=259237, downTime=259237, deviceId=0, source=0x1002 }
+12-23 02:49:10.623  5127  5127 D AndroidRuntime: Shutting down VM
+12-23 02:49:10.624  1833  3322 W audio_hw_generic: Not supplying enough data to HAL, expected position 6345420 , only wrote 6345360
+12-23 02:49:11.564  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d26a7ff)
+12-23 02:49:11.564  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d26a7ff)
+12-23 02:49:11.701  5141  5141 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:11.724  5141  5141 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:11.725  5141  5141 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:11.725  5141  5141 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:11.736  5141  5141 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 02:49:11.739  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:12.565  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e3b332a)
+12-23 02:49:12.565  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e3b332a)
+12-23 02:49:12.761  5141  5141 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-23 02:49:12.761  1914  5138 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@edf69cc
+12-23 02:49:12.762  1914  1914 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 02:49:12.763  5141  5141 D AndroidRuntime: Shutting down VM
+12-23 02:49:12.771  4845  4850 I biks.thumblink: Compiler allocated 4MB to compile q2 g8.p(int)
+12-23 02:49:12.846  1868  1871 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 02:49:12.847  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:49:12.870  5158  5158 D         : HostConnection::get() New Host Connection established 0x703ba462ee40, tid 5158
+12-23 02:49:13.130  5160  5160 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:13.153  5160  5160 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:13.153  5160  5160 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:13.164  5160  5160 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:13.165  5160  5160 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=664.0, y[0]=755.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261786, downTime=261786, deviceId=0, source=0x1002 }
+12-23 02:49:13.168  5160  5160 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=664.0, y[0]=755.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261786, downTime=261786, deviceId=0, source=0x1002 }
+12-23 02:49:13.171  5160  5160 D AndroidRuntime: Shutting down VM
+12-23 02:49:13.187  4845  4845 D ThumbLinks: onLoadRequest target=1 gesture=false redirect=false https://github.com/git/git
+12-23 02:49:13.206  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab33 updateBindings: FOREGROUND priority, 0 importance, not connected pid, 3 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:49:13.211  5171  5171 W le_art_image_3: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:13.214  1914  5138 I ActivityManager: Start proc 5171:com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_33/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$tab33
+12-23 02:49:13.217  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:49:13.218  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:13.227  5171  5171 I ServiceChildProcess: onCreate, process name: com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_33
+12-23 02:49:13.227  5171  5171 D GeckoThread: State changed to LAUNCHED
+12-23 02:49:13.228  5171  5187 I GeckoThread: preparing to run Gecko
+12-23 02:49:13.448  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab33 updateBindings: FOREGROUND priority, 2 importance, 5171 pid, 0 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:49:13.448  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:49:13.448  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:49:13.448  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:13.449  5171  5187 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:49:13.451  5171  5187 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:13.451  5171  5187 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:13.452  5171  5187 E GeckoLibLoad: Load sqlite start
+12-23 02:49:13.452  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:49:13.452  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:49:13.452  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:13.452  5171  5187 E GeckoLibLoad: Load sqlite done
+12-23 02:49:13.452  5171  5187 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:13.452  5171  5187 E GeckoLibLoad: Load nss start
+12-23 02:49:13.452  5171  5187 E GeckoLibLoad: Load nss done
+12-23 02:49:13.452  5171  5187 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:13.453  1697  1725 D DrmHal  : found drm@1.0 IDrmFactory clearkey
+12-23 02:49:13.454  1697  1725 D DrmHal  : found drm@1.0 IDrmFactory default
+12-23 02:49:13.454  1697  1725 D DrmHal  : found drm@1.0 IDrmFactory widevine
+12-23 02:49:13.454  1697  1725 D DrmHal  : found drm@1.1 IDrmFactory clearkey
+12-23 02:49:13.454  1697  1725 D DrmHal  : found drm@1.1 IDrmFactory widevine
+12-23 02:49:13.455  1697  1725 D CryptoHal: found drm@1.0 ICryptoFactory clearkey
+12-23 02:49:13.455  1697  1725 D CryptoHal: found drm@1.0 ICryptoFactory default
+12-23 02:49:13.455  1697  1725 D CryptoHal: found drm@1.0 ICryptoFactory widevine
+12-23 02:49:13.455  1697  1725 D CryptoHal: found drm@1.1 ICryptoFactory clearkey
+12-23 02:49:13.455  1697  1725 D CryptoHal: found drm@1.1 ICryptoFactory widevine
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:49:13.458  5171  5187 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:13.477  5171  5187 E GeckoLibLoad: Loaded libs in 24.504007ms total, 0ms(0ms) user, 10ms(10ms) system, 0(0) faults
+12-23 02:49:13.477  5171  5187 D GeckoThread: State changed to LIBS_READY
+12-23 02:49:13.477  5171  5187 W GeckoThread: zerdatime 262099 - runGecko
+12-23 02:49:13.562  5171  5187 D GeckoThread: State changed to RUNNING
+12-23 02:49:13.565  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9ea44d0)
+12-23 02:49:13.565  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9ea44d0)
+12-23 02:49:13.614  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.658  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 4 lines
+12-23 02:49:13.658  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.659  4950  4968 D OpenGLRenderer: Skia GL Pipeline
+12-23 02:49:13.664  4845  4870 I GeckoSession: zerdatime 262286 - chrome startup finished
+12-23 02:49:13.702  5171  5171 W com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_33: type=1400 audit(0.0:16): avc: denied { read } for comm=57656220436F6E74656E74 name="product_name" dev="sysfs" ino=195 scontext=u:r:untrusted_app:s0:c67,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+12-23 02:49:13.703  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 14118912
+12-23 02:49:13.712  4950  4973 D EGL_emulation: eglMakeCurrent: 0x7d10c31161e0: ver 3 0 (tinfo 0x7d10cb135e20)
+12-23 02:49:13.713  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.713  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 3 lines
+12-23 02:49:13.714  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.714  4845  4845 D GeckoSession: handleMessage GeckoView:PageStart uri=about:blank
+12-23 02:49:13.714  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.714  4845  4845 D GeckoSession: handleMessage GeckoView:LocationChange uri=about:blank
+12-23 02:49:13.714  4845  4845 D GeckoSession: handleMessage GeckoView:PageStop uri=null
+12-23 02:49:13.714  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.714  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 2 lines
+12-23 02:49:13.714  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.715  5171  5187 W GeckoEditableChild: No editable parent
+12-23 02:49:13.715  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.742  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 22 lines
+12-23 02:49:13.742  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.748  4845  4845 D GeckoSession: handleMessage GeckoView:ProgressChanged uri=null
+12-23 02:49:13.748  4845  4845 D GeckoSession: handleMessage GeckoView:PageStart uri=https://github.com/git/git
+12-23 02:49:13.780  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.800  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:13.899  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:13.901  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:13.902  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: Registering Idle observer callback
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: Register idle observer 0x7d1097afe5e0 for 180 seconds
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: Register: adjusting next switch from -1 to 180 seconds
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: next timeout 180000 msec from now
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: SetTimerExpiryIfBefore: next timeout 180000 msec from now
+12-23 02:49:13.912  4845  4870 D GeckoIdleService: reset timer expiry to 180010 msec from now
+12-23 02:49:13.915  4845  4870 D GeckoIdleService: Get idle time: time since reset 3 msec
+12-23 02:49:13.921  4845  4870 D GeckoIdleService: Register idle observer 0x7d1098c191a8 for 5 seconds
+12-23 02:49:13.921  4845  4870 D GeckoIdleService: Register: adjusting next switch from 180 to 5 seconds
+12-23 02:49:13.921  4845  4870 D GeckoIdleService: next timeout 4991 msec from now
+12-23 02:49:13.921  4845  4870 D GeckoIdleService: SetTimerExpiryIfBefore: next timeout 4991 msec from now
+12-23 02:49:13.921  4845  4870 D GeckoIdleService: reset timer expiry to 5001 msec from now
+12-23 02:49:14.013  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 14118912
+12-23 02:49:14.032  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.153  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 2 lines
+12-23 02:49:14.157  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.189  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab29 updateBindings: FOREGROUND priority, 0 importance, not connected pid, 3 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:49:14.205  1914  1932 I ActivityManager: Start proc 5231:com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_29/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$tab29
+12-23 02:49:14.207  5231  5231 W le_art_image_2: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:14.231  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:14.231  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:14.231  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:14.253  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 14118912
+12-23 02:49:14.297  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.297  5231  5231 I ServiceChildProcess: onCreate, process name: com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_29
+12-23 02:49:14.297  5231  5231 D GeckoThread: State changed to LAUNCHED
+12-23 02:49:14.299  5231  5247 I GeckoThread: preparing to run Gecko
+12-23 02:49:14.305  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.352  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 11 lines
+12-23 02:49:14.382  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.398  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:49:14.398  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:49:14.398  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.401  5231  5247 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:49:14.408  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab29 updateBindings: FOREGROUND priority, 2 importance, 5231 pid, 0 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:49:14.409  5231  5247 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:14.409  5231  5247 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:14.420  5231  5247 E GeckoLibLoad: Load sqlite start
+12-23 02:49:14.420  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:49:14.420  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:49:14.420  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.420  5231  5247 E GeckoLibLoad: Load sqlite done
+12-23 02:49:14.421  5231  5247 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:14.421  5231  5247 E GeckoLibLoad: Load nss start
+12-23 02:49:14.421  5231  5247 E GeckoLibLoad: Load nss done
+12-23 02:49:14.421  5231  5247 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:49:14.422  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.437  5231  5247 E GeckoLibLoad: Loaded libs in 16.422629ms total, 10ms(0ms) user, 0ms(20ms) system, 0(0) faults
+12-23 02:49:14.437  5231  5247 D GeckoThread: State changed to LIBS_READY
+12-23 02:49:14.437  5231  5247 W GeckoThread: zerdatime 263059 - runGecko
+12-23 02:49:14.463  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.556  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 6 lines
+12-23 02:49:14.557  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.572  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd1dde8)
+12-23 02:49:14.572  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd1dde8)
+12-23 02:49:14.631  5231  5247 D GeckoThread: State changed to RUNNING
+12-23 02:49:14.643  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.649  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.662  5231  5231 W com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_29: type=1400 audit(0.0:17): avc: denied { read } for comm=49736F6C617465642057656220436F name="product_name" dev="sysfs" ino=195 scontext=u:r:untrusted_app:s0:c67,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+12-23 02:49:14.703  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.704  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.732  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/light-8a97673f00e497fa.css" {file: "https://github.githubassets.com/assets/light-8a97673f00e497fa.css" line: 0}]
+12-23 02:49:14.748  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.749  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/light_high_contrast-7a378cbb4cdfd17c.css" {file: "https://github.githubassets.com/assets/light_high_contrast-7a378cbb4cdfd17c.css" line: 0}]
+12-23 02:49:14.750  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/dark-501a487bcb1eb636.css" {file: "https://github.githubassets.com/assets/dark-501a487bcb1eb636.css" line: 0}]
+12-23 02:49:14.750  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/dark_high_contrast-a35cd2e5c78dec3e.css" {file: "https://github.githubassets.com/assets/dark_high_contrast-a35cd2e5c78dec3e.css" line: 0}]
+12-23 02:49:14.751  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/primer-primitives-83ab4ca727f90dd3.css" {file: "https://github.githubassets.com/assets/primer-primitives-83ab4ca727f90dd3.css" line: 0}]
+12-23 02:49:14.751  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/primer-tailwind-compatible-09ca927096c4fa66.css" {file: "https://github.githubassets.com/assets/primer-tailwind-compatible-09ca927096c4fa66.css" line: 0}]
+12-23 02:49:14.751  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/global-688b61a7c9890463.css" {file: "https://github.githubassets.com/assets/global-688b61a7c9890463.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/github-ce3043acec3c407e.css" {file: "https://github.githubassets.com/assets/github-ce3043acec3c407e.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/tailwind-d68648b235857863.css" {file: "https://github.githubassets.com/assets/tailwind-d68648b235857863.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/repository-54cf2be067d15251.css" {file: "https://github.githubassets.com/assets/repository-54cf2be067d15251.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/code-639d4a8523d29a91.css" {file: "https://github.githubassets.com/assets/code-639d4a8523d29a91.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/app-runtime.695b92c87f2eb9ce.module.css" {file: "https://github.githubassets.com/assets/app-runtime.695b92c87f2eb9ce.module.css" line: 0}]
+12-23 02:49:14.752  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/primer-react-css.504a90865dc6e2e0.module.css" {file: "https://github.githubassets.com/assets/primer-react-css.504a90865dc6e2e0.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-core.909cf0d8da539007.module.css" {file: "https://github.githubassets.com/assets/react-core.909cf0d8da539007.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/code-view.3f75b71dc0874bec.module.css" {file: "https://github.githubassets.com/assets/code-view.3f75b71dc0874bec.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/59932.b158e3382767a098.module.css" {file: "https://github.githubassets.com/assets/59932.b158e3382767a098.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/38963.3fa46f47cc7b4aee.module.css" {file: "https://github.githubassets.com/assets/38963.3fa46f47cc7b4aee.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/34019.bd7879412e763660.module.css" {file: "https://github.githubassets.com/assets/34019.bd7879412e763660.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/primer-react-brand-css.8a0eee65c81a9278.module.css" {file: "https://github.githubassets.com/assets/primer-react-brand-css.8a0eee65c81a9278.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/7207.110f44a664d3f8cb.module.css" {file: "https://github.githubassets.com/assets/7207.110f44a664d3f8cb.module.css" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/platform-025c223913033b6d.webp" {file: "https://github.githubassets.com/assets/platform-025c223913033b6d.webp" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp" {file: "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp" {file: "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp" {file: "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp" line: 0}]
+12-23 02:49:14.753  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp" {file: "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp" line: 0}]
+12-23 02:49:14.754  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp" {file: "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp" line: 0}]
+12-23 02:49:14.754  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/universe-9af583553ea01049.webp" {file: "https://github.githubassets.com/assets/universe-9af583553ea01049.webp" line: 0}]
+12-23 02:49:14.754  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/81758.0c09f24023d93d4c.module.css" {file: "https://github.githubassets.com/assets/81758.0c09f24023d93d4c.module.css" line: 0}]
+12-23 02:49:14.754  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.770  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.772  4845  4845 D GeckoSession: handleMessage GeckoView:LocationChange uri=https://github.com/git/git
+12-23 02:49:14.772  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:14.776  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.776  4845  4845 D GeckoSession: handleMessage GeckoView:SecurityChanged uri=null
+12-23 02:49:14.780  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.785  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 6 lines
+12-23 02:49:14.785  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.812  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/18133?s=60&v=4" {file: "https://avatars.githubusercontent.com/u/18133?s=60&v=4" line: 0}]
+12-23 02:49:14.813  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://camo.githubusercontent.com/857d9ba36b7f4d68a6bb5d4f1e2e5af53a8ea4048f3f9b89fe8faf81453ec72a/68747470733a2f2f6769746c61622e636f6d2f6769742d73636d2f6769742f6261646765732f6d61737465722f706970656c696e652e737667" {file: "https://camo.githubusercontent.com/857d9ba36b7f4d68a6bb5d4f1e2e5af53a8ea4048f3f9b89fe8faf81453ec72a/68747470733a2f2f6769746c61622e636f6d2f6769742d73636d2f6769742f6261646765732f6d61737465722f706970656c696e652e737667" line: 0}]
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x24 arg 0x2350) (ignoring)
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x23 arg 0x80) (ignoring)
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x24 arg 0xc78) (ignoring)
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+12-23 02:49:14.814  5231  5247 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:14.817  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.877  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 2 lines
+12-23 02:49:14.879  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.926  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js" {file: "https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js" line: 0}]
+12-23 02:49:14.928  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.930  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:14.931  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js" {file: "https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js" line: 0}]
+12-23 02:49:14.931  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js" {file: "https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js" line: 0}]
+12-23 02:49:14.931  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-dom-374694ada842675b.js" {file: "https://github.githubassets.com/assets/react-dom-374694ada842675b.js" line: 0}]
+12-23 02:49:14.931  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-dom-client-1601a12e3a58714f.js" {file: "https://github.githubassets.com/assets/react-dom-client-1601a12e3a58714f.js" line: 0}]
+12-23 02:49:14.932  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-is-18615a3d4ff485f6.js" {file: "https://github.githubassets.com/assets/react-is-18615a3d4ff485f6.js" line: 0}]
+12-23 02:49:14.932  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-jsx-runtime-eb919aca46a092ba.js" {file: "https://github.githubassets.com/assets/react-jsx-runtime-eb919aca46a092ba.js" line: 0}]
+12-23 02:49:14.932  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/wp-runtime-38efa28b0c0a6ffa.js" {file: "https://github.githubassets.com/assets/wp-runtime-38efa28b0c0a6ffa.js" line: 0}]
+12-23 02:49:14.933  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/high-contrast-cookie-9da5ef4cac650208.js" {file: "https://github.githubassets.com/assets/high-contrast-cookie-9da5ef4cac650208.js" line: 0}]
+12-23 02:49:14.937  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/app-runtime-d84655e497fe6815.js" {file: "https://github.githubassets.com/assets/app-runtime-d84655e497fe6815.js" line: 0}]
+12-23 02:49:14.937  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/react-core-276c90cc3fa2329f.js" {file: "https://github.githubassets.com/assets/react-core-276c90cc3fa2329f.js" line: 0}]
+12-23 02:49:14.937  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/96683-4e0d0bbb3a2d927d.js" {file: "https://github.githubassets.com/assets/96683-4e0d0bbb3a2d927d.js" line: 0}]
+12-23 02:49:14.937  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/core-fd2d5e6207800fa9.js" {file: "https://github.githubassets.com/assets/core-fd2d5e6207800fa9.js" line: 0}]
+12-23 02:49:14.938  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/codespaces-49bdf85a7ba3dc90.js" {file: "https://github.githubassets.com/assets/codespaces-49bdf85a7ba3dc90.js" line: 0}]
+12-23 02:49:14.938  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/repositories-652abf3198fe2a73.js" {file: "https://github.githubassets.com/assets/repositories-652abf3198fe2a73.js" line: 0}]
+12-23 02:49:14.938  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/code-menu-4fabe3fc824daf33.js" {file: "https://github.githubassets.com/assets/code-menu-4fabe3fc824daf33.js" line: 0}]
+12-23 02:49:14.938  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/primer-react-d7f763767d32615b.js" {file: "https://github.githubassets.com/assets/primer-react-d7f763767d32615b.js" line: 0}]
+12-23 02:49:14.938  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/28372-5cc59b5bc19930bb.js" {file: "https://github.githubassets.com/assets/28372-5cc59b5bc19930bb.js" line: 0}]
+12-23 02:49:14.939  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/94510-8cfee7ed4df0e5e6.js" {file: "https://github.githubassets.com/assets/94510-8cfee7ed4df0e5e6.js" line: 0}]
+12-23 02:49:14.939  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/13856-d70111bfdc95b0b1.js" {file: "https://github.githubassets.com/assets/13856-d70111bfdc95b0b1.js" line: 0}]
+12-23 02:49:14.940  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/74314-a5100630305f0448.js" {file: "https://github.githubassets.com/assets/74314-a5100630305f0448.js" line: 0}]
+12-23 02:49:14.941  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/11346-ad3dd5c1cc057853.js" {file: "https://github.githubassets.com/assets/11346-ad3dd5c1cc057853.js" line: 0}]
+12-23 02:49:14.941  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/5149-ee81e8017334646d.js" {file: "https://github.githubassets.com/assets/5149-ee81e8017334646d.js" line: 0}]
+12-23 02:49:14.946  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/40457-0bd7bd219a3d213b.js" {file: "https://github.githubassets.com/assets/40457-0bd7bd219a3d213b.js" line: 0}]
+12-23 02:49:14.946  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/48528-688ebb778fea510a.js" {file: "https://github.githubassets.com/assets/48528-688ebb778fea510a.js" line: 0}]
+12-23 02:49:14.946  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/44302-36147418df64c833.js" {file: "https://github.githubassets.com/assets/44302-36147418df64c833.js" line: 0}]
+12-23 02:49:14.947  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/77095-4670bd9c2ea9a6ca.js" {file: "https://github.githubassets.com/assets/77095-4670bd9c2ea9a6ca.js" line: 0}]
+12-23 02:49:14.948  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/55302-ef88c1d9a5fc1779.js" {file: "https://github.githubassets.com/assets/55302-ef88c1d9a5fc1779.js" line: 0}]
+12-23 02:49:14.948  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/74801-c14ad8f27267ca60.js" {file: "https://github.githubassets.com/assets/74801-c14ad8f27267ca60.js" line: 0}]
+12-23 02:49:14.948  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/14965-ba0f516e24e6bac6.js" {file: "https://github.githubassets.com/assets/14965-ba0f516e24e6bac6.js" line: 0}]
+12-23 02:49:14.949  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/44572-66607e381fdbfe7a.js" {file: "https://github.githubassets.com/assets/44572-66607e381fdbfe7a.js" line: 0}]
+12-23 02:49:14.950  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/77693-68590b6e047aa9d4.js" {file: "https://github.githubassets.com/assets/77693-68590b6e047aa9d4.js" line: 0}]
+12-23 02:49:14.950  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/80057-e9cffab8d66ad023.js" {file: "https://github.githubassets.com/assets/80057-e9cffab8d66ad023.js" line: 0}]
+12-23 02:49:14.951  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/37623-01fd3529a8e05a43.js" {file: "https://github.githubassets.com/assets/37623-01fd3529a8e05a43.js" line: 0}]
+12-23 02:49:14.952  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/86234-7a0ad9d0a24fc0ca.js" {file: "https://github.githubassets.com/assets/86234-7a0ad9d0a24fc0ca.js" line: 0}]
+12-23 02:49:14.952  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/29779-40a5236051cb8da6.js" {file: "https://github.githubassets.com/assets/29779-40a5236051cb8da6.js" line: 0}]
+12-23 02:49:14.952  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/code-view-92e7a1a6ca8503dd.js" {file: "https://github.githubassets.com/assets/code-view-92e7a1a6ca8503dd.js" line: 0}]
+12-23 02:49:14.953  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/95223-570b788c33a87b46.js" {file: "https://github.githubassets.com/assets/95223-570b788c33a87b46.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-10729-82a4f31156ad5a7a.js" {file: "https://github.githubassets.com/assets/chunk-10729-82a4f31156ad5a7a.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-76378-32b2d8227a8ebd70.js" {file: "https://github.githubassets.com/assets/chunk-76378-32b2d8227a8ebd70.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/71182-5bbb116f568d1bbc.js" {file: "https://github.githubassets.com/assets/71182-5bbb116f568d1bbc.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/45832-eb973357a955bf66.js" {file: "https://github.githubassets.com/assets/45832-eb973357a955bf66.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/25260-d6b80702f955d2ea.js" {file: "https://github.githubassets.com/assets/25260-d6b80702f955d2ea.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-66176-498fcfaefb96a08f.js" {file: "https://github.githubassets.com/assets/chunk-66176-498fcfaefb96a08f.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-44992-c2516aa1b0e7e116.js" {file: "https://github.githubassets.com/assets/chunk-44992-c2516aa1b0e7e116.js" line: 0}]
+12-23 02:49:14.954  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-90979-6a649b0dcd160faf.js" {file: "https://github.githubassets.com/assets/chunk-90979-6a649b0dcd160faf.js" line: 0}]
+12-23 02:49:14.956  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-30976-cfa954b0ec67d80e.js" {file: "https://github.githubassets.com/assets/chunk-30976-cfa954b0ec67d80e.js" line: 0}]
+12-23 02:49:14.957  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-18993-aeea3c02276f8196.js" {file: "https://github.githubassets.com/assets/chunk-18993-aeea3c02276f8196.js" line: 0}]
+12-23 02:49:14.957  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-dynamic-github-ui--code-view--pages-CodeViewRepoEntrypoint-526128dbf96d2031.js" {file: "https://github.githubassets.com/assets/chunk-dynamic-github-ui--code-view--pages-CodeViewRepoEntrypoint-526128dbf96d2031.js" line: 0}]
+12-23 02:49:14.958  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-react-partial-keyboard-shortcuts-dialog-952c6fdaae9593e8.js" {file: "https://github.githubassets.com/assets/chunk-lazy-react-partial-keyboard-shortcuts-dialog-952c6fdaae9593e8.js" line: 0}]
+12-23 02:49:14.962  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-react-partial-app-install-banner-partial-1497a88c790787af.js" {file: "https://github.githubassets.com/assets/chunk-lazy-react-partial-app-install-banner-partial-1497a88c790787af.js" line: 0}]
+12-23 02:49:14.962  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/79413-f286cb7d5f13d41b.js" {file: "https://github.githubassets.com/assets/79413-f286cb7d5f13d41b.js" line: 0}]
+12-23 02:49:14.962  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/71387-be2ac9a399acce57.js" {file: "https://github.githubassets.com/assets/71387-be2ac9a399acce57.js" line: 0}]
+12-23 02:49:14.962  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-react-partial-marketing-header-2a29b35a0129d739.js" {file: "https://github.githubassets.com/assets/chunk-lazy-react-partial-marketing-header-2a29b35a0129d739.js" line: 0}]
+12-23 02:49:14.965  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/66634-974b25922c0525e9.js" {file: "https://github.githubassets.com/assets/66634-974b25922c0525e9.js" line: 0}]
+12-23 02:49:14.965  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/61867-ed895d1b49dbedc0.js" {file: "https://github.githubassets.com/assets/61867-ed895d1b49dbedc0.js" line: 0}]
+12-23 02:49:14.965  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/30994-1e33e3cef47664f5.js" {file: "https://github.githubassets.com/assets/30994-1e33e3cef47664f5.js" line: 0}]
+12-23 02:49:14.965  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/63720-de5596671e497842.js" {file: "https://github.githubassets.com/assets/63720-de5596671e497842.js" line: 0}]
+12-23 02:49:14.967  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-55971-cb38e4f18b77532e.js" {file: "https://github.githubassets.com/assets/chunk-55971-cb38e4f18b77532e.js" line: 0}]
+12-23 02:49:14.968  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/92506-272ce8e887822377.js" {file: "https://github.githubassets.com/assets/92506-272ce8e887822377.js" line: 0}]
+12-23 02:49:14.968  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-17499-a9441e720aceef19.js" {file: "https://github.githubassets.com/assets/chunk-17499-a9441e720aceef19.js" line: 0}]
+12-23 02:49:14.968  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-92872-037a6c1a853de180.js" {file: "https://github.githubassets.com/assets/chunk-92872-037a6c1a853de180.js" line: 0}]
+12-23 02:49:14.968  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-react-partial-global-nav-bar-c3a88231bcc60f03.js" {file: "https://github.githubassets.com/assets/chunk-lazy-react-partial-global-nav-bar-c3a88231bcc60f03.js" line: 0}]
+12-23 02:49:14.974  5231  5247 E Isolated Web Content: [JavaScript Error: "Content-Security-Policy: The page’s settings blocked an inline script (script-src-elem) from being executed because it violates the following directive: “script-src https://github.githubassets.com 'sha256-NVquxkanIgyGsd5sgbhNRUJMNdHcPErPH3w10EgA9sQ='”. Consider using a hash ('sha256-Y3mBXQMsv5lCI23jPwAkaBD0EacWDvSYDYTF1xJrenY=') or a nonce." {file: "sandbox eval code" line: 823}]
+12-23 02:49:15.000  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:15.130  4950  4973 I chatty  : uid=10067(com.twtrubiks.thumblinks) Renderer identical 6 lines
+12-23 02:49:15.130  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:15.184  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:15.184  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:15.184  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:15.213  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab3 updateBindings: FOREGROUND priority, 0 importance, not connected pid, 3 successful binds, 0 failed binds, 0 successful unbinds
+12-23 02:49:15.221  5277  5277 W ble_art_image_: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:15.223  1914  1932 I ActivityManager: Start proc 5277:com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_3/u0a67 for service com.twtrubiks.thumblinks/org.mozilla.gecko.process.GeckoChildProcessServices$tab3
+12-23 02:49:15.295  5277  5277 I ServiceChildProcess: onCreate, process name: com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_3
+12-23 02:49:15.304  5277  5277 D GeckoThread: State changed to LAUNCHED
+12-23 02:49:15.310  5277  5297 I GeckoThread: preparing to run Gecko
+12-23 02:49:15.381  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x24 arg 0x3c460) (ignoring)
+12-23 02:49:15.381  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x23 arg 0x150) (ignoring)
+12-23 02:49:15.381  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libmozglue.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:15.391  5277  5297 D GeckoThread: State changed to MOZGLUE_READY
+12-23 02:49:15.391  5277  5297 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:15.392  5277  5297 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:15.401  5277  5297 E GeckoLibLoad: Load sqlite start
+12-23 02:49:15.401  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x24 arg 0x15538) (ignoring)
+12-23 02:49:15.401  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x23 arg 0x628) (ignoring)
+12-23 02:49:15.401  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libnss3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:15.401  5277  5297 E GeckoLibLoad: Load sqlite done
+12-23 02:49:15.401  5277  5297 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:15.405  5277  5297 E GeckoLibLoad: Load nss start
+12-23 02:49:15.405  5277  5297 E GeckoLibLoad: Load nss done
+12-23 02:49:15.405  5277  5297 D GeckoLoader: Library base=/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x24 arg 0x6da20) (ignoring)
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x23 arg 0x19928) (ignoring)
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libxul.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x24 arg 0x3150) (ignoring)
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x23 arg 0xa90) (ignoring)
+12-23 02:49:15.406  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libgkcodecs.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:15.432  5277  5297 E GeckoLibLoad: Loaded libs in 27.073752ms total, 0ms(0ms) user, 10ms(10ms) system, 0(0) faults
+12-23 02:49:15.432  5277  5297 D GeckoThread: State changed to LIBS_READY
+12-23 02:49:15.432  5277  5297 W GeckoThread: zerdatime 264054 - runGecko
+12-23 02:49:15.510  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab3 updateBindings: BACKGROUND priority, 3 importance, 5277 pid, 0 successful binds, 0 failed binds, 1 successful unbinds
+12-23 02:49:15.565  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ec08200)
+12-23 02:49:15.566  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ec08200)
+12-23 02:49:15.582  5277  5277 W com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_3: type=1400 audit(0.0:18): avc: denied { read } for comm=57656220436F6E74656E74 name="product_name" dev="sysfs" ino=195 scontext=u:r:untrusted_app:s0:c67,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+12-23 02:49:15.585  5277  5297 D GeckoThread: State changed to RUNNING
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x24 arg 0x2350) (ignoring)
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x23 arg 0x80) (ignoring)
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libsoftokn3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x24 arg 0xc78) (ignoring)
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+12-23 02:49:15.590  5277  5297 W linker  : Warning: "/data/app/com.twtrubiks.thumblinks-WmgQQ1QJbCHfZkIdb8fNbg==/lib/x86_64/libfreebl3.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+12-23 02:49:16.300  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:16.301  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:16.354  1833  1857 W audio_hw_generic: Not supplying enough data to HAL, expected position 6894052 , only wrote 6620400
+12-23 02:49:16.451  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:49:16.451  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:16.452  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$tab33 updateBindings: IDLE priority, 6 importance, 5171 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:49:16.469  1914  1929 E memtrack: Couldn't load memtrack module
+12-23 02:49:16.469  1914  1929 W android.os.Debug: failed to get memory consumption info: -1
+12-23 02:49:16.490  4845  4845 D GeckoSession: handleMessage GeckoView:LocationChange uri=https://github.com/git/git
+12-23 02:49:16.492  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.493  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:16.493  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.499  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/9663-d13211196e71e17a.js" {file: "https://github.githubassets.com/assets/9663-d13211196e71e17a.js" line: 0}]
+12-23 02:49:16.500  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-62872-d2e242c074dba2b0.js" {file: "https://github.githubassets.com/assets/chunk-62872-d2e242c074dba2b0.js" line: 0}]
+12-23 02:49:16.501  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-3591-c7a21eb8f07f62d1.js" {file: "https://github.githubassets.com/assets/chunk-3591-c7a21eb8f07f62d1.js" line: 0}]
+12-23 02:49:16.566  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b938a39)
+12-23 02:49:16.566  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b938a39)
+12-23 02:49:16.804  5231  5247 W Isolated Web Content: [JavaScript Warning: "Ignoring unsupported entryTypes: layout-shift." {file: "https://github.githubassets.com/assets/chunk-3591-c7a21eb8f07f62d1.js" line: 3}]
+12-23 02:49:16.842  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/54884?v=4&size=40" {file: "https://avatars.githubusercontent.com/u/54884?v=4&size=40" line: 0}]
+12-23 02:49:16.997  4845  4845 D GeckoSession: handleMessage GeckoView:LocationChange uri=https://github.com/git/git
+12-23 02:49:16.997  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.997  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:16.997  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.997  4845  4845 D GeckoSession: handleMessage GeckoView:LocationChange uri=https://github.com/git/git
+12-23 02:49:16.997  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.997  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:16.997  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:16.997  4845  4845 D GeckoSession: handleMessage GeckoView:ProgressChanged uri=null
+12-23 02:49:17.066  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:17.066  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:17.066  4845  4845 D GeckoSession: handleMessage GeckoView:ProgressChanged uri=null
+12-23 02:49:17.066  4845  4845 D GeckoSession: handleMessage GeckoView:PageStop uri=null
+12-23 02:49:17.067  4845  4845 I ThumbLinks: 網頁載入完成 success=true https://github.com/git/git
+12-23 02:49:17.067  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:17.067  4845  4845 I chatty  : uid=10067(com.twtrubiks.thumblinks) AndroidUI identical 2 lines
+12-23 02:49:17.067  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update
+12-23 02:49:17.503  5335  5335 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 02:49:17.554  5335  5335 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 02:49:17.559  5335  5335 I app_process: The ClassLoaderContext is a special shared library.
+12-23 02:49:17.559  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/54884?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/54884?s=64&v=4" line: 0}]
+12-23 02:49:17.559  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/45925?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/45925?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/127790?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/127790?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/4056630?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/4056630?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/45301?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/45301?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/720?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/720?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/34844?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/34844?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/5455730?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/5455730?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/26122331?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/26122331?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/119718?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/119718?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/443245?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/443245?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/570044?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/570044?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/497054?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/497054?s=64&v=4" line: 0}]
+12-23 02:49:17.560  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://avatars.githubusercontent.com/u/183860?s=64&v=4" {file: "https://avatars.githubusercontent.com/u/183860?s=64&v=4" line: 0}]
+12-23 02:49:17.566  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@305687e)
+12-23 02:49:17.567  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@305687e)
+12-23 02:49:17.585  5335  5335 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 02:49:17.587  5335  5335 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_HOME, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=266207, downTime=266207, deviceId=-1, source=0x101 }
+12-23 02:49:17.591  5335  5335 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_HOME, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=266207, downTime=266207, deviceId=-1, source=0x101 }
+12-23 02:49:17.592  1914  1936 D AutofillManagerService: Close system dialogs
+12-23 02:49:17.592  2047  2047 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{33b760 V.ED..... ........ 0,0-1440,84} canPanelBeCollapsed(): false
+12-23 02:49:17.593  1914  1984 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=com.android.launcher3/.Launcher (has extras)} from uid 1000
+12-23 02:49:17.597  2047  2047 I vol.Events: writeEvent dismiss_dialog volume_controller
+12-23 02:49:17.604  5335  5335 D AndroidRuntime: Shutting down VM
+12-23 02:49:17.798  4845  4863 I OpenGLRenderer: Davey! duration=707ms; Flags=0, IntendedVsync=265637149628, Vsync=265687149626, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=265689306642, AnimationStart=265689319576, PerformTraversalsStart=265693055601, DrawStart=265693112563, SyncQueued=265695198762, SyncStart=265770394610, IssueDrawCommandsStart=265770519123, SwapBuffers=265771057709, FrameCompleted=266420166413, DequeueBufferDuration=449361000, QueueBufferDuration=344000, 
+12-23 02:49:17.802  4845  4845 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-23 02:49:17.820  1914  1938 W system_server: Long monitor contention with owner Binder:1914_1 (1925) at int com.android.server.wm.WindowManagerService.relayoutWindow(com.android.server.wm.Session, android.view.IWindow, int, android.view.WindowManager$LayoutParams, int, int, int, int, long, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.view.DisplayCutout$ParcelableWrapper, android.util.MergedConfiguration, android.view.Surface)(WindowManagerService.java:1873) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 196ms
+12-23 02:49:17.820  1914  1965 W system_server: Long monitor contention with owner Binder:1914_1 (1925) at int com.android.server.wm.WindowManagerService.relayoutWindow(com.android.server.wm.Session, android.view.IWindow, int, android.view.WindowManager$LayoutParams, int, int, int, int, long, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.graphics.Rect, android.view.DisplayCutout$ParcelableWrapper, android.util.MergedConfiguration, android.view.Surface)(WindowManagerService.java:1873) waiters=1 in void com.android.server.wm.WindowAnimator.lambda$new$1(com.android.server.wm.WindowAnimator, long) for 180ms
+12-23 02:49:17.821  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:49:17.826  1563  1563 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-23 02:49:17.834  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:49:17.951  2544  2710 D EGL_emulation: eglMakeCurrent: 0x7d10b5ef0260: ver 3 0 (tinfo 0x7d10b5e9aa80)
+12-23 02:49:18.008  4845  4863 I OpenGLRenderer: Davey! duration=716ms; Flags=0, IntendedVsync=265789160901, Vsync=266422494209, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=266425006912, AnimationStart=266425021550, PerformTraversalsStart=266425737842, DrawStart=266425828308, SyncQueued=266426172485, SyncStart=266550748826, IssueDrawCommandsStart=266553367009, SwapBuffers=266554347624, FrameCompleted=266630167419, DequeueBufferDuration=55213000, QueueBufferDuration=821000, 
+12-23 02:49:18.009  4845  4845 I MemoryController: onTrimMemory(20)
+12-23 02:49:18.009  4845  4845 I MemoryController: onTrimMemory(20)
+12-23 02:49:18.063  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:18.139  4845  4863 D EGL_emulation: eglMakeCurrent: 0x7d10c316e8c0: ver 3 0 (tinfo 0x7d10c3058000)
+12-23 02:49:18.143  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:18.567  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f8b8e8a)
+12-23 02:49:18.567  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f8b8e8a)
+12-23 02:49:18.756  1563  1563 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 17973248
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: Get idle time: time since reset 5030 msec
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: Idle timer callback: current idle time 5030 msec
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: next timeout 174970 msec from now
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: SetTimerExpiryIfBefore: next timeout 174970 msec from now
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: reset timer expiry to 174980 msec from now
+12-23 02:49:18.942  4845  4870 D GeckoIdleService: Idle timer callback: tell observer 0x7d1098c191a8 user is idle
+12-23 02:49:19.566  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2c9118)
+12-23 02:49:19.566  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2c9118)
+12-23 02:49:20.027  1914  1925 W system_server: Long monitor contention with owner android.anim (1965) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0(com.android.server.wm.WindowSurfacePlacer)(WindowSurfacePlacer.java:117) waiters=0 in boolean com.android.server.wm.WindowManagerService.containsShowWhenLockedWindow(android.os.IBinder) for 1.975s
+12-23 02:49:20.028  1914  1938 W system_server: Long monitor contention with owner android.anim (1965) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0(com.android.server.wm.WindowSurfacePlacer)(WindowSurfacePlacer.java:117) waiters=1 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 1.975s
+12-23 02:49:20.028  1914  1965 I Choreographer: Skipped 117 frames!  The application may be doing too much work on its main thread.
+12-23 02:49:20.028  1914  2213 W system_server: Long monitor contention with owner Binder:1914_1 (1925) at void com.android.server.am.ActivityManagerService.activityIdle(android.os.IBinder, android.content.res.Configuration, boolean)(ActivityManagerService.java:7948) waiters=0 in int com.android.server.am.ActivityManagerService.getLastResumedActivityUserId() for 1.267s
+12-23 02:49:20.036  1868  2238 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=AppWindowToken{123451f token=Token{53c60be ActivityRecord{7663b79 u0 com.android.launcher3/.Launcher t5}}})/@0x2f4dc6f - animation-leash#0
+12-23 02:49:20.036  1868  2238 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=AppWindowToken{90c8b50 token=Token{f1d0d13 ActivityRecord{aa94002 u0 com.twtrubiks.thumblinks/.MainActivity t11}}})/@0x948cac - animation-leash#0
+12-23 02:49:20.036  1868  2238 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=AppWindowToken{123451f token=Token{53c60be ActivityRecord{7663b79 u0 com.android.launcher3/.Launcher t5}}})/@0x2f4dc6f - animation-leash#0
+12-23 02:49:20.036  1868  2238 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=AppWindowToken{90c8b50 token=Token{f1d0d13 ActivityRecord{aa94002 u0 com.twtrubiks.thumblinks/.MainActivity t11}}})/@0x948cac - animation-leash#0
+12-23 02:49:20.065  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:20.125  2047  2268 D EGL_emulation: eglMakeCurrent: 0x7d10b3884180: ver 3 0 (tinfo 0x7d10c1716ee0)
+12-23 02:49:20.161  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 02:49:20.161  1914  4172 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 02:49:20.161  1914  4172 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 02:49:20.161  1914  4172 D OpenGLRenderer: Swap behavior 1
+12-23 02:49:20.169  1914  4172 D EGL_emulation: eglCreateContext: 0x7d10ad54bb00: maj 3 min 0 rcv 3
+12-23 02:49:20.180  1914  4172 D EGL_emulation: eglMakeCurrent: 0x7d10ad54bb00: ver 3 0 (tinfo 0x7d10ad5a5a20)
+12-23 02:49:20.360  4950  4973 D EGL_emulation: eglMakeCurrent: 0x7d10c31161e0: ver 3 0 (tinfo 0x7d10cb135e20)
+12-23 02:49:20.411  4950  4973 D EGL_emulation: eglMakeCurrent: 0x7d10c31161e0: ver 3 0 (tinfo 0x7d10cb135e20)
+12-23 02:49:20.412  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:20.414  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:20.419  4845  4845 I Choreographer: Skipped 147 frames!  The application may be doing too much work on its main thread.
+12-23 02:49:20.430  4845  4845 D GeckoRuntime: Lifecycle: onPause
+12-23 02:49:20.430  4845  4845 D GeckoNetworkManager: Incoming event stop for state OnWithListeners -> OffWithListeners
+12-23 02:49:20.430  1914  2008 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10067] ] (release request)
+12-23 02:49:20.437  4845  4902 D ServiceAllocator: org.mozilla.gecko.process.GeckoChildProcessServices$gpu updateBindings: IDLE priority, 0 importance, 4950 pid, 0 successful binds, 0 failed binds, 2 successful unbinds
+12-23 02:49:20.439  5277  5277 I ServiceChildProcess: Destroying GeckoServiceChildProcess
+12-23 02:49:20.442  4845  4845 D GeckoSession: handleMessage: GeckoView:DismissClipboardPermissionRequest
+12-23 02:49:20.443  4845  4845 D GeckoSession: handleMessage: GeckoView:DismissClipboardPermissionRequest
+12-23 02:49:20.443  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:20.445  4950  4973 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008caa
+12-23 02:49:20.451  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/16951-a9faa725924b207e.js" {file: "https://github.githubassets.com/assets/16951-a9faa725924b207e.js" line: 0}]
+12-23 02:49:20.454  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-element-cookie-consent-link-7094b00612beabcc.js" {file: "https://github.githubassets.com/assets/chunk-lazy-element-cookie-consent-link-7094b00612beabcc.js" line: 0}]
+12-23 02:49:20.455  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-element-ghcc-consent-29e021f0e0a5f525.js" {file: "https://github.githubassets.com/assets/chunk-lazy-element-ghcc-consent-29e021f0e0a5f525.js" line: 0}]
+12-23 02:49:20.457  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-element-select-panel-821bf9d66b0f7d86.js" {file: "https://github.githubassets.com/assets/chunk-lazy-element-select-panel-821bf9d66b0f7d86.js" line: 0}]
+12-23 02:49:20.458  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-element-toggle-switch-bb9a4ac51f967861.js" {file: "https://github.githubassets.com/assets/chunk-lazy-element-toggle-switch-bb9a4ac51f967861.js" line: 0}]
+12-23 02:49:20.459  5231  5247 I Isolated Web Content: [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “no-referrer-when-downgrade” for the cross-site request: https://github.githubassets.com/assets/chunk-lazy-element-webauthn-get-9ba6068b7e8f72f5.js" {file: "https://github.githubassets.com/assets/chunk-lazy-element-webauthn-get-9ba6068b7e8f72f5.js" line: 0}]
+12-23 02:49:20.488  1914  2213 I ActivityManager: Process com.twtrubiks.thumblinks:sandboxed_tab_disable_art_image_3 (pid 5277) has died: fore SVC 
+12-23 02:49:20.488  1914  1933 W libprocessgroup: kill(-5277, 9) failed: No such process
+12-23 02:49:20.488  1914  1933 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 5277 in 0ms
+12-23 02:49:20.488  1869  1869 I Zygote  : Process 5277 exited cleanly (0)
+12-23 02:49:20.505  4845  4845 D GeckoSession: handleMessage GeckoView:StateUpdated uri=null
+12-23 02:49:20.505  4845  4845 D GeckoSession: handleMessage GeckoView:StateUpdated uri=null
+12-23 02:49:20.566  1914  2331 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a8e73a9)
+12-23 02:49:20.567  1914  1929 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a8e73a9)
+12-23 02:49:20.580  4845  4845 D WebExtension: handleMessage GeckoView:BrowserAction:Update

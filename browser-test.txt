@@ -1,0 +1,8 @@
+
+com.twtrubiks.thumblinks.BrowserTest:..
+
+Time: 42.531
+
+OK (2 tests)
+
+

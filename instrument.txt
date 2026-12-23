@@ -1,0 +1,8 @@
+
+com.twtrubiks.thumblinks.DemoRecordingTest:.
+
+Time: 105.723
+
+OK (1 test)
+
+
