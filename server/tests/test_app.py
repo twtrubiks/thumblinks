@@ -110,6 +110,49 @@ def test_signing_in_is_logged_with_the_real_address(guarded, caplog):
     assert "198.51.100.7 從網頁登入了" in caplog.text and TOKEN not in caplog.text
 
 
+def events(client):
+    return [(e["kind"], e["source"], e["ip"]) for e in client.get("/api/auth-log", headers=AUTH).json()["events"]]
+
+
+def test_auth_log_shows_logins_and_wrong_tokens_newest_first(guarded):
+    phone, laptop = {"X-Real-IP": "203.0.113.9"}, {"X-Real-IP": "198.51.100.7", "User-Agent": "Firefox " + "y" * 500}
+    guarded.post("/api/login", headers=laptop)  # 沒帶 token 的是亂掃的，不算登入
+    guarded.post("/api/login", headers=WRONG | laptop)
+    guarded.post("/api/sync", headers=WRONG | phone, json={})
+    guarded.post("/api/login", headers=AUTH | laptop)
+    assert events(guarded) == [
+        ("login", "web", "198.51.100.7"), ("wrong", "api", "203.0.113.9"), ("wrong", "web", "198.51.100.7"),
+    ]  # fmt: skip
+    body = guarded.get("/api/auth-log").text  # 登入後用 cookie 就看得到
+    assert TOKEN not in body and WRONG["Authorization"][7:] not in body  # 送來的 token 不記，打錯一個字的也不會留下來
+    newest = guarded.get("/api/auth-log").json()["events"][0]
+    assert newest["at"] > 1_700_000_000_000 and len(newest["agent"]) == 200
+
+
+def test_auth_log_marks_the_start_of_a_block_once(guarded):
+    for _ in range(GUESSES + 5):  # 被擋之後繼續試的不記，不然會洗版
+        guarded.post("/api/login", headers=WRONG)
+    guarded.post("/api/login", headers=AUTH)  # 被擋的時候對的也不收，不算登入成功
+    guarded.now[0] += GUESS_WINDOW
+    assert [kind for kind, _, _ in events(guarded)] == ["blocked"] + ["wrong"] * (GUESSES - 1)
+
+
+def test_auth_log_keeps_only_the_last_sync_of_the_phone(guarded):
+    assert guarded.get("/api/auth-log", headers=AUTH).json() == {"events": [], "last_sync": None}
+    guarded.post("/api/sync", headers=AUTH | {"X-Real-IP": "203.0.113.9"}, json={})
+    guarded.post("/api/sync", headers=AUTH | {"X-Real-IP": "198.51.100.7", "User-Agent": "okhttp/5"}, json={})
+    log = guarded.get("/api/auth-log", headers=AUTH).json()
+    assert log["events"] == []  # 一天同步幾十次，不能把登入紀錄蓋掉
+    assert log["last_sync"]["ip"] == "198.51.100.7" and log["last_sync"]["agent"] == "okhttp/5"
+
+
+def test_signing_in_still_works_when_the_log_cannot_be_written(guarded, monkeypatch, caplog):
+    monkeypatch.setattr(Store, "note_auth", lambda *_: 1 / 0)
+    assert guarded.post("/api/login", headers=WRONG).status_code == 401
+    assert guarded.post("/api/login", headers=AUTH).status_code == 200
+    assert guarded.get("/api/links").status_code == 200 and "登入紀錄寫不進去" in caplog.text
+
+
 def test_a_few_wrong_tokens_are_forgiven(guarded):
     for _ in range(GUESSES - 1):
         assert guarded.post("/api/login", headers=WRONG).status_code == 401

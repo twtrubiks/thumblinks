@@ -27,19 +27,26 @@
         <h1>ThumbLinks</h1>
         <span id="count" class="muted"></span>
         <span class="grow"></span>
-        <button id="trash-button">最近刪除</button>
-        <button id="import-button">匯入</button>
+        <details id="menu" class="menu">
+          <summary class="button">更多</summary>
+          <div class="menu-items">
+            <button id="import-button">匯入</button>
+            <a class="button" href="api/export" download>匯出</a>
+            <button id="trash-button">最近刪除</button>
+            <button id="auth-button">登入紀錄</button>
+            <button id="logout">登出</button>
+          </div>
+        </details>
         <input id="import-file" type="file" accept=".json,.zip,application/json,application/zip" hidden>
-        <a class="button" href="api/export" download>匯出</a>
-        <button id="logout">登出</button>
       </div>
       <form id="add-form" class="bar">
         <input id="add-input" class="grow" placeholder="貼上網址，或「標題＋網址」" aria-label="要加入的網址" autocomplete="off" required>
         <button class="primary" id="add-button">新增</button>
       </form>
-      <div class="bar">
+      <div class="bar wrap">
         <input id="search" class="grow" type="search" placeholder="搜尋標題或網址" aria-label="搜尋" autocomplete="off">
         <button id="favorites" class="heart" aria-pressed="false" aria-label="只看愛心" title="只看愛心">♡</button>
+        <button id="view" aria-pressed="false" title="用大張的縮圖顯示">大圖</button>
         <select id="sort" aria-label="排序">
           <option value="newest">新的在上</option>
           <option value="oldest">舊的在上</option>
@@ -84,6 +91,16 @@
     </div>
     <ul id="trash-list"></ul>
     <p id="trash-empty" class="muted">沒有刪掉的連結</p>
+  </dialog>
+
+  <dialog id="auth" aria-labelledby="auth-title">
+    <div class="bar">
+      <h2 id="auth-title" class="grow">登入紀錄</h2>
+      <button id="auth-close">關閉</button>
+    </div>
+    <p id="auth-sync" class="muted"></p>
+    <ul id="auth-list"></ul>
+    <p id="auth-empty" class="muted">還沒有紀錄</p>
   </dialog>
 
   <div id="toast" role="status" hidden></div>

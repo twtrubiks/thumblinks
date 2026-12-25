@@ -5,6 +5,7 @@
 刪除只是標記（deleted），那一列留著：手機才知道要跟著刪，手誤也救得回來。
 """
 
+import json
 import sqlite3
 import threading
 import time
@@ -34,6 +35,20 @@ COLUMNS = "url, title, thumbnail_url, thumbnail_file, created_at, favorite, dele
 
 # server_id：手機用它分辨「換了一台 server」或「server 還原過備份」，要整份重新同步
 META_SCHEMA = "CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)"
+
+# 登入紀錄：網頁登入成功、token 錯了。手機每次同步成功不記在這裡（一天幾十次），只在 meta 留最後一次
+AUTH_SCHEMA = """
+CREATE TABLE IF NOT EXISTS auth_log (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    at INTEGER NOT NULL,                   -- UTC 毫秒
+    kind TEXT NOT NULL,                    -- login：登入成功、wrong：token 錯了、blocked：錯到開始被擋
+    source TEXT NOT NULL,                  -- web：網頁的登入頁、api：其他（手機同步、直接打 API）
+    ip TEXT NOT NULL,
+    agent TEXT NOT NULL                    -- User-Agent
+)
+"""
+# 成功的、失敗的各留這麼多筆：誰都可以一直送錯的 token，不能讓它把成功的紀錄洗掉
+AUTH_KEPT = 100
 
 
 class Duplicate(Exception):
@@ -65,6 +80,7 @@ class Store:
         self._db.row_factory = sqlite3.Row
         self._db.execute(SCHEMA)
         self._db.execute(META_SCHEMA)
+        self._db.execute(AUTH_SCHEMA)
         self._db.execute("INSERT OR IGNORE INTO meta VALUES ('server_id', ?)", (str(uuid.uuid4()),))
 
     def close(self) -> None:
@@ -179,6 +195,41 @@ class Store:
             # 每次都重讀：restore.py 是另一個 process，還原後 server 沒有重開
             server_id = self._db.execute("SELECT value FROM meta WHERE key = 'server_id'").fetchone()[0]
         return {"server_id": server_id, "rev": rev, "changes": rows, "rejected": rejected}
+
+    # ---- 登入紀錄 ----
+
+    def note_auth(self, kind: str, source: str, ip: str, agent: str) -> None:
+        """記一筆。對方送來的 token 不記：自己打錯一個字的時候，紀錄裡會留下幾乎是對的 token。"""
+        ok = kind == "login"
+        with self._transaction():
+            self._db.execute(
+                "INSERT INTO auth_log (at, kind, source, ip, agent) VALUES (?, ?, ?, ?, ?)",
+                (self._now_ms(), kind, source, ip, agent),
+            )
+            self._db.execute(
+                """
+                DELETE FROM auth_log WHERE (kind = 'login') = ? AND id NOT IN
+                    (SELECT id FROM auth_log WHERE (kind = 'login') = ? ORDER BY id DESC LIMIT ?)
+                """,
+                (ok, ok, AUTH_KEPT),
+            )
+
+    def auth_log(self) -> list[dict]:
+        """新的在上。"""
+        with self._lock:
+            rows = self._db.execute("SELECT at, kind, source, ip, agent FROM auth_log ORDER BY id DESC").fetchall()
+        return [dict(row) for row in rows]
+
+    def note_sync(self, ip: str, agent: str) -> None:
+        """手機同步成功了：只留最後一次。"""
+        value = json.dumps({"at": self._now_ms(), "ip": ip, "agent": agent})
+        with self._transaction():
+            self._db.execute("INSERT OR REPLACE INTO meta VALUES ('last_sync', ?)", (value,))
+
+    def last_sync(self) -> dict | None:
+        with self._lock:
+            row = self._db.execute("SELECT value FROM meta WHERE key = 'last_sync'").fetchone()
+        return json.loads(row[0]) if row else None
 
     # ---- 備份、還原、整批寫入 ----
 

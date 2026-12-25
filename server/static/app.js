@@ -150,6 +150,27 @@ async function change(link, changes) {
 
 $("search").addEventListener("input", render);
 
+// 「更多」選單：點了裡面的、點到外面、按 Esc 都收起來
+document.addEventListener("click", (event) => {
+  if (!$("menu").contains(event.target) || event.target.closest(".menu-items")) $("menu").open = false;
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") $("menu").open = false;
+});
+
+// 大圖、排序都記在這個瀏覽器
+function showView(grid) {
+  $("view").setAttribute("aria-pressed", grid);
+  $("list").classList.toggle("grid", grid);
+  $("main").classList.toggle("wide", grid);
+}
+showView(localStorage.getItem("view") === "grid");
+$("view").addEventListener("click", () => {
+  const grid = $("view").getAttribute("aria-pressed") !== "true";
+  localStorage.setItem("view", grid ? "grid" : "list");
+  showView(grid);
+});
+
 // 排序記在這個瀏覽器；只看愛心不記，下次打開看到的是全部（跟 App 一樣）
 $("sort").value = localStorage.getItem("sort") ?? "newest";
 if (!$("sort").value) $("sort").value = "newest";
@@ -207,6 +228,35 @@ async function loadTrash() {
       restore);
   }));
 }
+
+// ---- 登入紀錄 ----
+
+const AUTH_KINDS = { login: "登入成功", wrong: "token 錯誤", blocked: "token 錯誤，這個 IP 先擋 10 分鐘" };
+const AUTH_SOURCES = { web: "網頁", api: "手機或 API" };
+const when = (ms) => new Date(ms).toLocaleString("zh-TW");
+
+// User-Agent 整串沒人看得懂：認得的寫成「Chrome・Windows」，不認得的照原樣。順序有差：Edge、Chrome 的字串裡也有 Safari
+function client(agent) {
+  if (agent.startsWith("okhttp/")) return "ThumbLinks App";
+  const browser = [["Firefox", /Firefox\//], ["Edge", /Edg\//], ["Chrome", /Chrom(e|ium)\//], ["Safari", /Safari\//]]
+    .find(([, pattern]) => pattern.test(agent))?.[0];
+  const system = [["Android", /Android/], ["iOS", /iPhone|iPad/], ["Windows", /Windows/], ["macOS", /Mac OS X/], ["Linux", /Linux/]]
+    .find(([, pattern]) => pattern.test(agent))?.[0];
+  return browser && system ? `${browser}・${system}` : agent || "沒有說是什麼程式";
+}
+
+$("auth-button").addEventListener("click", () => run(async () => {
+  const { events, last_sync: sync } = await api("GET", "auth-log");
+  $("auth-sync").textContent = sync ? `手機上次同步：${when(sync.at)}・${sync.ip}・${client(sync.agent)}` : "手機還沒有同步過";
+  $("auth-empty").hidden = events.length > 0;
+  $("auth-list").replaceChildren(...events.map((event) => element("li", {},
+    element("div", { className: "text grow" },
+      element("div", { className: event.kind === "login" ? "" : "error", textContent: AUTH_KINDS[event.kind] ?? event.kind }),
+      element("div", { className: "muted", textContent: `${when(event.at)}・${AUTH_SOURCES[event.source] ?? event.source}・${event.ip}` }),
+      element("div", { className: "muted agent", textContent: client(event.agent), title: event.agent })))));
+  $("auth").showModal();
+}));
+$("auth-close").addEventListener("click", () => $("auth").close());
 
 // ---- 新增、編輯（同一個對話框） ----
 

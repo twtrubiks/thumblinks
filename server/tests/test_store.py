@@ -1,6 +1,6 @@
 import pytest
 
-from store import Duplicate, Store
+from store import AUTH_KEPT, Duplicate, Store
 
 IMG = "https://example.com/og.jpg"
 
@@ -187,4 +187,30 @@ def test_data_survives_reopening(tmp_path):
     first.close()
     second = Store(path)
     assert second.all()[0]["title"] == "標題"
+    second.close()
+
+
+def test_wrong_tokens_cannot_push_the_logins_out_of_the_auth_log(store, clock):
+    store.note_auth("login", "web", "198.51.100.7", "Firefox")
+    for n in range(AUTH_KEPT + 20):
+        clock.ms += 1
+        store.note_auth("blocked" if n % 3 == 2 else "wrong", "api", "203.0.113.9", "curl")
+    log = store.auth_log()
+    assert len(log) == AUTH_KEPT + 1 and log[0]["at"] == clock.ms  # 新的在上
+    assert log[-1] == {"at": 1_000_000, "kind": "login", "source": "web", "ip": "198.51.100.7", "agent": "Firefox"}
+    for _ in range(AUTH_KEPT + 20):
+        store.note_auth("login", "web", "198.51.100.7", "Firefox")
+    assert [e["kind"] for e in store.auth_log()].count("login") == AUTH_KEPT and len(store.auth_log()) == 2 * AUTH_KEPT
+
+
+def test_auth_log_survives_reopening_and_a_restore(tmp_path):
+    path = tmp_path / "links.db"
+    first = Store(path)
+    first.backup(tmp_path / "old.db")
+    first.note_auth("login", "web", "198.51.100.7", "Firefox")
+    first.note_sync("203.0.113.9", "okhttp")
+    first.close()
+    second = Store(path)
+    second.replace_with(tmp_path / "old.db")  # 還原的是清單；誰登入過不能跟著退回去
+    assert [e["kind"] for e in second.auth_log()] == ["login"] and second.last_sync()["ip"] == "203.0.113.9"
     second.close()

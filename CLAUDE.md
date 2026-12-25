@@ -16,7 +16,7 @@ Kotlin + Jetpack Compose 原生 App，在 claude.ai/code 雲端 session 開發�
   `ThumbnailEditor`／`ThumbDraft`）、上傳的圖（`ThumbPrep`）、分享進來（`MainActivity`，`singleTask` ＋ `onNewIntent`）
 - 同步：`SyncClient`（來回傳什麼）、`SyncManager`（什麼時候同步、狀態）、`SyncScreen`（設定）。
   `SyncTest` 測規則與傳輸，`SyncUiTest` 在模擬器上測畫面（假 server）
-- server（`server/`，Python 3.13、FastAPI、SQLite、Docker）：網頁編輯清單、同步 API、匯入匯出、每日備份與還原。說明在 `server/README.md`
+- server（`server/`，Python 3.13、FastAPI、SQLite、Docker）：網頁編輯清單、同步 API、匯入匯出、每日備份與還原、登入紀錄。說明在 `server/README.md`
 - 內建瀏覽器：`BrowserScreen`、`BrowserTab`（一個 GeckoSession 與它的 delegate）、
   `Ublock`（從 AMO 安裝、更新、badge、popup）、`BrowserInput`（網址列的規則，JVM 測試）。還沒做：多分頁
 - 模擬器上的測試：`DeviceTest`、`DemoRecordingTest`（錄影）、`SystemUiTest`、`SyncUiTest`、`BrowserTest`／`UblockUpdateTest`、release 冒煙測試（見 `docs/testing.md`）。假網站在 `FakeSite`

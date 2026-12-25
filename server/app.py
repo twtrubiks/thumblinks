@@ -156,7 +156,21 @@ def create_app(
     def client_ip(request: Request) -> str:
         return (ip_header and request.headers.get(ip_header)) or (request.client.host if request.client else "")
 
-    def refuse(request: Request) -> JSONResponse | None:
+    def note(request: Request, kind: str | None = None) -> None:
+        """記進網頁上看得到的登入紀錄；沒給 [kind] 是手機同步成功，只留最後一次。
+
+        記不進去（磁碟滿了之類）只寫 log：不能因為這樣就登不進來。
+        """
+        ip, agent = client_ip(request)[:64], request.headers.get("User-Agent", "")[:200]
+        try:
+            if kind is None:
+                store.note_sync(ip, agent)
+            else:
+                store.note_auth(kind, "web" if request.url.path == "/api/login" else "api", ip, agent)
+        except Exception:
+            log.exception("登入紀錄寫不進去")
+
+    async def refuse(request: Request) -> JSONResponse | None:
         """沒登入的回 401；同一個 IP 的 token 錯太多次回 429，這段時間連對的 token 也不收，不然還是可以一直猜。"""
         cookie = request.cookies.get(COOKIE, "")
         if hmac.compare_digest(cookie.encode(), session.encode()):
@@ -171,14 +185,17 @@ def create_app(
             )
         if hmac.compare_digest(bearer.encode(), token.encode()):
             return None
-        if guesses.failed(ip):
+        blocked = guesses.failed(ip)
+        if blocked:
             log.warning("%s 的 token 錯了 %d 次，先擋 %d 秒", ip, guesses.limit, guesses.window)
+        # 被擋的那段時間（上面的 429）不記，不然一直重試就洗版了。資料庫可能正在忙（匯入），不要卡住其他請求
+        await asyncio.to_thread(note, request, "blocked" if blocked else "wrong")
         return JSONResponse({"detail": "要先登入"}, status_code=401)
 
     # 放在 middleware：沒登入的連 body 都不讀
     @app.middleware("http")
     async def guard(request: Request, call_next):
-        if request.url.path.startswith("/api/") and (refused := refuse(request)):
+        if request.url.path.startswith("/api/") and (refused := await refuse(request)):
             response = refused
         else:
             response = await call_next(request)
@@ -191,6 +208,7 @@ def create_app(
     def login(request: Request, response: Response):
         """token 放在 Authorization，guard 已經檢查過了。"""
         log.info("%s 從網頁登入了", client_ip(request))  # 手機同步不經過這裡，不會每次同步都記一行
+        note(request, "login")
         response.set_cookie(
             COOKIE, session, max_age=COOKIE_DAYS * 86400, httponly=True, samesite="strict", secure=secure_cookie
         )
@@ -271,6 +289,11 @@ def create_app(
             raise HTTPException(404, "這一筆不在最近刪除裡")
         return link
 
+    @app.get("/api/auth-log")
+    def auth_log():
+        """登入紀錄（新的在上）、手機最後一次同步。"""
+        return {"events": store.auth_log(), "last_sync": store.last_sync()}
+
     @app.post("/api/import")
     async def import_file(request: Request):
         """body 就是檔案本身：匯出的 .json 或 .zip。已經在清單裡的跳過，不會改到清單上的。"""
@@ -306,11 +329,12 @@ def create_app(
     # ---- 手機 ----
 
     @app.post("/api/sync")
-    def sync(body: SyncIn):
+    def sync(body: SyncIn, request: Request):
         result = store.sync(body.since, [change.model_dump() for change in body.changes])
         # 清單上有、server 沒有檔案的圖：手機看到就用 PUT /api/thumbs/<檔名> 傳上來
         wanted = {link["thumbnail_file"] for link in store.all() if link["thumbnail_file"]}
         result["missing_thumbs"] = sorted(name for name in wanted if not (thumbs / name).exists())
+        note(request)
         return result
 
     def thumb_path(name: str) -> Path:

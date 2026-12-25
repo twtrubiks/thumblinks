@@ -119,5 +119,8 @@ sequenceDiagram
 3. 這個 IP 10 分鐘內已經錯 3 次 → 429，連對的 token 也不收
 4. token 對 → 放行；不對 → 記一次錯，回 401
 
+從網頁登入成功、第 4 步的 token 不對，都會寫進資料庫的 `auth_log`（時間、IP、User-Agent，不記送來的 token），
+登入後在網頁的「登入紀錄」看；手機同步成功只留最後一次。細節在 [`server/README.md`](../server/README.md#執行)
+
 - **沒有 HTTPS 時 token 與 cookie 都是明碼傳送**：對外開放要放在 nginx 後面，設定在 [`server/README.md`](../server/README.md#放在-nginx-後面https)
 - 放在 nginx 後面時，IP 看 nginx 帶的 `X-Real-IP`；沒設好的話所有人算成同一個 IP，一個人猜錯大家一起被擋
